@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ghana Basic Curriculum Explorer (Basic 1–9)</title>
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --surface: #ffffff;
+      --surface-subtle: #f1f3f5;
+      --border: #dfe3e8;
+      --text: #161b22;
+      --muted: #57606a;
+      --accent: #0f62fe;
+      --accent-soft: #edf4ff;
+      --success: #1a7f37;
+      --radius: 8px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    [data-theme="dark"] {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --surface-subtle: #1c2128;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --accent-soft: #16243a;
+      --success: #3fb950;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      font-size: 14px;
+      line-height: 1.5;
+      background: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button, input, select { font: inherit; color: inherit; }
+
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 20px 16px 40px; }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand h1 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -0.01em; }
+    .brand p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+    .top-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .btn:hover { border-color: var(--muted); text-decoration: none; }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    [data-theme="dark"] .btn-primary { color: #0d1117; }
+
+    /* Controls bar */
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin: 16px 0;
+    }
+    .field {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 13px;
+    }
+    .field label { font-size: 12px; color: var(--muted); white-space: nowrap; }
+    .field select, .field input {
+      border: 0;
+      background: transparent;
+      outline: none;
+      min-width: 0;
+    }
+    .field.search { flex: 1 1 220px; }
+    .field.search input { width: 100%; }
+
+    /* Master-detail workspace */
+    .workspace {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+    @media (max-width: 768px) {
+      .workspace { grid-template-columns: 1fr; }
+    }
+
+    .sidebar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 8px;
+    }
+    .sidebar-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 4px 8px 8px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 6px;
+    }
+    .strand-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    @media (max-width: 768px) {
+      .strand-list { flex-direction: row; overflow-x: auto; padding-bottom: 4px; }
+    }
+    .strand-btn {
+      width: 100%;
+      text-align: left;
+      padding: 7px 8px;
+      border-radius: 6px;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+      font-size: 12px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      color: var(--muted);
+    }
+    @media (max-width: 768px) {
+      .strand-btn { width: auto; white-space: nowrap; }
+    }
+    .strand-btn:hover { background: var(--surface-subtle); color: var(--text); }
+    .strand-btn.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+    .strand-count { font-family: var(--mono); font-size: 12px; opacity: 0.8; }
+
+    /* Main content panel */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      min-width: 0;
+    }
+    .panel-head {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .panel-title { font-size: 15px; font-weight: 600; }
+    .panel-meta { font-size: 12px; color: var(--muted); }
+    .panel-downloads { display: flex; gap: 6px; }
+
+    .group-head {
+      padding: 10px 16px;
+      background: var(--surface-subtle);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+    }
+    .group-head:first-child { border-top: 0; }
+    .group-substrand { font-weight: 600; color: var(--text); }
+    .group-cs { color: var(--muted); margin-top: 2px; }
+    .code {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .ind-row {
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .ind-row:last-child { border-bottom: 0; }
+    .ind-main {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .ind-text { min-width: 0; flex: 1; }
+    .ind-code-btn {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 0;
+      border-radius: 4px;
+      padding: 1px 6px;
+      cursor: pointer;
+      margin-right: 6px;
+    }
+    .ind-code-btn:hover { opacity: 0.85; }
+    .ex-toggle {
+      flex-shrink: 0;
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 3px 8px;
+      font-size: 12px;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .ex-toggle:hover { color: var(--text); border-color: var(--muted); }
+    .exemplar-box {
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: var(--surface-subtle);
+      font-size: 13px;
+      color: var(--text);
+      white-space: pre-line;
+      display: none;
+    }
+    .exemplar-box.open { display: block; }
+
+    .state-msg {
+      padding: 32px 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 16px;
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <h1>Ghana Basic Curriculum Explorer</h1>
+        <p>GES / NaCCA Standards-Based &amp; CCP · 15 subjects · 4,305 indicators (Basic 1–9)</p>
+      </div>
+      <div class="top-actions">
+        <a class="btn" href="https://github.com/josephstanley7/ghana-basic-curriculum" target="_blank" rel="noopener">GitHub Repo</a>
+        <a class="btn" href="https://raw.githubusercontent.com/josephstanley7/ghana-basic-curriculum/main/data/curriculum_b1_b9.csv" download>All CSV</a>
+        <a class="btn" href="https://raw.githubusercontent.com/josephstanley7/ghana-basic-curriculum/main/data/curriculum_b1_b9.json" download>All JSON</a>
+        <button id="themeBtn" class="btn" type="button" aria-label="Toggle color theme">Dark</button>
+      </div>
+    </header>
+
+    <div class="controls">
+      <div class="field">
+        <label for="subjectSelect">Subject</label>
+        <select id="subjectSelect"></select>
+      </div>
+      <div class="field">
+        <label for="classSelect">Class</label>
+        <select id="classSelect"></select>
+      </div>
+      <div class="field search">
+        <label for="searchInput">Filter</label>
+        <input id="searchInput" type="search" placeholder="Code (e.g. B4.1.1.1.1), topic, or keyword..." />
+      </div>
+    </div>
+
+    <main class="workspace">
+      <aside class="sidebar">
+        <div class="sidebar-title">Strands</div>
+        <div id="strandList" class="strand-list"></div>
+      </aside>
+
+      <section class="panel" aria-live="polite">
+        <div class="panel-head">
+          <div>
+            <div id="panelTitle" class="panel-title">Loading...</div>
+            <div id="panelMeta" class="panel-meta"></div>
+          </div>
+          <div id="panelDownloads" class="panel-downloads"></div>
+        </div>
+        <div id="panelBody"><div class="state-msg">Loading curriculum data...</div></div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Data © NaCCA, Ministry of Education Ghana. Click any indicator code to copy it.</span>
+      <span id="statusFoot"></span>
+    </footer>
+  </div>
+
+  <script>
+    const RAW_BASE = "https://raw.githubusercontent.com/josephstanley7/ghana-basic-curriculum/main/data";
+    const SUBJECTS = [
+      { name: "English Language", slug: "english-language", csv: "English Language.csv", classes: [1,2,3,4,5,6,7,8,9] },
+      { name: "Mathematics", slug: "mathematics", csv: "Mathematics.csv", classes: [1,2,3,4,5,6,7,8,9] },
+      { name: "Science", slug: "science", csv: "Science.csv", classes: [1,2,3,4,5,6,7,8,9] },
+      { name: "Ghanaian Language", slug: "ghanaian-language", csv: "Ghanaian Language.csv", classes: [1,2,3,4,5,6,7,8,9] },
+      { name: "Religious and Moral Education", slug: "religious-and-moral-education", csv: "Religious and Moral Education.csv", classes: [1,2,3,4,5,6,7,8,9] },
+      { name: "Physical Education", slug: "physical-education", csv: "Physical Education.csv", classes: [1,2,3,4,5,6,7,8,9] },
+      { name: "Computing", slug: "computing", csv: "Computing.csv", classes: [4,5,6,7,8,9] },
+      { name: "French Language", slug: "french-language", csv: "French Language.csv", classes: [4,5,6,7,8,9] },
+      { name: "Creative Arts", slug: "creative-arts", csv: "Creative Arts.csv", classes: [1,2,3,4,5,6] },
+      { name: "Our World and Our People", slug: "our-world-and-our-people", csv: "Our World and Our People.csv", classes: [1,2,3,4,5,6] },
+      { name: "History", slug: "history", csv: "History.csv", classes: [1,2,3,4,5,6] },
+      { name: "Social Studies", slug: "social-studies", csv: "Social Studies.csv", classes: [7,8,9] },
+      { name: "Career Technology", slug: "career-technology", csv: "Career Technology.csv", classes: [7,8,9] },
+      { name: "Creative Arts and Design", slug: "creative-arts-and-design", csv: "Creative Arts and Design.csv", classes: [7,8,9] },
+      { name: "Arabic", slug: "arabic", csv: "Arabic.csv", classes: [7,8,9] }
+    ];
+
+    const cache = new Map();
+    const state = {
+      subjectSlug: "mathematics",
+      classLevel: "Basic 1",
+      strandKey: "all",
+      query: ""
+    };
+
+    const subjectSelect = document.getElementById("subjectSelect");
+    const classSelect = document.getElementById("classSelect");
+    const searchInput = document.getElementById("searchInput");
+    const strandList = document.getElementById("strandList");
+    const panelTitle = document.getElementById("panelTitle");
+    const panelMeta = document.getElementById("panelMeta");
+    const panelDownloads = document.getElementById("panelDownloads");
+    const panelBody = document.getElementById("panelBody");
+    const statusFoot = document.getElementById("statusFoot");
+    const themeBtn = document.getElementById("themeBtn");
+
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+    }
+
+    async function loadSubject(slug) {
+      if (cache.has(slug)) return cache.get(slug);
+      const urls = [`../data/json/${slug}.json`, `${RAW_BASE}/json/${slug}.json`];
+      let lastErr = null;
+      for (const url of urls) {
+        try {
+          const res = await fetch(url);
+          if (res.ok) {
+            const data = await res.json();
+            cache.set(slug, data);
+            return data;
+          }
+        } catch (err) {
+          lastErr = err;
+        }
+      }
+      throw lastErr || new Error("Failed to load subject JSON");
+    }
+
+    function initSelectors() {
+      subjectSelect.innerHTML = SUBJECTS.map(s => `<option value="${s.slug}">${esc(s.name)}</option>`).join("");
+      subjectSelect.value = state.subjectSlug;
+      syncClassOptions();
+    }
+
+    function syncClassOptions() {
+      const meta = SUBJECTS.find(s => s.slug === state.subjectSlug);
+      const opts = meta.classes.map(n => `Basic ${n}`);
+      classSelect.innerHTML = opts.map(c => `<option value="${c}">${c}</option>`).join("");
+      if (!opts.includes(state.classLevel)) {
+        state.classLevel = opts[0];
+      }
+      classSelect.value = state.classLevel;
+    }
+
+    function renderLoading() {
+      panelBody.innerHTML = `<div class="state-msg">Loading ${esc(state.subjectSlug)}...</div>`;
+    }
+
+    async function render() {
+      const meta = SUBJECTS.find(s => s.slug === state.subjectSlug);
+      panelDownloads.innerHTML = `
+        <a class="btn" href="${RAW_BASE}/csv/${encodeURIComponent(meta.csv)}" download>CSV</a>
+        <a class="btn" href="${RAW_BASE}/json/${meta.slug}.json" download>JSON</a>
+      `;
+
+      let data;
+      try {
+        if (!cache.has(state.subjectSlug)) renderLoading();
+        data = await loadSubject(state.subjectSlug);
+      } catch (err) {
+        panelTitle.textContent = meta.name;
+        panelMeta.textContent = "";
+        panelBody.innerHTML = `<div class="state-msg">Could not load ${esc(meta.name)} JSON. Serve via HTTP or check your network connection.</div>`;
+        return;
+      }
+
+      const clsData = data.class_levels.find(c => c.class_level === state.classLevel) || data.class_levels[0];
+      state.classLevel = clsData.class_level;
+      classSelect.value = clsData.class_level;
+
+      const q = state.query.trim().toLowerCase();
+      const strands = clsData.strands;
+      if (state.strandKey !== "all" && !strands.some(s => (s.strand_number || s.strand_name) === state.strandKey)) {
+        state.strandKey = "all";
+      }
+
+      const countIndicators = s => s.sub_strands.reduce((a, ss) => a + ss.content_standards.reduce((b, cs) => b + cs.indicators.length, 0), 0);
+      const totalClassInds = strands.reduce((sum, s) => sum + countIndicators(s), 0);
+
+      strandList.innerHTML = [
+        `<button class="strand-btn ${state.strandKey === "all" ? "active" : ""}" data-strand="all"><span>All Strands</span><span class="strand-count">${totalClassInds}</span></button>`,
+        ...strands.map(s => {
+          const key = s.strand_number || s.strand_name;
+          const label = s.strand_number ? `${s.strand_number}. ${s.strand_name}` : s.strand_name;
+          return `<button class="strand-btn ${state.strandKey === key ? "active" : ""}" data-strand="${esc(key)}"><span>${esc(label)}</span><span class="strand-count">${countIndicators(s)}</span></button>`;
+        })
+      ].join("");
+
+      strandList.querySelectorAll(".strand-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.strandKey = btn.dataset.strand;
+          render();
+        });
+      });
+
+      const visibleStrands = state.strandKey === "all"
+        ? strands
+        : strands.filter(s => (s.strand_number || s.strand_name) === state.strandKey);
+
+      let shownCount = 0;
+      const htmlParts = [];
+
+      for (const st of visibleStrands) {
+        for (const ss of st.sub_strands) {
+          for (const cs of ss.content_standards) {
+            const matchedInds = cs.indicators.filter(ind => {
+              if (!q) return true;
+              return (
+                ind.indicator_code.toLowerCase().includes(q) ||
+                ind.indicator.toLowerCase().includes(q) ||
+                ind.exemplar.toLowerCase().includes(q) ||
+                cs.content_standard.toLowerCase().includes(q) ||
+                ss.sub_strand_name.toLowerCase().includes(q) ||
+                st.strand_name.toLowerCase().includes(q)
+              );
+            });
+            if (!matchedInds.length) continue;
+            shownCount += matchedInds.length;
+
+            const ssTitle = ss.sub_strand_number ? `${st.strand_number}.${ss.sub_strand_number} ${ss.sub_strand_name}` : ss.sub_strand_name;
+            htmlParts.push(`
+              <div class="group-head">
+                <div class="group-substrand">${esc(ssTitle)}</div>
+                <div class="group-cs"><span class="code">${esc(cs.content_standard_code)}</span> ${esc(cs.content_standard)}</div>
+              </div>
+            `);
+
+            for (const ind of matchedInds) {
+              const hasEx = ind.exemplar && ind.exemplar.trim().length > 0;
+              htmlParts.push(`
+                <div class="ind-row">
+                  <div class="ind-main">
+                    <div class="ind-text">
+                      <button type="button" class="ind-code-btn" data-copy="${esc(ind.indicator_code)}" title="Copy indicator code">${esc(ind.indicator_code || "Code")}</button>
+                      <span>${esc(ind.indicator)}</span>
+                    </div>
+                    ${hasEx ? `<button type="button" class="ex-toggle">Exemplar</button>` : ""}
+                  </div>
+                  ${hasEx ? `<div class="exemplar-box">${esc(ind.exemplar)}</div>` : ""}
+                </div>
+              `);
+            }
+          }
+        }
+      }
+
+      panelTitle.textContent = `${data.subject} · ${clsData.class_level}`;
+      panelMeta.textContent = `${clsData.phase} · ${shownCount} indicator${shownCount === 1 ? "" : "s"}`;
+      statusFoot.textContent = `Showing ${shownCount} of ${totalClassInds} indicators in ${clsData.class_level}`;
+
+      panelBody.innerHTML = htmlParts.length
+        ? htmlParts.join("")
+        : `<div class="state-msg">No indicators match "${esc(state.query)}". Clear the filter or pick another strand.</div>`;
+
+      panelBody.querySelectorAll(".ex-toggle").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const box = btn.closest(".ind-row").querySelector(".exemplar-box");
+          const open = box.classList.toggle("open");
+          btn.textContent = open ? "Hide" : "Exemplar";
+        });
+      });
+
+      panelBody.querySelectorAll(".ind-code-btn").forEach(btn => {
+        btn.addEventListener("click", async () => {
+          const code = btn.dataset.copy;
+          try {
+            await navigator.clipboard.writeText(code);
+            const old = btn.textContent;
+            btn.textContent = "Copied";
+            setTimeout(() => { btn.textContent = old; }, 900);
+          } catch {}
+        });
+      });
+    }
+
+    subjectSelect.addEventListener("change", () => {
+      state.subjectSlug = subjectSelect.value;
+      state.strandKey = "all";
+      syncClassOptions();
+      render();
+    });
+
+    classSelect.addEventListener("change", () => {
+      state.classLevel = classSelect.value;
+      state.strandKey = "all";
+      render();
+    });
+
+    searchInput.addEventListener("input", () => {
+      state.query = searchInput.value;
+      render();
+    });
+
+    const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    let theme = localStorage.getItem("gbc-theme") || (prefersDark ? "dark" : "light");
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", theme);
+      themeBtn.textContent = theme === "dark" ? "Light" : "Dark";
+    }
+    themeBtn.addEventListener("click", () => {
+      theme = theme === "dark" ? "light" : "dark";
+      localStorage.setItem("gbc-theme", theme);
+      applyTheme();
+    });
+
+    applyTheme();
+    initSelectors();
+    render();
+  </script>
+</body>
+</html>
