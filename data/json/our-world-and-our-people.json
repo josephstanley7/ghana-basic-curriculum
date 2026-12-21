@@ -1,0 +1,2467 @@
+{
+  "subject": "Our World and Our People",
+  "total_indicators": 149,
+  "class_levels": [
+    {
+      "class_level": "Basic 1",
+      "phase": "Lower Primary",
+      "strands": [
+        {
+          "strand_number": "1",
+          "strand_name": "ALL ABOUT US",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Nature of God",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.1.1.1",
+                  "content_standard": "Demonstrate understanding of God as the Creator",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.1.1.1.1",
+                      "indicator": "Examine our relationship with the Creator",
+                      "exemplar": "Learners talk about God’s creation using pictures and charts and real things from the environment. Learners listen to creation stories/watch videos from the internet about creation. Learners role play to retell the creation story. Learners draw, colour, make models, recite rhymes, sing songs about God’s creation: human beings, animals, trees, rivers, moon, stars, sea and mountains. Learners discuss and role play the attributes of God. Note: Learners research the creation story. Use the internet or any available resources e.g. books. If using internet, guide learners to explore parts of the computer (mouse, Central Processing Unit–CPU) etc"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Myself",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.1.2.1",
+                  "content_standard": "Demonstrate knowledge of self as a unique individual",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.1.2.1.1",
+                      "indicator": "Recognise individual characteristics as the basis of one’s uniqueness",
+                      "exemplar": "Learners in groups identify and talk about their individual characteristics and accept themselves, bringing out their similarities and differences. I am kind. I am honest. I like people. Learners brainstorm on the importance of knowing and appreciating oneself. Learners say things about themselves with confidence and positive self-esteem: e.g. I am tall and beautiful. I am short and strong I am black and proud."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "My Family and the Community",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.1.3.1",
+                  "content_standard": "Demonstrate understanding of one’s relationship with others and the need for good interpersonal relationships",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.1.3.1.1",
+                      "indicator": "Identify persons closely related us and the need to relate well with others",
+                      "exemplar": "Learners mention the names of those who are closely related to them, e.g. parents, brothers, sisters, friends and teachers. Learners in groups, talk about the importance of inter- personal relationships and the need to accept everyone, irrespective of where the person comes from. Learners role play healthy relationship with family and friends."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Home and School",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.1.4.1",
+                  "content_standard": "Demonstrate understanding of the place you call home",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.1.4.1.1",
+                      "indicator": "Describe and show direction to their home",
+                      "exemplar": "Learners take turns to talk about their home e.g. my home is in a good and beautiful neighbourhood. Learners sketch the direction to their home on paper. Learners talk about what they want to add to their home. Learners draw their home."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "2",
+          "strand_name": "ALL AROUND US",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "The Environment and the Weather",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.2.1.1",
+                  "content_standard": "Demonstrate knowledge of things in the environment",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.2.1.1.1",
+                      "indicator": "Explore the uses of things in the environment",
+                      "exemplar": "Engage learners in a nature walk to observe, identify, locate and talk about things in the environment and their uses e.g. Furniture: chairs, tables, cupboards, Plants, Animals, Computers and sort them into living, non-living, manmade and natural Learners browse the internet, draw or look at pictures or posters of things in the environment and talk about caring for them in environment as responsible citizens Note: As learners use the internet to browse pictures of things in the environment, teacher helps learners learn about the use of parts of the computer e.g. the mouse, keyboard, monitor or system unit and how they are connected"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B1.2.1.2",
+                  "content_standard": "Demonstrate knowledge of different types of weather conditions",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.2.1.2.1",
+                      "indicator": "Identify and describe different weather conditions",
+                      "exemplar": "Show pictures/films of different weather conditions. Learners use rhymes, e.g. “rain, rain go away”, to tell the types of weather e.g. i) Sunny weather, ii) Windy weather, iii) Rainy weather, iv) Cloudy weather Sunny weather Windy weather Rainy weather Learners in groups: describe the weather type from their pictures to the class; mention the weather of the day from what they can observe outside their classroom"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Plants and Animals",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.2.2.1",
+                  "content_standard": "Recognise different plants in the environment",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.2.2.1.1",
+                      "indicator": "Identify different plants in the environments and their uses",
+                      "exemplar": "Learners go on a nature walk to observe and talk about different plants in the environment. Learner watch films/pictures of plants in the environment to show forest trees, grassland, maize, cocoa, shea butter trees, rubber, mangoes, to enable learners understand that different plants live in different environments. Learners talk about uses of plants and share the information with the whole class. The uses of plants include food, clothing, shelter, medicine, decoration and shades."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B1.2.2.2",
+                  "content_standard": "Recognise and appreciate different animals in the environment",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.2.2.2.1",
+                      "indicator": "Identify different animals in the environments and their uses",
+                      "exemplar": "Use school and community environments, pictures, films from the internet, to show different animals such as fish, birds, monkeys, butterflies, ants to enable learners to understand that different animals live in different environments. Learners draw fishes in rivers, birds in their nests, pets in their sleeping places in learners’ homes. Note Learners collect and share information about animals from the internet, parents, books"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Map Making and Land Marks",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.2.3.1",
+                  "content_standard": "Demonstrate understanding of the cardinal points",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.2.3.1.1",
+                      "indicator": "Identify the cardinal points",
+                      "exemplar": "Learners talk about the cardinal points e.g. North, South, East and West. Learners sketch the cardinal points and label them. Learners stretch their arms sideways to demonstrate the cardinal points e.g. in front of me is North, to the right is East, to the left is West and to my back is South."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Population and Settlement",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.2.4.1",
+                  "content_standard": "Demonstrate basic understanding of population structure (age and sex structure)",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.2.4.1.1",
+                      "indicator": "Describe the population structure of their class and the need to respect one another",
+                      "exemplar": "Learners in groups describe the structure of population in their class by sex and age. Learners group the population in their class by age and by sex in their class. NB: Teacher to represent each age by sex on the chalk/white board with a rectangular block, starting with the youngest age at three bottom and building on with older boys and girls. Size of box will be determined in each case by number of learners in each age group. Example of the Age Structure 8 years Boys Girls 7 years Boys Girls 6 years Boys Girls Learners talk about the need to respect one another regardless of age and sex as responsible citizens."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "3",
+          "strand_name": "OUR BELIEFS AND VALUES",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Worship",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.3.1.1",
+                  "content_standard": "Appreciate the importance of religious worship",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.3.1.1.1",
+                      "indicator": "Explore the main types of worship in Ghana",
+                      "exemplar": "Show pictures, video clips, etc. of people worshipping, among the three main religions in Ghana - Christian worship - Islamic worship - Traditional worship Learners role play the act of worship in the three main religions in Ghana. Learners sing and recite texts from the three main religions. - The Lord’s Prayer, Psalm 23 (Christian) - Al-Fathiha (Islamic) - Any recital from the traditional religion-sacred myths, riddle, proverbs, etc. (Traditional)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Festivals",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.3.2.1",
+                  "content_standard": "Demonstrate knowledge of festivals in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.3.2.1.1",
+                      "indicator": "Describe religious festivals in Ghana",
+                      "exemplar": "Learners mention festivals celebrated in the three religions in Ghana: i. Christian – Christmas, Easter, etc. ii. Islamic – Eid-ul-Fitr, Eid-ul-Adha, etc. iii. African Traditional Religion (ATR) – Odwira, Damba, Homowo, Hogbetsotso, Fetu AfahyƐ, etc. Learners role play religious tolerance e.g. prayers at the Independence Day celebrations, celebrations of major religious festivals (Christmas, Eid-ul-Adha, ban on drumming preceding the Homowo Festival)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Basic Human Rights",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.3.3.1",
+                  "content_standard": "Demonstrate understanding of human rights as a citizen",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.3.3.1.1",
+                      "indicator": "Explain basic human needs and rights of self and others",
+                      "exemplar": "Engage learners with games/story telling, rhymes to talk about human needs and rights. Human needs: food, shelter. Clothing. Human rights: right to life, freedom of association, right to movement, personal liberty, right to fair trial, etc."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Being a Leader",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.3.4.1",
+                  "content_standard": "Demonstrate knowledge of the birth stories of religious leaders",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.3.4.1.1",
+                      "indicator": "Narrate the stories of the birth of religious leaders",
+                      "exemplar": "Show pictures and video clips depicting the birth of the religious leaders: Christian, Islam and African Traditional Religion (ATR). Learners tell stories about the birth of the religious leaders. Learners role play the birth of the religious leaders. Project Work Learners to consult their parents and record: i. their dates of birth ii. town of birth"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "4",
+          "strand_name": "OUR NATION GHANA",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Being a Citizen",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.4.1.1",
+                  "content_standard": "Demonstrate Understanding of the characteristics of a responsible citizen",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.4.1.1.1",
+                      "indicator": "Mention the characteristics of a responsible citizen",
+                      "exemplar": "Learners talk about who a responsible citizen is, e.g. obeying parents and school rules, respecting people, taking care of school property, keeping the environment tidy, being polite, keeping the environment tidy, loving your country etc. Learners role play on some of the characteristics of a responsible citizen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Authority and Power",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.4.2.1",
+                  "content_standard": "Demonstrate understanding of obeying power and authority as a responsible citizen",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.4.2.1.1",
+                      "indicator": "Explore sources of power and authority",
+                      "exemplar": "Learners identify the national symbols and appreciate them: i. National Flag ii. National Anthem iii. National Pledge iv. Coat of Arms, etc. Learners, in groups/pairs, tell how these national symbols can be preserved, e.g. pay attention to the National Anthem, protect the national symbols, report people who destroy the national symbols."
+                    },
+                    {
+                      "indicator_code": "B1.4.2.1.2",
+                      "indicator": "Identify people who have power and authority and respect them, as a responsible citizen",
+                      "exemplar": "Learners talk about the people who have power and authority: i. at Home: father, mother, older siblings ii. in class/school: head teacher, class teacher, school prefects, class prefects iii. in the community: chiefs, parliamentarians, assembly members iv. in the nation: president, vice president, speaker of parliament Learners give examples of persons occupying such positions."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Responsible Use of Resources",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.4.3.1",
+                  "content_standard": "Demonstrate understanding of the importance of energy in our environment.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.4.3.1.1",
+                      "indicator": "Explore the importance of energy in the home, school and community",
+                      "exemplar": "Through questions and answers, learners mention the types of energy sources available in their homes and communities, e.g. sun, wind, firewood, charcoal, kerosene and gas (LPG) (Whole class /small group discussion). Learners talk about uses of energy, e.g. cooking, smoking and drying of food items. Learners draw a bulb, flashlight coal pot, etc Share their drawings with peers in the class in order to appreciate the sources of energy in the home and community."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Farming in Ghana",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.4.4.1",
+                  "content_standard": "Demonstrate understanding of farming as an important activity",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.4.4.1.1",
+                      "indicator": "Describe farming activities in the community",
+                      "exemplar": "Learners look around the school or community and talk about different farm activities the people do/watch pictures/ films on different types of farm activities e.g. growing of vegetable, fruits, corn, goats, sheep, pigs, cattle, etc. Learners draw some farming activities e.g. weeding the farm or garden, feeding animals"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B1.4.4.2",
+                  "content_standard": "Show understanding of simple agricultural tools use in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.4.4.2.1",
+                      "indicator": "Identify simple agricultural tools",
+                      "exemplar": "Learners look at pictures of simple agricultural tools or the real tools people use in the community to farm. Tools such as cutlass, hoe, watering cans, hand trowels, spade can be used. Draw some of the agricultural tools used in Ghana, e.g. cutlass, hoe, mattock, rake, hand fork, axe, watering can, etc."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "5",
+          "strand_name": "MY GLOBAL COMMUNITY",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Our Neighbouring Countries",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.5.1.1",
+                  "content_standard": "Demonstrate knowledge of Ghana’s Neighbouring Countries",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.5.1.1.1",
+                      "indicator": "Mention Ghana’s Neighbours",
+                      "exemplar": "Learners identify their unique country, Ghana and her neighbours Learners demonstrate the positions of Ghana’s neighbouring countries by using the body e.g. to my right is Togo, to my left is La Cote d’Ivoire, to my front is Burkina Faso and to my back is the sea (the Atlantic Ocean) Learners compose a song/rhyme and draw a learner with arm stretched showing Ghana’s neighbours"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Introduction to Computing",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.5.2.1",
+                  "content_standard": "Demonstrate understanding of the parts of a computer",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.5.2.1.1",
+                      "indicator": "Identify parts of a computer and how they connect to each other",
+                      "exemplar": "Learners talk about the parts of a computer e.g. mouse. Learners work in small groups to explore how the gadgets connect to each other. Each group is given one item at a time, i.e. a mouse, keyboard, monitor or system unit. Guide learners to connect the gadgets. Guide learners to tell how the gadgets are connected (i.e. the connection of mouse, keyboard, monitor, system unit, etc.)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Sources of Information",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.5.3.1",
+                  "content_standard": "Demonstrate understanding of data and sources of information",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.5.3.1.1",
+                      "indicator": "Collect types of data",
+                      "exemplar": "Guide learners to collect various items from the environment, count and record them in a book, e.g. count the number of tables, chairs, exercise books, textbooks and record them. Talk about the various types of data gathered."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Technology in Communication",
+              "content_standards": [
+                {
+                  "content_standard_code": "B1.5.4.1",
+                  "content_standard": "Recognise technology tools in communication",
+                  "indicators": [
+                    {
+                      "indicator_code": "B1.5.4.1.1",
+                      "indicator": "Identify technology tools in communication",
+                      "exemplar": "Learners in groups talk about technology tools used for communication e.g. gong gong, drums, bells, mobile vans, and community information centres. Learners draw and colour drums, bells, gong gong to assemble people."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class_level": "Basic 2",
+      "phase": "Lower Primary",
+      "strands": [
+        {
+          "strand_number": "1",
+          "strand_name": "ALL ABOUT US",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Nature of God",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.1.1.1",
+                  "content_standard": "Demonstrate knowledge of the attributes of God",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.1.1.1.1",
+                      "indicator": "Mention the attributes of God that reveal His nature as Sustainer of life",
+                      "exemplar": "In groups, learners mention the attributes of God as sustainer of life: i. Giver of rain and sunshine ii. The One who makes plants grow iii. The Giver of air Learners mention these attributes of God in their local languages. Learners talk about the attributes of God relevant to their daily lives, e.g. God gives life, rain and air."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Myself",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.1.2.1",
+                  "content_standard": "Demonstrate understanding of self as unique individual",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.1.2.1.1",
+                      "indicator": "Identify things to do to develop a sense of self identity and self- worth",
+                      "exemplar": "Learners talk about themselves individually and appreciate the way God created them e.g. “I am black and beautiful, I like the way God created me. I have great qualities”. Learners role play scenarios and engage in activities that teach them the importance of developing a strong self- identity The need to feel special, more worthy and valued, more confident, more optimistic in order to do well in school and in life in general. Learners compose poems/write essays about themselves and what they can do to feel more valued at home, school and the community. Learners are assigned projects to dialogue with parents on how they can be supported and encouraged to build strong sense of identity e.g. encourage good behaviour and performance at home."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "My Family and the Community",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.1.3.1",
+                  "content_standard": "Show appreciation of the roles of members of the family in their daily lives",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.1.3.1.1",
+                      "indicator": "Identify the role and responsibilities of the individual members of the family",
+                      "exemplar": "Learners, in groups, talk about their roles and roles of their parents in the family: – Parents: Provision of shelter, food, security and education. – Children: running errands, performing house chores, etc. Learners role play the functions of the various members in the family, e.g. learners play the role of a father, mother, etc. Teacher encourages learners to undertake their routine responsibilities without being commanded or prompted."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Home and School",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.1.4.1",
+                  "content_standard": "Demonstrate understanding of the need to obey rules",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.1.4.1.1",
+                      "indicator": "Explain the need for obeying rules in the home and school",
+                      "exemplar": "Learners work in groups to talk about rules in the home, school and community. Learners role play scenarios on obeying rules in the home, school and community. Learners compose rhymes on obeying rules in the home and school"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "2",
+          "strand_name": "ALL AROUND US",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "The Environment and the Weather",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.2.1.1",
+                  "content_standard": "Demonstrate knowledge of keeping the environment clean and safe",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.2.1.1.1",
+                      "indicator": "Describe ways of making the environment clean and safe",
+                      "exemplar": "Take a nature walk of the school environment and observe things in the environment– man made and natural: water, trees, stones, animals, buildings, cars, tables, chairs, etc. Learners talk about things they can do to make the environment clean and safe e.g. planting trees, proper waste disposal, avoid bush burning, avoid defecating in water bodies, legal mining. Learners identify ways of protecting land, e.g. do not throw polythene bags, water sachet, empty cans on the land. Learners draw and colour a clean environment. Learners draw people who keep our communities safe e.g. the police, fire service personnel. Learners demonstrate safe practices in the community, e.g. sweeping school compound, picking litter."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B2.2.1.2",
+                  "content_standard": "Demonstrate understanding of elements of the weather",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.2.1.2.1",
+                      "indicator": "Explain the elements of weather",
+                      "exemplar": "Learners explain the elements of weather, e.g. temperature, rainfall/precipitation, humidity, wind and cloud cover. Learners draw weather chart using symbols. Learners watch videos or pictures of different weather conditions."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Plants and Animals",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.2.2.1",
+                  "content_standard": "Recognise important plants and animals in the community",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.2.2.1.1",
+                      "indicator": "Explore the important plants in the community",
+                      "exemplar": "Learners identify and talk about crops like cocoa, yam, maize, shea butter, etc, and talk about why they are important to the community. e.g. they give us money and food Learners see the real crops, watch pictures/videos of these important crops Learners draw and colour the important crops in their community Learners talk about caring for crop plants Protect work Learners talk to parents about taking good care of important crops"
+                    },
+                    {
+                      "indicator_code": "B2.2.2.1.2",
+                      "indicator": "Explore the important animals in the community",
+                      "exemplar": "Learners mention some domestic animals in the community and talk about why they are important Learners observe some of the animals in the community and how people take care of them Protect work Learners talk to parents on the importance of being kind to animals by taking good care of them, e.g. feeding, and bathing them"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Map Making and Land Marks",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.2.3.1",
+                  "content_standard": "Demonstrate understanding of the skills needed to map the environment",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.2.3.1.1",
+                      "indicator": "Sketch and locate things in the classroom",
+                      "exemplar": "Observe the shape of the classroom. Sketch and colour the shape of the classroom, e.g. Square, Rectangle, Round. (Whole-class discussion) : Learners share their work for appreciation. Observe and sketch houses, school buildings and other facilities in the community. Note Learners develop the skills of using technology tools in observing things around them as a responsible citizen e.g. using a video camera, mobile phone"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Population and Settlement",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.2.4.1",
+                  "content_standard": "Demonstrate basic understanding of population changes",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.2.4.1.1",
+                      "indicator": "Explain the need to accept and adapt to a change in the total number of people, as a responsible citizen",
+                      "exemplar": "Learners role play problems of a large family size. Represent the number of family members in your house with a bar chart. Explain what happens to the class size when a new learner joins or leaves your class. Learners talk about skills needed to accept and adjust to a change in the total number of people in a place, e.g. respect the rights of others, tolerance, sharing."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "3",
+          "strand_name": "OUR BELIEFS AND VALUES",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Worship",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.3.1.1",
+                  "content_standard": "Demonstrate understanding of the importance of religious worship",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.3.1.1.1",
+                      "indicator": "Explain the importance of worship .",
+                      "exemplar": "Take learners to a place of worship such as the church, mosque or the shrine to observe the mode of worship or show pictures videos of the various modes of worship. Learners role play demonstrate/talk about the importance of worship at home, school, church/mosque/shrine. Learners sing/recite popular religious songs/creed in the three main religions in Ghana. Learners to sing or recite some simple verses from the Bible or Quran and some sayings from oral tradition. e.g. (i) The Lord’s Prayer (Christian) (ii) Al-Fathila (Islam) (iii) Traditional prayer (ATR) Learners write simple texts from the religious songs and recitations. Learners role play or talk about the importance of religious tolerance, e.g. peaceful coexistence, love, humility, sharing, caring, respect, unity."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Festivals",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.3.2.1",
+                  "content_standard": "Show understanding of festivals celebrated in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.3.2.1.1",
+                      "indicator": "Describe activities which take place during the celebration of festivals",
+                      "exemplar": "Learners talk about festivals they have witnessed: i. Islam - Eid-ul-Fitr, Eid-ul-Adha ii. Christianity - Easter, Christmas iii. Traditional - Kundum, Odwira, Damba, Bugum, Yam Festival. Learners talk about how the various festivals are celebrated. Learners role play activities that take place during the festivals: merry-making, sharing, family re-union, worship, etc. Learners draw scenes from festivals."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B2.3.2.2",
+                  "content_standard": "Investigate the roles of the family and community in their daily lives",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.3.2.2.1",
+                      "indicator": "Identify things that families do to show their commitment to God",
+                      "exemplar": "Learners talk about the religious activities their families perform to show commitment to God: morning devotion, going to church, mosque or the shrine. Learners, in groups, identify the number of times religious activities are performed during the day, week and occasionally. Learners role play what their families do to show commitment to God, e.g. worship, offertory, Sadaqah, Zakat, prayer and fasting."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Basic Human Rights",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.3.3.1",
+                  "content_standard": "Demonstrate understanding of human rights as a citizen",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.3.3.1.1",
+                      "indicator": "Explain the importance of respecting the rights of others",
+                      "exemplar": "Learners talk about the importance of allowing others to enjoy their rights, e.g. peace, cooperation, teamwork Learners role-play ways of allowing others to enjoy their rights e.g. tolerance, love, respect, etc"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Being a Leader",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.3.4.1",
+                  "content_standard": "Narrate the early life stories of the leaders of the three main religions in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.3.4.1.1",
+                      "indicator": "Narrate the story of the early life of the religious leaders in the three religions in Ghana",
+                      "exemplar": "Learners mention the names of the religious leaders: Jesus Christ, the Holy Prophet (Sallahu Alaihi Wasallam- S.A.W. (Peace be upon him), Okomfo Anokye, Toha Zie, Egya Ahor, etc. Learners talk about the early lives of these religious leaders. • The Lord Jesus Christ; • The Holy Prophet Muhammad S.A.W. • A Traditional Leader Let learners role play some important aspects of the early life of a religious leader. Learners, through questions and answers, to talk about the moral lessons they have learnt from early lives of the religious leaders of the three main religions in Ghana. Learners explain how they will apply the moral lessons from the religious leaders in their daily lives. Learners role-play the moral lives of the religious leaders. Learners to talk about the need to emulate the good moral values of these religious leaders, so that they can be good citizens."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "4",
+          "strand_name": "OUR NATION GHANA",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Being a Citizen",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.4.1.1",
+                  "content_standard": "Recognise individual values and responsibilities in the community",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.4.1.1.1",
+                      "indicator": "Explain values cherished by individuals in society",
+                      "exemplar": "Learners in groups list values and behaviours cherished in the community e.g. respect, teamwork, honesty, hard work, obedience, tolerance Learners role play the roles of members of the community in the upbringing of its members: education, discipline, counselling, etc. Learners role play the following: i. Patriotism ii. Tolerance iii. Volunteerism iv. Love"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Power and Authority",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.4.2.1",
+                  "content_standard": "Demonstrate understanding of national symbols",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.4.2.1.1",
+                      "indicator": "Explain ways to appreciate national symbols, as a responsible citizen",
+                      "exemplar": "Learners demonstrate various ways of showing respect to the national symbols e.g. standing while he National Anthem is being played Learners sing/recite the National Anthem and Pledge Learners, through role play, to talk about ways they can help to protect national symbols, e.g. obedience, reporting people who destroy the national symbols, respect for the symbols. NOTE Let learners write the words of the National Anthem and the Pledge and learn to sing/recite"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Responsible use of Resources",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.4.3.1",
+                  "content_standard": "Exhibit knowledge of conserving energy",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.4.3.1.1",
+                      "indicator": "Describe ways of conserving energy in the home, school and community",
+                      "exemplar": "Guide learners, through questions and answers, to explain energy conservation e.g. the prevention of the wasteful usage of energy. Guide learners, through think-pair-share, to talk about strategies for energy conservation, e.g. • using solar or wind energy instead of petroleum, • making efforts to reduce the consumption of energy (e.g. turning off lights when leaving the room and • recycling plastics or paper, using more natural light from the sun). Describe conserving energy in their homes or in the community, using small group drama. Learners talk about ways of conserving energy, e.g. turning off the light, television, iron and fan after use. Leaners sing and recite rhymes on how energy can be conserved in the community."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Farming in Ghana",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.4.4.1",
+                  "content_standard": "Demonstrate knowledge of the importance of farming in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.4.4.1.1",
+                      "indicator": "Explain the importance of farming in Ghana",
+                      "exemplar": "Learners talk about various farming activities in Ghana Learners visit and observe different farm activities: poultry farm, crop farm, flower garden, etc. Learners in groups talk about importance of farming in their community Learners draw the main farm activity in their community"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B2.4.4.2",
+                  "content_standard": "Recognise types of simple agricultural tools",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.4.4.2.1",
+                      "indicator": "Identify the types of simple agricultural tools and their uses",
+                      "exemplar": "Learners observe simple agricultural tools and talk about their uses Learners visit the school garden/farms or gardens close to the school and let learners observe and talk about tools used for digging, pruning, harvesting, weeding, watering. Show pictures/videos of different types of agricultural tools from books, and let learners talk about their differences and draw. Learners sketch different agricultural tools. Learners in groups talk about ways of caring for agricultural tools e.g. clean the tools after use, oil metallic agricultural tools, keep the tools in appropriate place, use the tool for the appropriate work."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "5",
+          "strand_name": "MY GLOBAL COMMUNITY",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Our Neighbouring Countries",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.5.1.1",
+                  "content_standard": "Demonstrate knowledge of Ghana’s neighbouring countries",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.5.1.1.1",
+                      "indicator": "Mention Ghana’s neighbours and locate them on a map",
+                      "exemplar": "Learners locate Ghana’s neighbours on a map of West Africa using the idea of the cardinal points Learners compose a song/rhyme on Ghana and her neighbours"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Introduction to Computing",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.5.2.1",
+                  "content_standard": "Demonstrate understanding of the parts of a computer",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.5.2.1.1",
+                      "indicator": "Identify the left, right mouse buttons, use the mouse to perform single and double clicking",
+                      "exemplar": "Guide learners to identify the parts of a mouse. Learners point out parts of the mouse and call out the name of the parts pointed. Learners demonstrate how to use the mouse e.g. the left button and perform single and double clicks in a game exercise."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Sources of Information",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.5.3.1",
+                  "content_standard": "Demonstrate understanding of sources of information",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.5.3.1.1",
+                      "indicator": "Identify sources of information",
+                      "exemplar": "Bring real items or pictures of telephone, mobile phone, radio etc., to class. Learners talk about the use of these technological tools. Learners draw the items used for receiving and sending information e.g. mobile phone."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Technology in Communication",
+              "content_standards": [
+                {
+                  "content_standard_code": "B2.5.4.1",
+                  "content_standard": "Demonstrate understanding of data collection skills",
+                  "indicators": [
+                    {
+                      "indicator_code": "B2.5.4.1.1",
+                      "indicator": "Demonstrate sending and receiving information from other gadgets",
+                      "exemplar": "Guide learners through demonstration to talk about where one can send and receive information in a discussion e.g. Poster, road signs, newspapers, telephones calls, SMS, etc. Bring sources of data e.g. newspapers or class registers to class Guide learners, through demonstration, to identify data and record them in their books, e.g. listening to radio, newspaper, talking to people, etc. Through group work, guide learners to talk about the type of information they should pay attention to e.g. information on their education, parents."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class_level": "Basic 3",
+      "phase": "Lower Primary",
+      "strands": [
+        {
+          "strand_number": "1",
+          "strand_name": "ALL ABOUT US",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Nature of God",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.1.1.1",
+                  "content_standard": "Demonstrate understanding of the purpose of God’s creation",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.1.1.1.1",
+                      "indicator": "Examine the purpose of God’s creation of human beings",
+                      "exemplar": "Learners talk about the creation of humankind. i. Who were the first people God created? ii. Who was created first? Learners tell creation stories. iii. Explain why God created human beings e.g. to take care of other creatures, to worship and serve Him, etc. Learners think-pair-share on why we should protect and care for God’s creation: i. to maintain creation for generations ii. it is a command from God iii. our survival depends on other creation: food, medicine, shelter, air, etc. iv. it is service to God and humankind Group learners to discuss the usefulness of plants and animals to human beings using pictures, models (use videos where available). With pictures, learners identify uses of plants and animals. Guide learners to perform series of activities to consolidate learning e.g. draw and colour food plants and domestic animals Learners talk about ways of caring for the environment: tree planting, proper disposal of waste, legal mining, clean-up exercises, avoiding environmental pollution, etc. Learners draw and colour some of the creations of God in the environment. Learners organise and do clean-up exercises in the school environment. Learners, in groups, to do a project on clearing a rubbish dump, planting trees, checking erosion, clearing choked gutters, etc."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B3.1.1.2",
+                  "content_standard": "Appreciate God’s promises to humankind",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.1.1.2.1",
+                      "indicator": "Explain God’s promises to humankind",
+                      "exemplar": "Through questions and answers, guide learners to identify the promises God made to humankind: the call of Abraham (Ibrahim) – God promised him with eternal life, the call of Moses (Musa), etc. In groups, let learners discuss the call of Abraham (Ibrahim) and Moses (Musa). Let learners present their work to class for discussion. Let learners role play the call of Moses (Musa). Let learners mention the ways we respond to God’s call: i. prayer ii. service to humankind iii. caring for the environment iv. helping the needy (charity), etc."
+                    },
+                    {
+                      "indicator_code": "B3.1.1.2.2",
+                      "indicator": "Identify benefits of responding to God’s call",
+                      "exemplar": "In groups, guide learners to mention the benefits of responding to God’s call: i. drawing closer to God ii. long life iii. prosperity iv. eternal life, etc. Learners talk about the moral lessons derived from responding to God’s call. i. obedience ii. respect iii. sacrifice iv. commitment v. reverence for God vi. humility etc."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Myself",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.1.2.1",
+                  "content_standard": "Demonstrate knowledge of promoting personal hygiene and safety",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.1.2.1.1",
+                      "indicator": "Explain ways of promoting personal hygiene and safety as a responsible citizen",
+                      "exemplar": "Learners talk about things they need to promote personal hygiene: water, soap, tooth brush and tooth paste, nail cutter, etc. Learners talk about things they do to show personal hygiene, through think-pair-share, e.g. bathing twice a day, brushing of the teeth, at least twice daily, washing of clothes regularly, washing of hands regularly, etc. Learners draw items used in keeping our bodies clean. Learners sing and tell stories about the importance of keeping personal hygiene"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "My Family and the Community",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.1.3.1",
+                  "content_standard": "Show understanding of roles in the family and community",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.1.3.1.1",
+                      "indicator": "Explain factors that promote good relationships at home, school and community",
+                      "exemplar": "Learners talk about good relationship. In groups, guide learners to talk about things that promote good relationship, e.g. comportment, respect, love, obedience, humility, friendliness, honesty. Learners role play behaviours that show good relationship In groups, learners talk about the need to promote good relationship e.g. it promotes, peace, unity, development, friendliness"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Home and School",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.1.4.1",
+                  "content_standard": "Demonstrate understanding of the home and other important locations in the neighbourhood",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.1.4.1.1",
+                      "indicator": "Sketch a map of the neighbourhood showing major home, major routes and other important locations",
+                      "exemplar": "Learners discuss location of their homes and other important places in their neighbourhood. Learners draw/sketch a map of their neighbourhood showing their home and other important places in the community e.g. the chief’s palace, post office, the market, police station Learners write simple sentences giving direction to their home and important places in the community"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "2",
+          "strand_name": "ALL AROUND US",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "The Environment and the Weather",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.2.1.1",
+                  "content_standard": "Appreciate the problems associated with the use of land and water",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.2.1.1.1",
+                      "indicator": "Explain problems with the use of land and water",
+                      "exemplar": "Through pictures/films of illegal mining sites e.g. Galamsey sites, indiscriminate dumping of refuse, choked gutters, roads with potholes etc. Compare situations in the pictures with what pertains in their area: Learners talk about the problems with the use of land: i. Describe activities taking place on land in your community. (Slash and bush burning, sand winning, quarrying). Teacher shows pictures of water bodies or conduct a study tour to observe water bodies within their communities. Learners talk about activities taking place around water bodies in their community e.g. fishing, swimming, irrigation, farming, throwing waste in water bodies, defecating in streams."
+                    },
+                    {
+                      "indicator_code": "B3.2.1.1.2",
+                      "indicator": "Identify ways of protecting land and water as a responsible citizen",
+                      "exemplar": "Suggest ways in which these practices can be mitigated e.g. do not cut down trees anyhow, do not win sand along water bodies, do not defecate in water bodies."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Plants and Animals",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.2.2.1",
+                  "content_standard": "Demonstrate understanding of the importance of gardening",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.2.2.1.1",
+                      "indicator": "Explain how to make and maintain a garden",
+                      "exemplar": "Learners talk about the importance of gardens in the home, school and community Learners visit various gardens e.g. school garden, flower garden Learners make a simple garden in the school and care for them e.g. flower pots, flower beds, vegetable beds Learners watch picture/films of gardens"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Map Making and Land Marks",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.2.3.1",
+                  "content_standard": "Demonstrate understanding of skills in map making",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.2.3.1.1",
+                      "indicator": "Sketch the shape of the classroom and indicate the position of the teacher’s desk",
+                      "exemplar": "Learners sketch the shape of the classroom. Through questions and answers, guide learners to indicate where they sit in the classroom, on their sketches with a small round shape. Learners show on their sketches the location of the following: i) Chalk/White board (Bb/Wb) ii) Cupboard (C) iii) Teacher’s table (Tt) Learners label their objects with abbreviations as in the list of objects. C B b / W b Tt Me"
+                    },
+                    {
+                      "indicator_code": "B3.2.3.1.2",
+                      "indicator": "Mention reasons why records should be taken regularly, as a responsible citizen",
+                      "exemplar": "Learners describe the shape of the cupboard. Through think-pair-share, learners talk about the need to take records regularly, e.g. for future use, for accuracy."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B3.2.3.2",
+                  "content_standard": "Demonstrate understanding of landmarks on the school compound",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.2.3.2.1",
+                      "indicator": "Make a sketch of the school compound and show locations of some landmarks",
+                      "exemplar": "Learners to explore the school compound through a study tour and do the following: i. Identify the position of buildings in relation to one another. ii. Draw the outline of the classroom on the chalk/white board. Call learners to come up to mark out their sitting positions on the outline."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Population and Settlement",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.2.4.1",
+                  "content_standard": "Demonstrate knowledge of settlements",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.2.4.1.1",
+                      "indicator": "Recognise the need to be proud of their communities",
+                      "exemplar": "Learners talk about the need to be proud of their communities e.g. that is where they live, peace Through role play/dramatisation/fieldtrip guide learners to talk about how they will protect their environment and the facilities in their community. e.g. do not litter the environment, do not engage in open defecation, report people who destroy public utilities, switch off light in public place if not in use, shut open tap if not in use, etc.,"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "3",
+          "strand_name": "OUR BELIEFS AND VALUES",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Worship",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.3.1.1",
+                  "content_standard": "Demonstrate understanding of the importance of religious worship",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.3.1.1.1",
+                      "indicator": "Explain the reasons for studying the sacred scriptures of the three major religions among their followers",
+                      "exemplar": "Learners mention and talk about why they study the sacred scriptures: The Holy Bible (Christianity), The Holy Qur’an, Hadith (Islam), Sacred Myths, parables and taboos (Traditional Religion), etc. Learners recite simple texts from the scriptures: Al-fatihah (Islam), Psalm 23 (Christianity) and Sacred Myths, folktales, parables, etc. (Traditional Religion). Let learners recite texts from the scriptures. Learners to talk about the moral lessons from the scriptures."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Festivals",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.3.2.1",
+                  "content_standard": "Demonstrate understanding of the importance of religious festivals",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.3.2.1.1",
+                      "indicator": "Describe how various festivals are celebrated",
+                      "exemplar": "Learners mention religious festivals they have witnessed: i. Islam-Eid-ul-Fitr, Eid-ul-Adha ii. Christianity-Easter, Christmas, Ash Wednesday, Pentecost Day iii. Traditional- Aboakyer, Hogbetsotso, Adae, Fetu AfahyƐ, Feok, etc. Show pictures and videos of religious festivals. Learners role play activities that take place during the festivals and talk about them. Learners narrate the events in the festivals they have participated in and their importance. Learners draw scenes they saw during the festival they witnessed."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Basic Human Rights",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.3.3.1",
+                  "content_standard": "Demonstrate understanding of the importance of human rights",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.3.3.1.1",
+                      "indicator": "Describe ways of claiming one’s rights",
+                      "exemplar": "In small groups, learners talk about how to claim their rights. The individual can claim his/her rights through: joining civic clubs, reporting to Social Welfare, reporting to the law courts, reporting to CHRAJ, reporting to the police, embarking on lawful public demonstrations, using negotiation, reporting to relevant institutions, e.g. FIDA. Learners share experiences of cases they have experienced or seen being handled by any of these institutions or agencies."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Being a Leader",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.3.4.1",
+                  "content_standard": "Demonstrate knowledge of the life stories of leaders of the major religions in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.3.4.1.1",
+                      "indicator": "Describe the youthful lives of the leaders of the three major religions in Ghana",
+                      "exemplar": "Learners talk about the youthful lives of the religious leaders: (i). The Lord Jesus Christ (ii). The Holy Prophet Muhammad (S.A.W.) (iii). A Traditional Religious Leader In groups, learners talk about the occupations of the religious leaders: (i). The Lord Jesus Christ as a Carpenter, (ii). The Holy Prophet Muhammad (S.A.W) as a Businessman (iii). A Traditional Religious Leader, eg. Egya Ahor as a farmer. In groups, learners write short paragraphs on the occupational lives of the religious leaders and present to class for discussion."
+                    },
+                    {
+                      "indicator_code": "B3.3.4.1.2",
+                      "indicator": "Identify moral lessons of the lives of the religious leaders",
+                      "exemplar": "Discuss with learners, the moral lessons of the youthful lives of the religious leaders: piety, honesty, sacrifice, patience, hard work, courage, perseverance, etc. Learners talk about how they can apply the moral lessons they learnt from the lives of the religious leaders in their daily lives. Learners role play the moral lives of the religious leaders."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "4",
+          "strand_name": "OUR NATION GHANA",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Being a Citizen",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.4.1.1",
+                  "content_standard": "Demonstrate knowledge of good manners in the society",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.4.1.1.1",
+                      "indicator": "Identify good manners in the community",
+                      "exemplar": "Learners work in groups to identify good manners in the Community e.g. Greeting, Courtesy, Commitment, Love, Peace, Honesty, Tolerance, Respect for others, High achievement, Patriotism, Hard work and observing good manners Learners talk about good manners and the importance of upholding societal values e.g. preserves the society, promotes unity, gives us a sense of identity, promotes law and order, makes people responsible Learners talk about things they can do to uphold values in the community Note Learners read Courtesy for Boys and Girls for more examples of observing good manners"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Power and Authority",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.4.2.1",
+                  "content_standard": "Demonstrate how law and order is maintained in the community",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.4.2.1.1",
+                      "indicator": "Explain how law and order is maintained in the community",
+                      "exemplar": "Learners discuss how law and order is maintained in the community. Learners mention agencies responsible for maintaining law and order in the community e.g. the police, lawyers Learners role play how law and order is maintained in the community"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B3.4.2.2",
+                  "content_standard": "Demonstrate respect for symbols of authority",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.4.2.2.1",
+                      "indicator": "Show respect to national symbols",
+                      "exemplar": "Learners talk about why national symbols (Coat of Arms, Pledge, National Anthem, Flag, adinkra) should be respected e.g. promote sense of belonging among individuals and to the nation Learners talk about the various ways of showing respect national symbols e.g. singing the National Anthem, reciting the National Pledge"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Responsible use of Resources",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.4.3.1",
+                  "content_standard": "Demonstrate knowledge of responsible use of energy",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.4.3.1.1",
+                      "indicator": "Explain ways of conserving energy",
+                      "exemplar": "Learners talk about the importance of conserving energy in the home. Learners identify positive attitudes towards energy conservation e.g. switch off light when not in use, use energy saving bulbs, put all gadgets off when leaving home. Learners role play how energy can be conserved in the community. Learners reflect on what they can do to serve as ambassadors for energy efficiency and energy conservation in their homes and communities."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Farming in Ghana",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.4.4.1",
+                  "content_standard": "Show understanding of Ghana’s agricultural products",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.4.4.1.1",
+                      "indicator": "Identify Ghanaian agricultural products",
+                      "exemplar": "Learners talk about agricultural products in Ghana and the need to eat our local foods e.g. Ghana chocolate, yam, cocoyam, poultry, rice Learners watch videos and pictures of Ghanaian agricultural products Learners talk about reasons why they should appreciate and use Ghanaian agricultural products, e.g. to create employment, revenue for government."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "5",
+          "strand_name": "MY GLOBAL COMMUNITY",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Our Neighbouring Countries",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.5.1.1",
+                  "content_standard": "Demonstrate knowledge of Ghana’s neighbours",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.5.1.1.1",
+                      "indicator": "Describe the location of Ghana and her neighbouring countries",
+                      "exemplar": "Learners watch Ghana’s neighbouring countries on a map or the globe. Learners describe Ghana’s neighbouring countries e.g. Togo stretches from the North to the South on the eastern part, La Cote d’Ivoire stretches from the North to the South on the western part, Burkina Faso joins the northern part of Ghana. Note: Ghana shares boundaries with the three countries. In the south is the Atlantic Ocean."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Introduction to Computing",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.5.2.1",
+                  "content_standard": "Demonstrate an understanding of the parts of a computer",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.5.2.1.1",
+                      "indicator": "Identify the parts of the computer and howtheywork",
+                      "exemplar": "Learner identify parts of the computer and how they work (i.e. hard disk, power supply) or pictures of the computer parts to class, ask learners to pick one item in turns and differentiate selected items. Learners identify the bottom row, Caps Lock and Tab keys on the real keyboardorbytheuseofpictures. Learners practise typing e.g. four-letter words and simple sentences on the key pad with proper positioning of fingers on the keyboard. Learners explore the insertion and ejection of DVD/CD-ROM as well as connecting of a pen drive. Through demonstration guide leaners to play computer games to re-enforce keyboard and mouse skills."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Sources of Information",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.5.3.1",
+                  "content_standard": "Demonstrate understanding of sources of information",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.5.3.1.1",
+                      "indicator": "Demonstrate sending and sharing information",
+                      "exemplar": "Learners talk about where one can receive or send information, e.g. letter writing or text messaging, posters, newspapers, telephones calls, SMS etc. Ask learners to role-play a telephone conversation. NB: Recall content in B2 and add to it."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Technology in Communication",
+              "content_standards": [
+                {
+                  "content_standard_code": "B3.5.4.1",
+                  "content_standard": "Demonstrate understanding of the use of technology in the community (communication)",
+                  "indicators": [
+                    {
+                      "indicator_code": "B3.5.4.1.1",
+                      "indicator": "Identify the importance of technology in communication",
+                      "exemplar": "Learners talk about ways of communicating with others e.g. Story telling, conversations, gesturing etc. Learners talk about the importance of technology in communication, e.g. it is faster, it is saves money, it makes us contactpeopleeasily. Learners talk about how to protect technology tools in communication, e.g. handling with care, not leaving them in the Sun, cleaning them regularly. Learners practise how to use mobile phone to communicate politely e.g. how to make a call and how to receive a call. Learners talk about how to speak on phone politely."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class_level": "Basic 4",
+      "phase": "Upper Primary",
+      "strands": [
+        {
+          "strand_number": "1",
+          "strand_name": "ALL ABOUT US",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Nature of God",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.1.1.1",
+                  "content_standard": "Demonstrate understanding of the Nature of God as the Creator of human beings",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.1.1.1.1",
+                      "indicator": "Explain how special each individual is",
+                      "exemplar": "In groups, learners discuss how each person is created as unique and different from one another: some are short, tall, dull, intelligent, fair in complexion, black in complexion, etc. Learners demonstrate the uniqueness of each individual e.g. My name is Esi, I am black and beautiful, there is no one like me, I’m special for who I am, how I look and where I live. I am a Ghanaian. I am proud to be a Ghanaian. Use pictures/video clips to demonstrate the effects of destroying our bodies. Put learners into groups according to: height, colour, mass, intelligence, etc. Learners write how different they are from one another. Learners in groups discuss how they can use their God-given unique qualities: Serve God and human beings, protect and preserve the environment, live together in harmony, contribute to development. Learners talk about their aspiration and how they want to achieve that."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Myself",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.1.2.1",
+                  "content_standard": "Demonstrate understanding of self- awareness and living peacefully with others",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.1.2.1.1",
+                      "indicator": "Identify one’s strengths and weaknesses and how to promote interpersonal relations",
+                      "exemplar": "Learners talk about their abilities and weaknesses, e.g. of strengths: friendliness, kindness, confidence: e.g. of weaknesses: selfishness, shyness, timidity, lack of confidence. Learners talk about ways of initiating good interpersonal relationships, e.g. greetings, respect, tolerance, caring, showing appreciation, etc. Learners talk about ways of improving their abilities and overcoming their weaknesses e.g. education, constant, practice, training, counseling. Learners use their assertive skills to express their feelings about what disturbs/hurts the e.g. being polite to people, being respectful, being firm."
+                    },
+                    {
+                      "indicator_code": "B4.1.2.1.2",
+                      "indicator": "Mention reasons to live in harmony with one another as a responsible citizen",
+                      "exemplar": "Learners mention ways of living in harmony with one another, e. g. to promote peace and unity, law and order, growth and development, etc. In a think-pair-share session, learners talk about attitudes and behaviours that promote harmonious living at home, school, community, etc."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "My Family and the Community",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.1.3.1",
+                  "content_standard": "Demonstrate understanding of family relationships",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.1.3.1.1",
+                      "indicator": "Explain and appreciate the importance of being a committed member of the family",
+                      "exemplar": "Learners talk about family members e.g. mother, father, siblings, uncles, aunties, grandparents. Learners talk about behaviours expected of committed members of the family e.g. obedience, respect, dedication e.g. taking part in family activities, obedience to elders of the family, respect for family members, accepting responsibility (performing assigned duties), taking initiatives, helping needy relatives. Learners talk about the importance of being a committed family member e.g. to promote unity, to gain respect, to be considered a trustworthy person. Learners draw and colour a family member e.g. father, mother."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B4.1.3.2",
+                  "content_standard": "Recognise and appreciate people in the community",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.1.3.2.1",
+                      "indicator": "Identify people in the community",
+                      "exemplar": "Learners talk about various people in the community e.g. Parents, Teachers, Pastors, Imams, Chiefs, Queens, Police, Traders, Drivers. Learners role play to bring out the characteristics of different people in the community, e.g. strangers, drug addicts, drunkards and people with questionable character and talk about people who are likely to help or harm people. Learners draw and colour different people in the community. Learners talk about how they can become good people in the community."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Home and School",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.1.4.1",
+                  "content_standard": "Demonstrate understanding of work as a civic responsibility",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.1.4.1.1",
+                      "indicator": "Explain importance of education and work as a responsible citizen",
+                      "exemplar": "Learners in groups talk about the importance of work at home, school and the community Learners talk about how education is linked to work e.g. Education opens avenues to get work to do Education opens minds to set up work Education provides skills to manage work Learners compose a song on the importance of education Learners tell stories of individuals who have been able to create their own jobs"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "2",
+          "strand_name": "ALL AROUND US",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "The Environment and the Weather",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.2.1.1",
+                  "content_standard": "Demonstrate knowledge of environmental safety",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.2.1.1.1",
+                      "indicator": "Explain ways of making the environment safe",
+                      "exemplar": "Learners talk about ways of ensuring safety in the environment e.g. keeping the environment clean, planting trees, good sanitation, good roads, safe drinking water, reduce usage of chemicals, reduce burning of things. Show pictures and video clips on human activities that do not make the environment safe: illegal mining (galamsey), indiscriminate cutting down of trees (deforestation), pollution of the air and water bodies, throwing plastic bags around. Learners in groups play games or engage in activities/projects that teach ways of ensuring safety in the community e.g. preventing flooding, preventing drowning, preventing fire outbreaks by putting off electrical gadget after use, make fire extinguisher available in homes, preventing road accidents, keeping the home and classroom or school clean, planting trees, recycling waste paper and plastics."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B4.2.1.2",
+                  "content_standard": "Demonstrate knowledge of reducing environmental pollution",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.2.1.2.1",
+                      "indicator": "Prevent pollution on the environment by performing simple activities,",
+                      "exemplar": "Learners discuss human activities which pollute the land, water and air such us bush burning, smoke from vehicles and factories and dust from quarry and construction sites. Learners in groups talk about the effects of pollution on the environment e.g. i. Heat ii. Health hazards iii. Depletion of natural habitats for animals iv. Flooding Pollution Air Land Water Learners play games or do activities that teach the importance of reducing air, water of land pollution."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B4.2.1.3",
+                  "content_standard": "Recognise the sun as an important body in our global environment.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.2.1.3.1",
+                      "indicator": "Describe the sun as the source of light and heat to the earth",
+                      "exemplar": "Learners discuss the sun as the ultimate source of energy and life on earth and learn more facts about the sun: it is a star, it is at the centre of the solar system, the earth moves round the sun, the sun is 149.6 kilometers from the earth, it is over one million times bigger than the earth. Moon Sun Earth (Round Object) (Torchlight) (Learner holds out) Reflec Learners conduct the above experiment or engage in other activities to show how we get light and heat from the sun. Learners talk about some of the ways they can protect themselves against sun rays: use umbrella, do not wear heavy clothes, do not wear black and red cloths, wear white, cream, sea blue clothes on sunny days to reflect the heat. Learners reflect on human activities that can lead to increase in the sun’s heat on the earth."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Plants and Animals",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.2.2.1",
+                  "content_standard": "Demonstrate understanding of how living and non-living things in the environment are related.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.2.2.1.1",
+                      "indicator": "Explore the relationship between living and non-living things in the environment",
+                      "exemplar": "Learners in groups, discuss the relationship between the following living and non-living things: i. Plants and soil ii. Plants and sunlight iii. Plants and water iv. Humans and air v. Humans and water vi. Humans and land"
+                    },
+                    {
+                      "indicator_code": "B4.2.2.1.2",
+                      "indicator": "Recognise the need to preserve living and non-living things in the environment as a responsible",
+                      "exemplar": "Through group work guide learners to play games and use specific examples to talk about the importance of living and non-living things to humans. e.g. Plants provide oxygen, food, medicine, fuel wood, clothes. Animals provide food, medicine, manure, clothes. Water is used for drinking, washing, cooking, river transport, manufacturing of industrial goods."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Map Making and Land Marks",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.2.3.1",
+                  "content_standard": "Demonstrate knowledge of the physical features of the school",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.2.3.1.1",
+                      "indicator": "Map the school environment",
+                      "exemplar": "Learners identify the key features of the school environment e.g. classroom blocks, canteen, library, playground, computer laboratory Learners draw a sketch map of the school and indicate key features on it"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Population and Settlement",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.2.4.1",
+                  "content_standard": "Demonstrate understanding settlements patterns in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.2.4.1.1",
+                      "indicator": "Describe the nature of settlements in Ghana.",
+                      "exemplar": "Learners discuss the importance of settlements e.g. people live with other people, we do not live in vacuum, for protection, for pooling resources together etc. Learners discuss and write about features that they will consider in choosing a good settlement that would make life easier and comfortable such areas free of floods, access to local raw materials, local water supply for drinking and washing and access to roads and transportation. Learners engage in activities that teach them to help keep their settlements safe, peaceful and clean."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "3",
+          "strand_name": "OUR BELIEFS AND VALUES",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Worship",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.3.1.1",
+                  "content_standard": "Recognise the importance of prayer, worship and other acts of worship",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.3.1.1.1",
+                      "indicator": "Show obedience and respect to a supreme being. through prayer and worship",
+                      "exemplar": "Learners talk about why we worship God: to draw closer to God, to communicate with God, to show obedience to God, etc. Learners talk about the forms of worship in the three main religious groups in Ghana: Christianity, Islam and Traditional: praying, singing, pouring libation, reading scriptures, etc. Learners engage in activities: role play, play games, recite prayers, read scriptures, watch videos, or look at pictures/videos – that teach ways of worship to show respect and obedience to God among the three major religious groups. Learners draw and model a worship scene."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Festivals",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.3.2.1",
+                  "content_standard": "Explore the Significance of cultural practices, traditions and celebrations in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.3.2.1.1",
+                      "indicator": "Identify celebrations, positive cultural practices and traditions of different cultures in Ghana",
+                      "exemplar": "Learners talk about celebrations and traditions of different cultures in the community: Christmas, Easter, Eid-Ul-Fitr, Eid-Ul-Adha, Odwira, Aboakyir, etc. Learners use pictures, charts or video clips to demonstrate activities of celebrations and traditions of different cultures. Learners create stories, songs, poems, that teach them about the importance of celebrations and traditions different cultures of where they come from. e.g. Christmas teach us about the birth of Christ. Ohum festival teach us about the time for harvesting yam. Some celebrations remind us where our ancestors came from: Hogbetsotso. Learners prepare traditional foods such as kenkey and fried fish, banku and okro stew, fufu and palm soup, tuo-zafi or sew traditional clothing for celebration for display or reflect and write about traditions their parents have passed down to them."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Basic Human Rights",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.3.3.1",
+                  "content_standard": "Demonstrate understanding of human rights a citizen",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.3.3.1.1",
+                      "indicator": "Explain fundamental human rights of a child",
+                      "exemplar": "Learners explain human rights e.g. human rights are rights that acknowledge the dignity and worth of an individual and ensure that equal right and opportunities are available to all without discrimination. Learners discuss their rights under equality e.g. right to life, right to family, right to protection. Learners compose songs and rhymes on fundamental human rights in Ghana. Learners develop posters describing fundamental human rights of a child using pictures and internet."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Being a Leader",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.3.4.1",
+                  "content_standard": "Recognise leadership as an important value and civic duty",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.3.4.1.1",
+                      "indicator": "Describe leadership as a valuable skill",
+                      "exemplar": "Learners recall leaders in the community and others they know of (Jesus Christ, Mohammed, - Okomfo Anokye, Togbui Tsali, President Mahama, Kwame Nkrumah, Edward Akuffo- Addo, Jerry John Rawlings, John Kofi Agyekum Kufour, John Evan Atta-Mills Yaa Asanteman etc.) and talk about their good leadership qualities: Setting good examples, inspiring people to be better, having clear vision, ability to communicate and understand, maintain positive attitude, take risks responsibly, make good decisions, encourage team activities. Learners role play or engage in other leaders’ activities that teach good leadership skills in the home, school and community such as developing self- confidence to needed to lead class members, making decisions about food to eat, as telling stories about Jesus and Mohammed. Learners discuss stories about religious personalities and other community leaders who show examples of good leadership."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "4",
+          "strand_name": "OUR NATION GHANA",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Being a Citizen",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.4.1.1",
+                  "content_standard": "Demonstrate good manners at appropriate places",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.4.1.1.1",
+                      "indicator": "Show good manners in the home, school and community",
+                      "exemplar": "Learners talk about the importance of observing good manners or etiquette in the home such as observing good table manners, greetings, helping others, showing respect and obedience to parents, teachers, school authorities, elders and rulers, respect for the elderly, obedience to authority, respect the Constitution of Ghana. Learners play games, role play or engage in other activities that teach good manners and etiquette in the home, school and the community. Learners talk about the importance of good manners: It ensures law and order in society. It helps everyone develop good moral life. It encourages hardworking. It encourages people to be patriotic etc. Learners think-pair-share to write essays on good deeds: • Why should I be courteous?"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B4.4.1.2",
+                  "content_standard": "Demonstrate understanding of who a citizen is",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.4.1.2.1",
+                      "indicator": "Identify the characteristics of a responsible citizen",
+                      "exemplar": "Discuss with learners the types of citizens e.g. i. Active citizen An active citizen is an individual who contributes to the well-being of his or her community. ii. Passive citizen A passive citizen is an individual who does not contribute to the well-being of his or her community. Learners through think-pair-share to talk about the characteristics of a responsible citizen, e.g. i. obey rules and regulations ii. diligence iii. patriotism iv. honesty v. respect vi. hard work vii. commitment viii. listening/tolerance to other view points Learners, in groups, identify the characteristics of a good citizen. Case study Teacher uses case study approach to raise a variety of issues, e.g. A pupil finds money in the classroom and keeps it instead of finding the owner. Pupils to react and state their views on this issue."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B4.4.1.3",
+                  "content_standard": "Demonstrate understanding of commitment as a civic value and responsibility",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.4.1.3.1",
+                      "indicator": "Become committed to duties and responsibilities",
+                      "exemplar": "• Learners explain commitment: A promise, agreement, or understanding you make to/with someone or something. • Learners mention the ways by which they are expected to show commitment. • For example: • Show commitment to God such as praying everyday and reading scriptures, helping others showing charity. • Show commitment to the family duties such as keeping room clean and taking care of pets. • Showing commitment to school work by doing homework, keeping the classroom neat, and coming to school everyday. • Learners role play scenarios or engage in other activities that show the benefits for showing commitment. • We show respect to God, teachers, parents and leaders. • We develop positive self-identity. • We develop good relationships etc."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Authority and Power",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.4.2.1",
+                  "content_standard": "Demonstrate respect for people with authority and power",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.4.2.1.1",
+                      "indicator": "Show respect and obedience to those in authority",
+                      "exemplar": "Learners identify people (can use films and pictures) with authority and power in the community: parents, e.g. Home: parents, grandparents uncles, aunties School: headteacher, teachers, prefects Community: chiefs, pastors, Imams, Assembly members, police State: President, Speaker of Parliament, Members of Parliament. Learners talk about why they should respect and obey people in authority: e.g. to promote unity, peace and harmony, to avoid punishment. In groups, learners talk and write about why they should obey authority. Learners present their work for class discussion."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Responsible use of Resources",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.4.3.1",
+                  "content_standard": "Demonstrate understanding of responsible use of water",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.4.3.1.1",
+                      "indicator": "Identify ways to use water responsibly",
+                      "exemplar": "Using pictures/videos, learners discuss ways to use water responsibly e.g. close the tap after fetching water, do not use treated water for watering plants Learners compose songs and play games on how to use water responsibly Learners draw people using water responsibly Learners form clubs to serve as ambassadors for responsible use of water"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Farming in Ghana",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.4.4.1",
+                  "content_standard": "Know about gardening basics such as preparing healthy soil and nursing activities for crop production (seed bed preparation)",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.4.4.1.1",
+                      "indicator": "Prepare nursery beds nurse seeds, transplant seedlings and maintain small gardens",
+                      "exemplar": "Learners talk about the importance of gardening. Learners undertake visits to vegetable gardens of farms or look at pictures of vegetable and fruit farms and talk about different vegetables farmers in Ghana grow. Learners undertake practical activities in the home or school that will teach them how to prepare healthy soil for nursing seeds and prepare seedbeds, how to nurse and transplant seedlings, and how to care for small gardens of eggs, pepper, onion, cabbage, lettuce, okro, etc. Note: learners use the opportunity to learn good agricultural practices such as: Using the right tools in preparing nursery beds/bags. Filling nursery beds/boxes/poly bags with fertile soil in preparation for nursing seeds. Nursing the seeds in the soil at the required depth and water them."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "5",
+          "strand_name": "MY GLOBAL COMMUNITY",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Our Neighbouring Countries",
+              "content_standards": [
+                {
+                  "content_standard_code": "B4.5.1.1",
+                  "content_standard": "Demonstrate knowledge of the cultural exchanges between Ghana and her neighbours",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.5.1.1.1",
+                      "indicator": "Describe cultural exchanges between Ghana and her neighbours",
+                      "exemplar": "Learners mention common cultural practices between Ghana and her neighbours e.g. language, food, farming Learners in groups describe common festivals and other cultural activities between Ghana and her neighbours e.g. Christmas, Eid-ul- Adha Food: gari, cassava, yam Dressing: kaba and slit, smock"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B4.5.1.2",
+                  "content_standard": "Demonstrate knowledge of rocks",
+                  "indicators": [
+                    {
+                      "indicator_code": "B4.5.1.2.1",
+                      "indicator": "Explain the uses of rocks",
+                      "exemplar": "Learners discuss the importance of rocks e.g. building houses and constructing roads Learners role play some of the uses of rocks"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class_level": "Basic 5",
+      "phase": "Upper Primary",
+      "strands": [
+        {
+          "strand_number": "1",
+          "strand_name": "ALL ABOUT US",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Nature of God",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.1.1.1",
+                  "content_standard": "Demonstrate understanding of the uniqueness of human beings among God’s creation",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.1.1.1.1",
+                      "indicator": "Explain that human beings are unique compared to other creatures",
+                      "exemplar": "Learners recall and retell stories about Creation. They talk about the nature of God as the Creator, the all-knowing, powerful and creator of all things. Learners look at themselves, pictures of different human beings, and animals and reflect on how they are different from animals and present their findings to the class for discussion. Learners in groups reflect and make a poster on the characteristics of human beings that make them different from other creatures e.g. having a unique personality, ability to be creative and think rationally, ability to communicate and collaborate, ability to exercise judgement and make choices between right and wrong, ability to learn. Learners display their posters for class discussion and peer-review. Learners reflect on why God created human beings and why God made man different from other creatures. Learners debate on the topic ‘animals do not reason’."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Myself",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.1.2.1",
+                  "content_standard": "Demonstrate understanding of positive attitudes towards the changes that occur during adolescence",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.1.2.1.1",
+                      "indicator": "Describe changes that occur during adolescence",
+                      "exemplar": "Learners brainstorm on the term, Adolescence e.g. Young people are people within the ages 10 -24 and the adolescent falls within this group. Adolescence is a period of transition between childhood and adulthood. It occurs between the ages of 10 and 19 years (WHO, 1968). Group learners in their sex groups to discuss the changes that take place in their own sex during adolescence and present to class e.g. Physical changes in boys e.g. breaking of voice, broadening of the chest, enlargement of testes and penis, growth of armpit, facial and pubic hair, acquisition of excess energy, acne (pimples) may develop on the face, growth in height and weight, Some physical changes in girls e.g. development of breast, broadening of hips, growth of armpit and pubic hair, onset of ovulation and menstruation, acquisition of excess energy, growth in height and weight, acne (pimples) on the face. Some emotional and psychological changes in both boys and girls e.g. easily irritated (anger), worry/fear, love (strong attachment to the opposite sex), shyness, excitement, happiness/sadness, adventurous"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "My Family and the Community",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.1.3.1",
+                  "content_standard": "Demonstrate understanding of how to be committed to one’s Family",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.1.3.1.1",
+                      "indicator": "Explain the need to be a committed member of the family",
+                      "exemplar": "Learners mention behaviours and attitudes needed to be a committed family member e.g. taking part in family activities, obedience to elders of the family, respect for family members, accepting responsibility (performing assigned duties), taking initiatives, helping needy relatives, be present at family meetings, respond to family needs, etc. Learners talk about the need to be a committed family member e.g. to promote unity, to gain respect, to bring unity and peace in the family, to strengthen the family support system, to be considered a trustworthy person, etc. Learners role play commitment to the family. The role play should have as a climax reward for being committed."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B5.1.3.2",
+                  "content_standard": "Show understanding of staying safe on the road",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.1.3.2.1",
+                      "indicator": "Identify things to do to stay safe on roads",
+                      "exemplar": "Learners talk about the things they need to know to stay safe on the road e.g. traffic light, road signs, stick to the pavement, do not walk on the road, crossing road only at the pedestrian crossing Learners visit the nearest traffic light/ lollipop or watch pictures/video clips of the use of traffic lights/lollipop Learners in groups discuss and present their findings on the use of the traffic lights/lollipop Learners demonstrate the use of traffic lights/lollipop e.g. yellow means get ready to stop, red means stop, and green means go Learners draw and colour the traffic light"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B5.1.3.3",
+                  "content_standard": "Demonstrate understanding of gender related issues in the environment",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.1.3.3.1",
+                      "indicator": "Explain how gender equity can be promoted",
+                      "exemplar": "In groups learners work to elicit gender stereotypes in their community. Learners, in groups identify roles that are to be performed by the sexes. Learners discuss and cross out responses the class considers as stereotypes. Learners discuss some gender issues in the community and how they affect the: i. Individual ii. Community iii. Nation building e.g. widowhood rites, trokosi, witch camps etc. Learners find out from parents and other people in the community some of the customs they consider discriminatory. In groups, learners discuss and present their findings in class. Learners in groups discuss how they will promote gender equity in their community. e.g. women empowerment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Home and School",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.1.4.1",
+                  "content_standard": "Demonstrate understanding of skills for using peer groups for the benefit of the community",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.1.4.1.1",
+                      "indicator": "Describe skills for dealing with peer pressure",
+                      "exemplar": "Learners talk about the benefits of belonging to good peer groups e.g. learning new things, respectfulness, obedience, achieving goals, being courteous Learners discuss the dangers of belonging to bad peer groups e.g. drink alcohol, take drugs, have pre marital sex Learners role play a scenario in which an older pupil is putting pressure on a younger one to do any of the following: i. drink alcohol ii. take drugs iii. have pre marital sex"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "2",
+          "strand_name": "ALL AROUND US",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "The Environment and the Weather",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.2.1.1",
+                  "content_standard": "Demonstrate understanding of human activities that contribute to abundant greenhouse gases in the atmosphere",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.2.1.1.1",
+                      "indicator": "Record human activities that cause over concentration of greenhouse gases and climate change",
+                      "exemplar": "Learners explain climate change and human adaptations. Learner list human activities in their community that contribute to the emission of greenhouse gases e.g. deforestation, application of fertilizers, smoke from vehicles, bush burning, burning of refuse and charcoal, smoke from industries. Learners talk about how the atmosphere can be preserved for the provision of quality air, e.g. tree planting, do not cut trees, do not burn refuse etc."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B5.2.1.2",
+                  "content_standard": "Demonstrate understanding of how to care for the environment",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.2.1.2.1",
+                      "indicator": "Explain ways to care for the environment",
+                      "exemplar": "Learners talk about the human activities in the environment. Show pictures and video clips on human activities that destroy the environment: illegal mining (galamsey), indiscriminate cutting down of trees (deforestation), pollution of water bodies, air pollution, etc. Learners write the effects of human activities on the environment: climate change – heat, floods, rain storms, less rainfall, famine, draught, etc. Using Think-Pair-Share, learners talk about ways of caring for the environment through: tree planting, proper disposal of waste, legal mining, clean-up exercises, avoiding environmental pollution, etc. Learners in groups do a project on any of the following: clearing a rubbish dump in the school, planting trees, checking erosion, clearing choked gutters, etc. Learners discuss the importance of caring for the environment: It helps to improve climatic conditions such as oxygen, balanced temperature on earth, etc. Let learners present their work in class for discussion. Learners design posters and flyers in groups to create awareness on cleanliness in their school."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B5.2.1.3",
+                  "content_standard": "Demonstrate knowledge of the shape of the earth",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.2.1.3.1",
+                      "indicator": "Describe the shape of the earth",
+                      "exemplar": "Learners use the globe to study the shape of the earth Learners watch pictures/videos illustrating the shape of the earth–picture and video of an approaching ship Learners sketch the globe to illustrate the shape and angle of the earth on its axis"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Plants and Animals",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.2.2.1",
+                  "content_standard": "Demonstrate knowledge of animal housing and how to care for pets",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.2.2.1.1",
+                      "indicator": "Design and make a simple animal house and keep a pet",
+                      "exemplar": "Learners watch pictures/films on different housing for domestic animals and pets or visit farms in the community to observe different types of housing for animals e.g. sheep, goats, rabbits, poultry and pigs. Learners engage in practical activities to design and make simple animal houses such as: pens for goats and sheep coop for hen cage for dog Learners sketch domestic animals and their housing Learners talk about values of keeping animals such as learning to become responsible and committed to hardwork, etc."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Map Making and Land Marks",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.2.3.1",
+                  "content_standard": "Demonstrate knowledge of major landmarks in the community",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.2.3.1.1",
+                      "indicator": "Locate major land marks on a sketch map of the community",
+                      "exemplar": "Learners identify major land marks in the community e.g. the school, post office, police station church, mosque Using landmarks, learners take turns in showing directions to places in the community Learners sketch a map of the community indicating major landmarks"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Population and Settlement",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.2.4.1",
+                  "content_standard": "Demonstrate knowledge of the features of rural settlements",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.2.4.1.1",
+                      "indicator": "Explain the features of rural settlements",
+                      "exemplar": "Learners talk about the features of rural and urban settlements e.g. in rural settlements there is small population, few buildings, people living far apart. In urban settlements the population is large, there is large market. Learners in groups talk about the main activities in the rural and urban settlements of Ghana. What can do to get food and money e.g. rural settlement: crop farming, animal rearing, hunting Learners draw a rural and urban settlements, showing some features."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "3",
+          "strand_name": "OUR BELIEFS AND VALUES",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Worship",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.3.1.1",
+                  "content_standard": "Appreciate the importance of prayer, worship and other acts of worship",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.3.1.1.1",
+                      "indicator": "Identify the moral significance of Sacred Passages and Oral Traditions in the three main religions",
+                      "exemplar": "Learners recall the modes of worship (charity, prayer, song ministration, evangelism,) and give reasons why we worship: human beings are under the authority of the Creator, we demonstrate that we depend on God for survival, etc. Learners listen to and sing religious songs of the three major religions in Ghana. Learners recite selected passages and, or oral traditions e.g.: The Ten Commandments (Exodus 20), Al-Fathiha’, Folktales, etc., and show how they can apply them in their daily lives. Learners relate the moral values they have learned to their lives e.g. honesty, sacrifice, dedication, commitment, forgiveness, etc."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Festivals",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.3.2.1",
+                  "content_standard": "Demonstrate knowledge of Celebrations in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.3.2.1.1",
+                      "indicator": "Describe various celebrations in Ghana",
+                      "exemplar": "Learners talk about types of celebrations in Ghana e.g. Birthday, Indolence Day, Naming babies, festivals Learners talk about importance of celebrations in Ghana: teaches about love and sacrifice, unity, brotherliness, appreciation, generosity, kindness, forgiveness, bravery, reconciliation Learners role play various celebrations, showing important activities like sharing, reconciliation, unity and brotherliness, etc. Learners write essay on any of the celebrations"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Basic Human Rights",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.3.3.1",
+                  "content_standard": "Demonstrate understanding of how to respect human rights as a citizen",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.3.3.1.1",
+                      "indicator": "Describe fundamental human rights in the family",
+                      "exemplar": "Learners describe fundamental human rights as a family member e.g. right to live with family, right to guardianship, right to education, right to health Learners compose songs and rhymes on the right to belong to a family Learners develop posters describing the right to education using pictures or the internet"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Being a Leader",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.3.4.1",
+                  "content_standard": "Show Understanding of the Ministry of the major religious leaders",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.3.4.1.1",
+                      "indicator": "Describe the key events in the Ministry of the leaders of the three religions",
+                      "exemplar": "Learners describe the key events associated with the ministry of the leaders of the three main religions: i. The Lord Jesus Christ–Baptism, temptation, call of the disciples, teaching, etc. ii. The Holy Prophet Muhammad (S.A.W.) –call, triumphant entry to Makkah etc. iii. Traditional Leader–training, teaching, etc. In groups, learners role-play some aspects of the Ministry of: a. The Lord Jesus Christ b. The Holy Prophet Muhammad c. A Traditional Religious Leader Learners in groups to identify the significant roles by the religious leaders their ministries: obedience; commitment; patience, leadership, sacrifice etc. In groups, learners dramatise portions of the scripture that depict moral lessons, e.g. submissiveness, humility, loyalty, etc., and how they can emulate such values as individuals."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "4",
+          "strand_name": "OUR NATION GHANA",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Being a Citizen",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.4.1.1",
+                  "content_standard": "Show understanding of attitudes needed for effective citizenship",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.4.1.1.1",
+                      "indicator": "Describe the attitudes needed for effective citizenship",
+                      "exemplar": "Learners identify attitudes necessary for effective citizenship, e.g. compromise, tolerance, collaboration, dialogue, teamwork, etc. Learners role play the importance of living in harmony with others, e.g. peaceful coexistence, unity, love, respect."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B5.4.1.2",
+                  "content_standard": "Demonstrate an understanding of how responsible citizens, can contribute to national development",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.4.1.2.1",
+                      "indicator": "Discuss the importance of being a responsible citizen in the nation",
+                      "exemplar": "Learners describe attitudes and behaviours that show that a person is responsible e.g. obedience to rules and regulations, respect others, accepting responsibility (performing assigned duties), taking initiatives, helping needy people. Learners discuss the importance of being a responsible citizen e.g. to promote unity, to gain respect, to be considered a reliable person, etc. Learners role-play activities of responsible citizens. Learners identify and talk about what they can do to help the country to develop."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B5.4.1.3",
+                  "content_standard": "Demonstrate understanding of unity in diversity",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.4.1.3.1",
+                      "indicator": "Demonstrate how diversity can promote national development",
+                      "exemplar": "Learners describe how ethnic diversity can promote national development e.g. promotion of tourism, sale of artefacts, inter-ethnic marriage Learners role play a scenario depicting cultural diversity e.g. display of various cultural activities at national gatherings"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Authority and Power",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.4.2.1",
+                  "content_standard": "Demonstrate knowledge of the need to obey and submit to authority",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.4.2.1.1",
+                      "indicator": "Recognise parents as source of discipline and character formation",
+                      "exemplar": "Learners talk about rules and regulations they are expected to follow at home Learners discuss why it is important to obey rules and regulations at home Learners identify ways by which they can be responsible: • be a good child to avoid punishment • emulate parents and other family members, etc. Learners role play responsible behaviours as parents and children at home. Learners write essays on how to become responsible adults."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B5.4.2.2",
+                  "content_standard": "Demonstrate understanding of the need for good governance",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.4.2.2.1",
+                      "indicator": "Explain and appreciate the importance of democratic governance",
+                      "exemplar": "Learners identify various persons and bodies who are responsible in governing their school e.g. headteacher, teachers, school prefects. Learners discuss the importance of good governance in their school. Learners in groups suggest ways in which school governance could be improved. Groups present their report in class. Class mock election Learners demonstrate how to elect a leader in a democratic way. Learners discuss why good governance is important for national development."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Responsible Use of Resources",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.4.3.1",
+                  "content_standard": "Demonstrate understanding of responsible use of water",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.4.3.1.1",
+                      "indicator": "Identify ways of keeping water bodies safe",
+                      "exemplar": "Learners discuss ways of keeping water bodies safe e.g. Do not throw rubbish into water bodies, do not wash in water bodies, do not defecate in water bodies Learners compose slogans and create poster on how to keep water bodies safe. Learners compose songs and rhymes on ways to keep water bodies safe."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Farming in Ghana",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.4.4.1",
+                  "content_standard": "Demonstrate understanding of basic farming practices (transplanting)",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.4.4.1.1",
+                      "indicator": "Participate in transplanting seedlings",
+                      "exemplar": "Learners prepare plant house or garden boxes/pots/trays, containers or garden beds for transplanting. Fill with fertile soil or plant medium; make holes at correct spacing and water ready for seedlings. Ensure that seedlings are ready for transplanting. Water seedlings before transplanting. Use the right tools e.g. hand trowel to lift seedlings from seedbed, use dibber to make holes at the right depth. Transplant seedlings in boxes/pots/trays, containers or garden beds. Visit transplanted seedlings daily to record number of leaves and height (growth) of transplanted seedlings. Use record to write weekly report"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "5",
+          "strand_name": "MY GLOBAL COMMUNITY",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Our Neighbouring Countries",
+              "content_standards": [
+                {
+                  "content_standard_code": "B5.5.1.1",
+                  "content_standard": "Demonstrate knowledge of the economic exchanges between Ghana and her neighbours",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.5.1.1.1",
+                      "indicator": "Describe the economic exchanges between Ghana and her neighbours",
+                      "exemplar": "Learners watch picture/videos of economic exchanges between Ghana and her neighbours e.g. trade, work Learners describe the types of goods exchanged between Ghana and her neighbours e.g. tomatoes, onions, clothes Learners write essays on the importance of the exchange of goods e.g. for food, clothes"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B5.5.1.2",
+                  "content_standard": "Demonstrate knowledge of the Rotation and Revolution of the Earth",
+                  "indicators": [
+                    {
+                      "indicator_code": "B5.5.1.2.1",
+                      "indicator": "Describe the rotation and revolution of the Earth",
+                      "exemplar": "Learners explain rotation and revolution of the Earth Learners undertake activities describing the rotation of the earth on its axis and revolution of the earth round the sun. Learners demonstrate the solar and lunar eclipses. i. Use learners to represent the sun, moon and earth. ii. Have the moon (learner 1) walk in circles around the earth (learner 2). iii. Have the earth (learner 2) walk around the sun (learner 3) while the moon (learner 1) maintains its orbit. iv. When the moon (learner 1) passes between the sun (learner 3) and the earth (learner 2) to create a shadow, solar eclipse is formed. Discuss their findings on the experiment in groups. Present group findings to the class."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class_level": "Basic 6",
+      "phase": "Upper Primary",
+      "strands": [
+        {
+          "strand_number": "1",
+          "strand_name": "ALL ABOUT US",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Nature of God",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.1.1.1",
+                  "content_standard": "Demonstrate understanding of the Nature of God as the Creator",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.1.1.1.1",
+                      "indicator": "Describe the attributes of God",
+                      "exemplar": "Learners in groups discuss the attributes of God e.g. love, patience, merciful, Omniscient- All-knowing. Learners role play scenarios to reflect the attributes of God in their lives. Learners write essays on the attributes of God in relations to themselves."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Myself",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.1.2.1",
+                  "content_standard": "Demonstrate understanding of challenges that occur during adolescence",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.1.2.1.1",
+                      "indicator": "Explain problems associated with adolescence",
+                      "exemplar": "Learners talk about and list changes that occur during adolescence Learners think-pair-share on challenges associated with adolescence Learners illustrate challenges facing adolescence using the Future’s Wheel e.g. i. engaging in sexual activity can result in ii. acquiring sexually transmitted infections (STIs) including HIV iii. teenage pregnancy and parenthood iv. streetism and poverty v. drug use and abuse vi. negative peer pressure leading to criminal activities"
+                    },
+                    {
+                      "indicator_code": "B6.1.2.1.2",
+                      "indicator": "Explain how to manage the problems that occur during adolescence.",
+                      "exemplar": "Learners in groups discuss how to manage the challenges that come with changes during adolescence. e.g. i. counselling from a responsible adult ii. discussing problems with peers and siblings iii. dressing in a modest way to avoid enticing the iv. opposite sex v. being assertive (self-confidence to say ‘NO’ to premarital vi. sex and other actions which may destroy vii. your future plans) viii. respecting the sexual rights of others ix. not forcing to have sex with pupils, etc. Groups to present reports for class discussion"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B6.1.2.2",
+                  "content_standard": "Demonstrate understanding of personal hygiene during adolescence",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.1.2.2.1",
+                      "indicator": "Explain how to maintain personal hygiene during adolescence",
+                      "exemplar": "Learners think-pair-share on how to maintain personal hygiene during adolescence e.g. i. keeping their teeth clean ii. bathing regularly and using lime/deodorant iii. keeping their clothes clean iv. keeping their rooms and environment clean v. taking good health care of their genital organs vi. changing their pads regularly during menstruation vii. Keeping healthy and happy Learners discuss how adolescent problems affect national development e.g. i. The most active segment of the population (between 15-45 years) can be affected by STIs ii. Productivity decreases iii. Increase in cost of health care iv. Increases the number of people in the poverty bracket v. Increase in crime wave due to drug abuse resulting in insecurity in community vi. Educate the young people to be responsible"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B6.1.2.3",
+                  "content_standard": "Demonstrate how adolescents can harness their potentials to achieve their goals in life",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.1.2.3.1",
+                      "indicator": "Explain how to prepare and accomplish aspirations in life",
+                      "exemplar": "Learners identify what they want to become in life and discuss why they chose particular vocations. Learners share their views about how they intend to prepare themselves towards achieving their aspirations. Learners in groups discuss things that could prevent them from achieving their goal e.g. HIV/AIDS, early pregnancy and motherhood or fatherhood, loss of a parent etc. Learners role play scenarios on how to overcome challenges that could prevent them from accomplishing their aspirations. Learners write essay on skills necessary for achieving aspirations"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "My Family and the Community",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.1.3.1",
+                  "content_standard": "Demonstrate understanding of attitudes and behaviours of a responsible family member",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.1.3.1.1",
+                      "indicator": "Explain the need for cordial relationships among family members",
+                      "exemplar": "Learners in groups, discuss attitudes and behaviours of a responsible family member: i. taking part in family activities responsibly ii. obedience to elders of the family iii. respect for family members iv. accepting responsibility (performing assigned duties) v. taking initiatives vi. helping needy relatives Learners discuss the importance of being committed to the family: i. to promote unity ii. to gain respect iii. to be considered a trustworthy person iv. to uplift family image etc. Learners engage in role-play and other activities that will teach them to become family members who are committed e.g. mock family meetings, naming ceremonies"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Home and School",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.1.4.1",
+                  "content_standard": "Demonstrate knowledge of food safety practices",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.1.4.1.1",
+                      "indicator": "Identify ways of promoting food safely",
+                      "exemplar": "Learners discuss ways of ensuring food safely e.g. wash hands well, cover food well, serve in clean plates, serve cooked food hot Learners demonstrate how to cook and serve hot food safely Note Teacher uses the lesson as an opportunity to engage learners in food safety practices and table manners"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "2",
+          "strand_name": "ALL AROUND US",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "The Environment and the Weather",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.2.1.1",
+                  "content_standard": "Demonstrate understanding of the importance of trees in our environment",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.2.1.1.1",
+                      "indicator": "Plant trees in their communities as a civic duty",
+                      "exemplar": "Learners discuss the importance of trees in their communities e.g. clean air, shade Project Learners undertake a tree planting project in the school to check erosion or provide shade Project activities include: a visit to the forestry commission for seedlings Planting the seedlings and take care of them in the school Write down the processes about their project e.g. daily watering, measuring the height of the trees weekly, number of leaves"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Plants and Animals",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.2.2.1",
+                  "content_standard": "Demonstrate understanding of the importance of animals to plants in the environment",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.2.2.1.1",
+                      "indicator": "Explain the importance of animal waste to plants",
+                      "exemplar": "Learners watch pictures/videos of manure and discuss the importance of manure e.g. soil fertility Obtain different plant and animal waste from the community and use such materials to prepare manure."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Map Making and Land Marks",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.2.3.1",
+                  "content_standard": "Demonstrate understanding of the map of Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.2.3.1.1",
+                      "indicator": "Identify the political regions on a sketch map of Ghana",
+                      "exemplar": "Learners talk about the political regions of Ghana e.g. the sixteen regions, their names and capitals. Learners show the locations of the political regions on a sketch map of Ghana. Observe a map of Africa and write out the countries, which border Ghana to the North, East and West. Compose a song that locates the position of Ghana in relation to other countries along the Coast of West Africa. “From Senegal to Gambia…Benin to Nigeria”."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Population and Settlement",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.2.4.1",
+                  "content_standard": "Show understanding of internal migration in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.2.4.1.1",
+                      "indicator": "Describe internal migration in Ghana",
+                      "exemplar": "Learners explain migration as the movement of people from one place to another with the intention of settling there. Migration may be individual, family units or large groups. Learners in groups discuss the patterns of internal migration in Ghana e. g. movement from the north to the south, movement from the south to the north, movement to commercial and industrial towns, movement to cash crop farming areas. Learners brainstorm the reasons for migration Ghana e.g. better living conditions, to find work, for marriage, Inadequate road networks, lack or inadequate social amenities (hospital, portable drinking water, schools and electricity). Learners show the migration pattern on a sketch map of Ghana. Learners brainstorm and come out with challenges associated with urban settlements: a) poor sanitation b) environmental pollution c) traffic congestion In groups discuss measures that can be taken to solve challenges associated with rural and urban settlements. E.g. provision of social amenities in the rural areas, creation of job opportunities for both rural and urban areas."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "3",
+          "strand_name": "OUR BELIEFS AND VALUES",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Worship",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.3.1.1",
+                  "content_standard": "Demonstrate understanding of the importance of prayer, worship and other acts of worship",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.3.1.1.1",
+                      "indicator": "Describe the importance of prayer in our lives",
+                      "exemplar": "Learners discuss the meaning of prayer: a communication between the worshipper and the object of worship. Learners talk about the types of prayer: Christianity– thanksgiving, intercession, supplication, confession, etc. Islam– Salat (five daily compulsory prayers), congregational (Ju`mah), etc. Traditional– thanksgiving, intercession, supplication, confession, etc. Learners discuss the importance of prayer: • brings us closer to God • It shows our dependence on God, etc. Learners demonstrate how prayer is done in the three major religions."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Festivals",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.3.2.1",
+                  "content_standard": "Demonstrate knowledge of the significance of celebrations in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.3.2.1.1",
+                      "indicator": "Identify two ways of making festivals beneficial to the communities",
+                      "exemplar": "Learners talk about ways of making celebrations of festivals beneficial to the communities e.g. use festival occasions to plan for development, encourage youth participation, gender and inclusivity, settle disputes, honour hardworking people, showcasing the culture of the people Learners draw a durbar of chiefs during festival celebrations"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Basic Human Rights",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.3.3.1",
+                  "content_standard": "Demonstrate understanding of fundamental human rights",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.3.3.1.1",
+                      "indicator": "Identify sources of help",
+                      "exemplar": "Learners discuss human rights abuses against children e.g. neglect, emotional abuse, physical and sexual abuse, child labour Learners discuss how to get help in case of abuse e.g. responsible adults, police (DOVVSU), Social Welfare, CHRAJ Learners discuss how to speak e.g. speak out and not keep quiet over an abuse Learners create posters speaking against child abuse and also show where to go for help in case of abuse"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Being a Leader",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.3.4.1",
+                  "content_standard": "Demonstrate understanding of the latter lives of the leaders of the three major religions in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.3.4.1.1",
+                      "indicator": "Narrate the story of the latter lives of the leaders of the major religions",
+                      "exemplar": "Learners discuss the latter lives of the religious leaders: i. Jesus Christ– triumphant entry to Jerusalem (Palm Sunday), Last Supper, Prayer at Gethsemane, arrest and trial, crucifixion, death and resurrection ii. The Holy Prophet Muhammad (S.A.W.) – triumphant entry into Makkah, farewell message, sickness and death iii. Traditional leader (e.g. Okomfo Anokye)–priesthood, miracles and other activities and death Show pictures or video clips on the latter lives of Jesus Christ and a traditional leader to learners Learners in groups explore moral lessons in the latter lives of the religious leaders which they can relate to their lives in nation building e.g. humility, forgiveness, faithfulness, obedience, perseverance, patriotism Learners role play the moral lessons they have learnt in the latter lives of the religious leaders"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "4",
+          "strand_name": "OUR NATION GHANA",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Being a Citizen",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.4.1.1",
+                  "content_standard": "Demonstrate understanding of behaviours and attitudes for peaceful living",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.4.1.1.1",
+                      "indicator": "Describe activities for peaceful living",
+                      "exemplar": "Learners discuss ways of living peacefully with each other e.g. love, tolerance, forgiveness, self-control Learners discuss the importance of peaceful living e.g. togetherness, security, development Learners engage in a role -play and other activities to demonstrate peaceful living people of different ethnic groups celebrating together"
+                    },
+                    {
+                      "indicator_code": "B6.4.1.1.2",
+                      "indicator": "Describe skills for resolving conflict in the",
+                      "exemplar": "Learners explain domestic violence and conflict Learners discuss the causes of domestic violence and conflict in the family Learners share experiences of domestic violence and conflict in the community Discuss the effects of domestic violence on the family Learners role play peaceful resolution of conflict in the school, family and community"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B6.4.1.2",
+                  "content_standard": ". Demonstrate understanding of the importance of social accountability",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.4.1.2.1",
+                      "indicator": "Explain the importance of public accountability",
+                      "exemplar": "Learners explain public accountability e.g. Public Accountability is a process by which people are held responsible for their actions and activities in the society Learners discuss the importance of public accountability in promoting social justice e.g. i. Peace building avoids conflicts. ii. When there are no conflicts people work together. iii. People see themselves as one people. iv. Everybody contributes to development. In groups learners identify ways by which people can be held accountable for their stewardship e.g. i. development of self-consciousness about accountability ii. ensuring compliance to rules and regulations iii. awareness that there are societal institutions to ensure your compliance e.g. court action, report to the police, etc."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Authority and Power",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.4.2.1",
+                  "content_standard": "Demonstrate understanding of the need to obey and submit to authority",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.4.2.1.1",
+                      "indicator": "Identify the role of children in promoting harmony with other family members",
+                      "exemplar": "Learners discuss what it takes to live in harmony. Learners in pairs, list roles they can play to promote harmony in the family: e.g. Children must be respectful, obedient, humble, etc. Let learners in pairs, list roles other family members can play to ensure harmony in the family. e.g. Relatives must be respectful, obedient, caring, protective, defensive, humble, etc. Ask learners to role-play the duties of their grandparents, uncles, cousins, aunts, etc., in moulding their character."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B6.4.2.2",
+                  "content_standard": "Demonstrate understanding of the need for good governance",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.4.2.2.1",
+                      "indicator": "Explain and appreciate the importance of democratic governance",
+                      "exemplar": "Learners identify various persons and bodies who are responsible in governing their school e.g. headteacher, teachers, school prefects. Learners discuss the importance of good governance in their school. Learners in groups suggest ways in which school governance could be improved. Groups present their report in class. Class mock election Learners demonstrate how to elect a leader in a democratic way. Learners discuss why good governance is important for national development. Learners discuss the features of democratic governance in Ghana e.g. tolerance, election of leaders, transparency. Learners discuss how individuals can promote democratic governance."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Responsible use of Resources",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.4.3.1",
+                  "content_standard": "Demonstrate understanding of individual responsibilities in protecting water bodies",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.4.3.1.1",
+                      "indicator": "Identify individual responsibilities in protecting water bodies",
+                      "exemplar": "Learners watch pictures/videos on strategies to protect water bodies. Learners discuss the pictures/videos and suggest individual responsibilities for protecting water bodies. Project Learners form protecting water bodies clubs to demonstrate their responsibilities in protecting water bodies. Learners undertake tree planting exercise along water bodies."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Farming in Ghana",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.4.4.1",
+                  "content_standard": "Demonstrate knowledge of job opportunities in the agricultural value chain",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.4.4.1.1",
+                      "indicator": "Describe the agricultural value chain and the job opportunities",
+                      "exemplar": "Learners discuss the meaning of agricultural value chain Learners talk about job opportunities in the agricultural value chain e.g. crop farming, livestock, fisheries Agro-chemicals industry, meat processing Learners write essays on their choice of job opportunities in the agricultural value chain."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "5",
+          "strand_name": "MY GLOBAL COMMUNITY",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Our Neighbouring Countries",
+              "content_standards": [
+                {
+                  "content_standard_code": "B6.5.1.1",
+                  "content_standard": "Demonstrate understanding of how Ghana cooperates with other nations",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.5.1.1.1",
+                      "indicator": "Explain how Ghana co-operates with other nations",
+                      "exemplar": "Learners recall countries that surround Ghana e.g. Togo, La Cote D’Ivoire, Burkina Faso. Learners identify countries surrounding Ghana on a map of West Africa. Learners discuss how Ghana co-operates with her neighbours e.g. trade, sports, political Learners talk about the reasons why Ghana should continue to co-operate with other nations e.g. i. Some ethnic groups cut across political boundaries. E.g. Ewes in Ghana, Togo and Benin; Sissalas in Ghana and Burkina Faso. ii. She cannot supply all her needs. As a developing nation, Ghana gets many goods and services from other nations e.g. petroleum from Nigeria, tomato from Burkina Faso, eggs from La Cote D’Ivoire. iii. Ghana also trades with some of her neighbours. e.g. Ghana used to sell electricity to Togo and Cote D’Ivoire. Learners dramatise the processes to follow in accepting help from other nations e.g. i. Be wise so that the help will not be used as way to control your country. ii. Find out whether the help will not lead to negative effects on individuals or the country. iii. Find out if there is a hidden motive. iv. Decide on whether your nation is willing to be a friend to the nation giving the help or not. Accept the help if it will not have negative effects on the nation."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B6.5.1.2",
+                  "content_standard": "Demonstrate understanding of climate change",
+                  "indicators": [
+                    {
+                      "indicator_code": "B6.5.1.2.1",
+                      "indicator": "Investigate the effects climate change on the environment",
+                      "exemplar": "Use video clips, field trips and pictures to help learners identify the effects of over concentration of greenhouse gases and climate change on the environment e.g. change in rainfall pattern, change in temperature, agriculture, health. Discuss human activities (e.g. bush burning, fumes from vehicles) in their community that contribute to the emission of greenhouse gases (e.g. carbon dioxide, methane, water vapour and nitrous oxide) (Whole-class discussion). Learners in groups suggest ways by which human beings can adapt to climate change"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

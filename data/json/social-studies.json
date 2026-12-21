@@ -1,0 +1,863 @@
+{
+  "subject": "Social Studies",
+  "total_indicators": 55,
+  "class_levels": [
+    {
+      "class_level": "Basic 7",
+      "phase": "Junior High School (CCP)",
+      "strands": [
+        {
+          "strand_number": "1",
+          "strand_name": "ENVIRONMENT",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "ENVIRONMENTAL ISSUES",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.1.1.1",
+                  "content_standard": "Demonstrate skills in dealing with environmental challenges",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.1.1.1.1",
+                      "indicator": "Examine ways of dealing with sanitation challenges in the environment",
+                      "exemplar": "1. Explain: i. Environment ii. Sanitation 2. Discuss the types of environment (physical and social). 3. Identify some environmental problems, including poor sanitation. 4. Examine cultural practices and their related problems for sanitation in the community. 5. Discuss the effects of poor sanitation practices 6. Identify different ways of managing sanitation problems. 7. Embark on a project with the aim of managing sanitation problems in the community."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.1.1.2",
+                  "content_standard": "Examine the sources of energy and demonstrate the skills of conserving energy in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.1.1.2.1",
+                      "indicator": "Examine the sources of energy.",
+                      "exemplar": "1. Explain energy. 2. Through the use of internet, videos or pictures, describe the sources of energy in Ghana, including fuel wood, hydro, solar and thermal. 3. In groups, categorise sources of energy into renewable and non-renewable. 1. Examine the benefits of using renewable energy. 2. Examine the benefits of using non-renewable energy sources. 3. In groups, let learners discuss and design posters to show how different sources of energy are used. 4. In groups, let learners discuss how sun or wind can be used to heat or perform work. 5. Through group discussion, come out with ways of using energy. 6. In groups, discuss why Ghana sometimes imports energy."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "MAPPING SKILLS",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.1.2.1",
+                  "content_standard": "Demonstrate a range of mapping skills",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.1.2.1.1",
+                      "indicator": "Demonstrate skills involved in mapping and locating places in the environment",
+                      "exemplar": "1. Explain the following concepts: “maps” and “scale”. 2. Identify types of maps, including street maps, maps showing landscape features and national maps using an atlas. 3. Explore the importance of maps to different people, including airline managers, fisherfolk, farmers and, for example, a family which has moved from a rural area to a city. 4. Identify components of maps, including north arrow, scale, map key allowing representation of physical features (including rivers, lakes, mountains and coastline) and human features (including settlements, plantations and industrial developments) using names, symbols and colours. 5. Sketch a map of the school compound, marking the main features. 6. Locate some important landmarks in the community using maps. For example, the bank is 500 metres north of the Junior High School."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "UNDERSTANDING OUR NATURAL WORLD",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.1.3.1",
+                  "content_standard": "Show understanding of the world around us",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.1.3.1.1",
+                      "indicator": "Examine major physical features of the earth",
+                      "exemplar": "1. Identify some major features of the earth such as mountain ranges, rivers, oceans, hot deserts and tropical rainforest. 2. With the use of maps, find the locations of the following major physical features: i. Mountain ranges, including Akuapim-Togo, Gambaga, Kwahu, Himalayas, Rockies, Andes and Alps ii. Rivers, including the River Bia, Tano, Ankobra, Pra, Densu, Volta, Nile, Niger, Congo, Ganges, Yangtze, Amazon, Mississippi iii. Oceans: Atlantic, Arctic, Southern, Indian, Pacific iv. Hot deserts, including Sahara, Kalahari, Gobi, Arabian v. Tropical rainforests, including the Amazon Rainforest 3. Discuss human activities that affect the following features and ways of protecting them: i. Major mountain ranges ii. Rivers iii. Oceans 4. Discuss the effects of plastic pollution on water bodies including streams, ponds, rivers, dams, lakes and oceans."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.1.3.2",
+                  "content_standard": "Assess the issue of natural disasters and their management",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.1.3.2.1",
+                      "indicator": "Examine natural disasters in the environment.",
+                      "exemplar": "1. Explain natural disasters. 2. Watch documentaries on some natural disasters. 3. Mention examples of natural disasters, including flood, drought, landslide, wildfire, earthquake and sea erosion. 4. Identify natural disasters in Ghana. 5. Suggest ways to manage disasters. 6. Discuss the role of institutions responsible for early detection and management of natural disasters in Ghana, including Ghana Meteorological Agency (GMA), National Disaster Management Organisation (NADMO)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "2",
+          "strand_name": "FAMILY LIFE",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "ADOLESCENT REPRODUCTIVE HEALTH",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.2.1.1",
+                  "content_standard": "Demonstrate understanding of adolescent behaviour and reproductive health issues",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.2.1.1.1",
+                      "indicator": "Examine issues on adolescent behaviour and reproductive health",
+                      "exemplar": "1. Explain the concepts: i. Adolescence ii. Reproductive Health 2. Discuss adolescent behaviours, including chastity that would support reproductive health. 3. Discuss in groups why healthy behaviour during adolescence is important, both for the individual and for the country as a whole. 4. Invite a resource person, such as a doctor or nurse, to talk about how some adolescent behaviours can harm their reproductive health and cause other problems. 5. Explain changes that adolescents go through (physical, cognitive, social and emotional). 6. Discuss some challenges faced by adolescents."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "SOCIALISATION",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.2.3.1",
+                  "content_standard": "Exhibit knowledge of the importance of socialisation",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.2.3.1.1",
+                      "indicator": "Examine the place of socialisation in developing the individual",
+                      "exemplar": "1. Explain the meaning of socialisation (adapting behaviour to the norms of a culture or society). 2. Explain the terms: i. Agencies ii. Agents 3. Identify the agencies and agents of socialisation, including family, schools, parents and teachers. 4. Discuss the roles of agencies and agents in the socialisation process. 5. Role-play and embark on a socialising project involving the school and the community. 6. With the use of the Internet, let learners find out the need for socialisation and the challenges associated with it."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "POPULATION",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.2.4.1",
+                  "content_standard": "Analyse the population structure in Ghana and its related issues",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.2.4.1.1",
+                      "indicator": "Examine the components of population growth",
+                      "exemplar": "1. Explain the concept of population growth. 2. Discuss how population in Ghana has changed in the recent past. 3. Compare Ghana’s population growth with that of some other countries in Africa and in the world. 4. Discuss the following factors of population change: i. Birth rate ii. Death rate iii. Migration 5. Investigate the causes of the following in Ghana: i. High birth rates ii. High death rates"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "3",
+          "strand_name": "SENSE OF PURPOSE",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "SELF-IDENTITY",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.3.1.1",
+                  "content_standard": "Show understanding of self as a unique individual",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.3.1.1.1",
+                      "indicator": "Exhibit knowledge of self-identity",
+                      "exemplar": "1. Explain the concepts “self ” and “self-identity” 2. Identify attitudes that enhance self-worth, including self-confidence, can-do spirit and a positive attitude towards life. 3. Identify one’s strengths and weaknesses as unique individual and discuss with one’s peers. 4. Examine the reasons for knowing oneself including accepting oneself and identification of one’s potential and abilities. 5. Describe how an individual can develop their capabilities, including education and training, counselling, continuous practice, etc."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "4",
+          "strand_name": "LAW AND ORDER",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "CITIZENSHIP AND HUMAN RIGHTS",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.4.1.1",
+                  "content_standard": "Analyse the responsibilities of a citizen",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.4.1.1.1",
+                      "indicator": "Examine the value of citizenship in nation building",
+                      "exemplar": "1. Explain the concept of “citizenship”. 2. Discuss the various ways of acquiring citizenship in Ghana, including citizenship by birth, adoption, registration and naturalisation. 3. Examine the responsibilities of a Ghanaian citizen, including obeying rules and regulations, protecting state property, reporting crime, respecting national symbols and payment of taxes, among others. 4. In groups, discuss good working attitudes, including honesty, willingness to report crime and being punctual and regular at events and at the workplace. 5. Dramatise the various ways (communal labour, reporting crime) citizens contribute to the development of the country."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "5",
+          "strand_name": "SOCIO-ECONOMIC DEVELOPMENT",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "HUMAN RESOURCE DEVELOPMENT",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.5.1.1",
+                  "content_standard": "Demonstrate knowledge of human resource development in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.5.1.1.1",
+                      "indicator": "Mention ways of developing human resource in Ghana",
+                      "exemplar": "1. Explain the concepts: i. Human resource ii. Human resource development 2. Identify ways of developing human resource in Ghana, including education, training and retraining, career counselling, performing leadership roles and mentoring. 3. Discuss the importance of human resource development in Ghana. 4. Assess the challenges associated with human resource development in Ghana. 5. Suggest solutions to problems facing human resource development in Ghana."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "FINANCIAL AND INVESTMENT ISSUES",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.5.2.1",
+                  "content_standard": "Demonstrate understanding of social security and pension issues",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.5.2.1.1",
+                      "indicator": "Examine the importance of social security to the individual",
+                      "exemplar": "1. Explain the concept of social security. 2. Discuss the features of social security, including the law which established it. 3. Identify types of social security schemes, including the Pension Fund. 4. Think-pair-share the benefits of social security to the individual 5. Create a poster on the benefits of social security."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "TOURISM",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.5.3.1",
+                  "content_standard": "Demonstrate knowledge on how tourism and leisure promote national development",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.5.3.1.1",
+                      "indicator": "Examine the role of tourism and leisure in socio- economic development of Ghana",
+                      "exemplar": "1. Explain the concepts: i. Tourism ii. Leisure 2. Identify some attractive places or sceneries in your locality. 3. Examine reasons for which people go on tour to different places. 4. Discuss the economic and social importance of tourism to the nation’s development. 5. Explain challenges faced in the tourism industry. 6. Suggest ways of solving the challenges faced in the tourism industry. 7. Discuss ways of promoting tourism in Ghana."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "6",
+          "strand_name": "NATIONHOOD",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "INDEPENDENT GHANA",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.6.1.1",
+                  "content_standard": "Demonstrate understanding of how Ghana became an independent nation",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.6.1.1.1",
+                      "indicator": "Explain how events after the 1948 riots accelerated the move towards independence",
+                      "exemplar": "1. Show documentaries or listen to personal accounts on the 28th February riots in Accra. OR Visit the spot where the ex-servicemen were killed. 2. Discuss the documentaries or what was witnessed on the visit. 3. Discuss the reasons for the formation of the Watson commission. 4. Examine how the Watson Commission helped the move towards independence. 5. With the use of the Internet or any other sources of information, write down the bio data of the three ex-service men (Sgt. Adjetey, Sgt. Odartey Lamptey and Corporal Attipoe) and how this can inspire learners."
+                    },
+                    {
+                      "indicator_code": "B7.6.1.1.2",
+                      "indicator": "Recount the formation of the Convention People’s Party (CPP) in 1949",
+                      "exemplar": "1. With the use of internet/pictures show and discuss pictures of Kwame Nkrumah, Kojo Botsio and K.A. Gbedemah as leaders of the CPP. 2. Discuss the role of other groups, including trade unions, ‘veranda boys’ in the activities of the CPP. 3. Use resource persons, including retired educationalists, veteran soldiers, retired police officers and senior citizens to tell them about the ‘Positive Action’ OR find out from the community/parents what is meant by ‘Positive Action’. 4. In groups, create a poster on one of the following personalities indicating their bio data including the position they occupied in government: Kwame Nkrumah, K. A. Gbedemah and Kojo Botsio"
+                    },
+                    {
+                      "indicator_code": "B7.6.1.1.3",
+                      "indicator": "Discuss the recommendations of the Coussey Committee and the outcomes of the 1951, 1954 and 1956 elections",
+                      "exemplar": "1. Discuss how the Coussey Committee recommendations formed the basis of the 1950 Constitution. 2. Using sources of evidence including YouTube- https://www.eaumf.org/ ejm-blog/2018/2/15/february-13-1951-gov-sir-charles-arden-clarke- invites-nkrumah-to-form-a-government, discuss the outcome of the 1951 elections and why Kwame Nkrumah was released from prison. 3. Discuss the role of Kwame Nkrumah as leader of government business (1951 up to 1952). 4. Examine why a new constitution was drawn up in 1954 (for example, the CPP was dissatisfied with the provisions of the 1950 constitution and called for a new constitution to be drawn up for the Gold Coast). 5. Discuss what happened after the CPP won the 1956 election."
+                    },
+                    {
+                      "indicator_code": "B7.6.1.1.4",
+                      "indicator": "Analyse the nature of government from 1957 to 1960",
+                      "exemplar": "1. Discuss the power-sharing arrangement between the British government and elected Ghanaian officials. 2. Discuss the advantages and disadvantages of power-sharing from March 1957 to July 1960. 3. Use the Internet and other sources of information to find out the portfolios held by British officials and Ghanaian officials from 1957 to 1960. 4. Discuss the composition of the cabinet from March 1957 to July 1960."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class_level": "Basic 8",
+      "phase": "Junior High School (CCP)",
+      "strands": [
+        {
+          "strand_number": "1",
+          "strand_name": "ENVIRONMENT",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "ENVIRONMENTAL ISSUES",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.1.1.1",
+                  "content_standard": "Demonstrate skills in dealing with environmental challenges",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.1.1.1.1",
+                      "indicator": "Examine water pollution as an environmental challenge",
+                      "exemplar": "1. Explain pollution. 2. Watch a documentary of polluted water bodies for discussion. 3. Discuss the causes of water pollution, including human, animal and industrial waste. 4. Examine the effects of water pollution, including death of fish and the contamination of water leading to diseases such as cholera, typhoid and dysentery. 5. Presentation on the need and how to prevent water pollution."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B8.1.1.2",
+                  "content_standard": "Analyse the sources and ways of conserving energy in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.1.1.2.1",
+                      "indicator": "Examine the means of conserving energy",
+                      "exemplar": "1. Explain energy conservation. 2. Discuss responsible use of energy to minimise economic and environmental costs. 3. Role play how different members of the community might conserve energy (e.g. a parent of four, a headteacher, a shopkeeper). 4. Debate the need for energy conservation. 5. Apply the knowledge and skills acquired to help conserve energy in learners’ homes and school, including turning off the light when not in use, ironing things in bulk, among others. 6. Project work: Use sun or wind to generate energy."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "UNDERSTANDING OUR NATURAL WORLD",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.1.3.1",
+                  "content_standard": "Demonstrate understanding of the significance of weather and climate to the environment.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.1.3.1.1",
+                      "indicator": "Assess the significance of weather and climate to the environment",
+                      "exemplar": "1. Explain the concepts: i. Climate ii. Weather 2. Discuss the elements of climate, including temperature, humidity, atmospheric pressure and precipitation 3. Discuss various ways of measuring the elements of weather and climate, including the use of hygrometer, rain gauge and barometer. 4. Sketch the map of Ghana and indicate the different climatic zones. 5. Discuss the world climatic zones. 6. Examine the factors that affect climate, including latitude, altitude and distance from the sea."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B8.1.3.2",
+                  "content_standard": "Demonstrate understanding of natural disasters and their management",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.1.3.2.1",
+                      "indicator": "Discuss natural disasters",
+                      "exemplar": "1. Watch some documentaries on natural disasters. 2. Examine natural disasters and share the understanding of the term, including the idea that it involves great damage and also loss of lives. Examples of natural disasters are flooding, rainstorms, earthquake, volcanoes, wildfires and drought. 3. Examine the causes of flooding, including human action. For example urban development which can make flooding more likely or more extreme. 4. Investigate the effects of flooding on the environment 5. Carry out a project to raise awareness in the community about the need for certain flood control measures and careful planning of any new development."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "MAPPING SKILLS",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.1.2.1",
+                  "content_standard": "Demonstrate skills in sketching maps and interpreting landscapes from maps",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.1.2.1.1",
+                      "indicator": "Sketch maps and interpret landscapes from maps",
+                      "exemplar": "1. Sketch a map of your school compound. 2. Draw a diagram showing an eight-point compass (showing North, South, East and West; North East, North West, South East, South West). 3. Using a map with grid squares, locate some important landmarks. 4. Draw/ sketch the map of the community indicating important landmarks. 5. Sketch a map of the school compound to scale. 6. Show directions to important places in the community. 7. Sketch maps showing the positions or directions to your home using a compass directions."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "2",
+          "strand_name": "FAMILY LIFE",
+          "sub_strands": [
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "THE FAMILY",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.2.2.1",
+                  "content_standard": "Show understanding of the family and family life issues",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.2.2.1.1",
+                      "indicator": "Examine the composition and functions of the nuclear and the extended families",
+                      "exemplar": "1. Explain the concept of family. 2. Differentiate nuclear from extended family systems. 3. Identify the roles of various members of the nuclear family. 4. Explain the roles of the extended family. 5. Discuss the advantages and disadvantages of the nuclear family systems. 6. Compare the Ghanaian family system and that of any country in the Western world. 7. In groups, discuss the importance of the family as an institution. 8. Discuss the role of the family in supporting gender equality."
+                    },
+                    {
+                      "indicator_code": "B8.2.2.1.2",
+                      "indicator": "Discuss the issues of inheritance in Ghana",
+                      "exemplar": "1. In pairs, discuss the concept of inheritance and share thoughts with the class. 2. Identify and discuss the systems of inheritance in Ghana, including matrilineal, patrilineal and Intestate Succession. 3. Invite a resource person in the community to talk about any of the systems of inheritance. 4. Discuss the positive and negative effects of the inheritance systems in Ghana. 5. Suggest ways of improving the indigenous inheritance system. 6. Role play one system of inheritance in Ghana. 7. Debate the Intestate Succession law versus the indigenous inheritance system in Ghana."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "POPULATION",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.2.4.1",
+                  "content_standard": "Analyse the population structure in Ghana and its related issues",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.2.4.1.1",
+                      "indicator": "Compare the population structure of high- income and middle/low income countries",
+                      "exemplar": "1. Explain what population structure means. 2. Draw/sketch the population structure of your school. 3. Examine the population structure of Ghana as set out in a population pyramid. 4. Examine the population structure of any developed country in the world, for example, China, Norway, Sweden, Singapore, Japan, and Canada. 5. Discuss the population structures of low, middle and high-income countries. 6. Suggest reasons for the population pyramids of low, middle and high- income countries with different shapes, including smaller families, higher standards of living, and high-quality healthcare."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "3",
+          "strand_name": "SENSE OF PURPOSE",
+          "sub_strands": [
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "THE INDIVIDUAL AND THE COMMUNITY",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.3.2.1",
+                  "content_standard": "Demonstrate knowledge of the role of the individual in the community",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.3.2.1.1",
+                      "indicator": "Examine the role of the individuals in the community",
+                      "exemplar": "1. Explain the concept of community. 2. Watch a documentary about different communities and discuss observations. 3. Explain what community development involves (the values vision, initiative and drive in the process of community development). 4. Explain the factors to be considered in community decision-making process, including investigating, developing and evaluating alternatives. 5. Invite a resource person to talk about the importance of community development. 6. Identify a specific need or problem of the community and show how learners can help solve it."
+                    },
+                    {
+                      "indicator_code": "B8.3.1.1.2",
+                      "indicator": "Discuss the relevance of volunteerism to community development",
+                      "exemplar": "1. Explain the concept of volunteerism. 2. Examine the ways by which one can volunteer in the community responsibly, including performing household chores, shopping or cleaning for an elderly person and helping clean the community. 3. Identify some volunteering roles in the community and their contribution to community development, including reporting crime in the community to the police and avoiding taking the law into one’s own hands. 4. Discuss the importance of volunteerism to socio-economic development of the community. 5. Project work: form voluntary clubs and discuss their functions within the community. 6. Do a voluntary work in the community and write a report on it."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "4",
+          "strand_name": "LAW AND ORDER",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "CITIZENSHIP AND HUMAN RIGHTS",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.4.1.1",
+                  "content_standard": "Investigate the rights and responsibilities of a citizen",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.4.1.1.1",
+                      "indicator": "Examine the importance of human rights in the Ghanaian society",
+                      "exemplar": "1. Explain the concept “human rights”. 2. Examine the United Nations declaration on human rights. 3. Identify some examples of human rights enshrined in the 1992 constitution. 4. Assess the importance of the protection of human rights. 5. Examine the rights and responsibilities of a citizen. Rights Responsibilities Right to life Obeying rules and regulations Right to education Protecting public property Right to work Reporting criminals 6. Role play rights and responsibilities of citizens. 7. Undertake a project in the community on citizens’ rights and how to safeguard them (collect data on human right issues in the community)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "CONFLICT PREVENTION AND MANAGEMENT",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.4.2.1",
+                  "content_standard": "Analyse ways of preventing and managing conflict",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.4.2.1.1",
+                      "indicator": "Examine ways of preventing and managing conflict in the community",
+                      "exemplar": "1. Explain the following terms: i. Conflict ii. Conflict prevention iii. Conflict management 2. Watch and discuss video or pictures on conflict and its effects on the larger society. 3. Identify and discuss some causes of conflict in your community. 4. Discuss the effects of conflict in your community. 5. Examine attitudes and values needed to prevent conflict in your community. 6. Assess the role of women in conflict prevention and management 7. Suggest ways to manage conflict situations in your community."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "5",
+          "strand_name": "SOCIO-ECONOMIC DEVELOPMENT",
+          "sub_strands": [
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "FINANCIAL AND INVESTMENT ISSUES",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.5.2.1",
+                  "content_standard": "Demonstrate understanding of employer and employee relations in social security and pension",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.5.2.1.1",
+                      "indicator": "Exhibit knowledge on employer and employee relation in social security and pension schemes",
+                      "exemplar": "1. Explain the following concepts: i. Employment ii. Employer iii. Employee 2. Discuss the obligations of an employer in social security and pension schemes, including registering employees and paying their contributions regularly. 3. In groups, discuss the obligations of an employee towards social security and pension schemes, including checking statement of contribution regularly and updating their records."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "TOURISM",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.5.3.1",
+                  "content_standard": "Evaluate tourism as an important economic sector for national development",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.5.3.1.1",
+                      "indicator": "Assess the importance of tourism to socio- economic development of Ghana",
+                      "exemplar": "1. Use videos/pictures to identify some tourist sites. 2. Visit tourist sites and suggest ways of improving them. 3. Discuss how new tourist sites can be developed. 4. Examine the importance of tourism to socio-economic development. 5. Compare the development of tourism between: i. Ghana and Kenya ii. Ghana and United Kingdom"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "6",
+          "strand_name": "NATIONHOOD",
+          "sub_strands": [
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "THE REPUBLICS",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.6.2.1",
+                  "content_standard": "Analyse the main developments in the Republics between 1960 and 1972",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.6.2.1.1",
+                      "indicator": "Explain how the First Republic came into being",
+                      "exemplar": "1. Use the Internet, print media and oral sources to find out how the First Republic was established. 2. Discuss the outcome of 27 April 1960 referendum. 3. Discuss the outcome of 27 April 1960 presidential elections. 4. Dramatise the inauguration of Kwame Nkrumah as president of the First Republic on 1 July 1960 5. Produce a chart showing major political events from 1951 to1960."
+                    },
+                    {
+                      "indicator_code": "B8.6.2.1.2",
+                      "indicator": "Explain political developments under the first republic",
+                      "exemplar": "1. Identify the main features of the 1960 Constitution of the First Republic. 2. Examine the changes that happened in the country as a result of the 1960 Constitution of the First Republic. For example the introduction of a presidential system of government. 3. Debate the effects of the changes in the 1960 Republican Constitution on the status of the country. For example, the introduction of a presidential system of government 4. Describe the membership of the cabinet under the1960 Constitution."
+                    },
+                    {
+                      "indicator_code": "B8.6.2.1.3",
+                      "indicator": "Explain how the Second Republic came into being.",
+                      "exemplar": "1. Use the internet, print media and oral sources to find out how the Second Republic was established. 2. Discuss the outcome of the 1969 general elections. 3. Dramatise the handing over of power from the National Liberation Council (NLC) to Dr K. A Busia’s Progress Party. 4. Compare the First Republican Constitution and the second Republican Constitution."
+                    },
+                    {
+                      "indicator_code": "B8.6.2.1.4",
+                      "indicator": "Explain political developments under the Second Republic",
+                      "exemplar": "1. Describe the main features of the 1969 Constitution of the Second Republic including the creation of the office of the Prime Minister. 2. Explain the changes that happened in the country as a result of the 1969 Constitution of the Second Republic. 3. Discuss the membership of the cabinet under the1969 Constitution."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class_level": "Basic 9",
+      "phase": "Junior High School (CCP)",
+      "strands": [
+        {
+          "strand_number": "1",
+          "strand_name": "ENVIRONMENT",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "ENVIRONMENTAL ISSUES",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.1.1.1",
+                  "content_standard": "Demonstrate skills in dealing with environmental challenges",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.1.1.1.1",
+                      "indicator": "Examine air pollution as an environmental challenge",
+                      "exemplar": "1. Explain what air pollution means. 2. Identify activities in the environment that lead to air pollution, including fumes from vehicles, industry and smoke from fires. 3. Discuss the effects of air pollution, including causing health problems such as asthma. 4. Discuss ways to prevent air pollution. 5. Do a project in the community to educate members on the ways to reduce air pollution."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B9.1.1.2",
+                  "content_standard": "Evaluate the sources and ways of conserving energy",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.1.1.2.1",
+                      "indicator": "Assess global sources and the means of conserving energy",
+                      "exemplar": "1. Identify global energy sources and conservation in countries such as Ghana, United Kingdom, Germany. 2. With the use of the Internet, research alternative energy sources and do a presentation in class. 3. Discuss gender issues related to energy production, supply and usage (Access to energy resources affects quality of life; some segments of the society are more vulnerable to impact of energy choices than others). 4. Describe the processes and devices for measuring and metering energy consumption. 5. In groups, create posters on the advantages of energy conservation to educate others in the community, including saving money, making the most of our scarce energy resources and reducing air pollution. 6. Present a report on energy conservation education that you have undertaken."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "OUR NATURAL AND HUMAN RESOURCES",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.1.4.1",
+                  "content_standard": "Investigate the natural and human resources around us",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.1.4.1.1",
+                      "indicator": "Examine the importance of natural resources to the development of Ghana",
+                      "exemplar": "1. Explain what is meant by natural resources. 2. Through the use of videos or pictures, identify the natural resources of the country, including renewable (for example timber) and non- renewable resources (such as gold, bauxite and oil). 3. On the map of Ghana, show the location of the natural resources. 4. Discuss efficient ways of exploiting natural resources. 5. Explain the importance of natural resources for the development of the country. 6. Discuss the difficulty in exploiting natural resources effectively, including low level of technology, limited technical expertise and limited capital resources."
+                    },
+                    {
+                      "indicator_code": "B9.1.4.1.2",
+                      "indicator": "Evaluate the importance of human resources to the development of Ghana",
+                      "exemplar": "1. Explain what is meant by human resource. 2. Identify ways of developing human resource. 3. Through group work, discuss why an educated and trained human resource is the most important asset of the country. 4. Explain how Ghana’s human resource can be efficiently used in the production of goods and services. 5. Investigate how some people in the community use their human resource abilities to help the community develop. 6. Suggest new ways by which they would use their human resource abilities to help develop the community."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "2",
+          "strand_name": "FAMILY LIFE",
+          "sub_strands": [
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "THE FAMILY",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.2.2.1",
+                  "content_standard": "Evaluate the institution of marriage in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.2.2.1.1",
+                      "indicator": "Examine the importance of marriage as a social institution in Ghana",
+                      "exemplar": "1. Explain the concept of marriage as a social institution (other social institutions include the family and religious sects). 2. Discuss ways of contracting marriages in Ghana. 3. Identify the ways in which marriage is important as a social institution, including providing a stable, loving setting for children to be brought up and helping to provide economic support for parents. 4. Investigate the causes of broken marriages. 5. Dramatise the effects of broken marriages on the family structure (such as teenage pregnancy, drug abuse and truancy). 6. Suggest ways of sustaining marriages."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B9.2.2.2",
+                  "content_standard": "Assess the need for responsible parenting in the family",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.2.2.2.1",
+                      "indicator": "Examine the importance of responsible parenting within the family system",
+                      "exemplar": "1. Explain the concepts: i. Parenthood ii. Parenting 2. Differentiate parenthood from parenting. 3. Discuss the responsibilities of parents including providing food, clothes, shelter and a loving and stable environment for the upbringing of children. 4. Discuss inappropriate parenting behaviour and its consequences, including failure to provide the basic needs of children,. For example, drunkenness. 5. Examine how some behaviours by children can cause their parents to act inappropriately for example, disobedience, indiscipline, refusal to go to school and perform house chores. 6. Suggest ways for handling parent-child conflicts, including dialogue, effective communication 7. Carry out an education programme in the community on the need for parents to be responsible."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "POPULATION",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.2.4.1",
+                  "content_standard": "Analyse the population structure in Ghana and its related issues",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.2.4.1.1",
+                      "indicator": "Assess population structure in Ghana and its associated development issues",
+                      "exemplar": "1. Recap on Basic 8 work on the population structure in Ghana. With the use of the Internet or a chart examine the structure of the Ghanaian population. 2. In groups, analyse the effects of rapid population growth on the family, the community and the nation. 3. Dramatise the effects of large family size on the up keep of the family 4. Suggest ways in which social problems and rapid population growth could be minimised, including public education on the need for small family sizes."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "3",
+          "strand_name": "SENSE OF PURPOSE",
+          "sub_strands": [
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "CULTURE AND NATIONAL IDENTITY",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.3.3.1",
+                  "content_standard": "Evaluate the place of culture in national identity",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.3.3.1.1",
+                      "indicator": "Assess the significance of symbols, music and ceremonies in promoting national identity",
+                      "exemplar": "1. Explain the concept of national identity. 2. Sing patriotic songs and discuss how songs promote national identity. 3. With the use of videos or pictures, identify some national and traditional symbols and discuss their features and significance. For example, the National Flag, Coat of Arms, the Staff of Office of the President, the Mace, Adinkra and other Ghanaian symbols 4. Interpret some national and traditional symbols and evaluate their importance in fostering national unity. 5. Discuss ways of fostering national unity and defending the integrity of the nation. 6. Discuss how national ceremonies can be used to foster national unity. 7. Discuss how respecting the customs and culture of other groups plays a part in celebrating diversity in Ghana and helps draw the whole nation together. For example, festivals such as Homowo celebrated by the Gas, Hogbetsoto by the Anlos, Kundum by the Nzema."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "4",
+          "strand_name": "LAW AND ORDER",
+          "sub_strands": [
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "THE 1992 CONSTITUTION",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.4.3.1",
+                  "content_standard": "Assess the relevance of the 1992 Constitution",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.4.3.1.1",
+                      "indicator": "Examine the 1992 Constitution and its significance to national development",
+                      "exemplar": "1. Explain the meaning of a constitution. 2. Outline the main features of the 1992 Constitution. 3. Use videos or pictures to identify the functions of the three main organs of government (the legislature, the executive and the judiciary). 4. In groups, discuss the rights, freedoms and obligations of citizens under the 1992 Constitution. 5. Examine the conditions under which the rights of a citizen can be curtailed by the 1992 Constitution. 6. Explain the importance of the 1992 Constitution to Ghanaians."
+                    },
+                    {
+                      "indicator_code": "B9.4.3.1.2",
+                      "indicator": "Discuss the rights of the child as enshrined in the 1992 Constitution",
+                      "exemplar": "1. Explain the concepts of child rights. 2. Examine the provisions of child rights in the 1992 Constitution. 3. Invite a resource person to discuss the need for children’s rights. 4. Carry out a project on the responsibilities of children. 5. Explain the concept of child abuse. 6. Identify acts that constitute child abuse, including child labour and early marriages. 7. Examine the effects of child abuse, including physical injury, psychological trauma and poor health."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "PEACE AND SECURITY IN OUR NATION",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.4.4.1",
+                  "content_standard": "Assess the role of peace and security in national development",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.4.4.1.1",
+                      "indicator": "Examine the relevance of peace and security in our community",
+                      "exemplar": "1. Explain the concepts of peace and security. 2. Discuss ways of promoting peace and security. 3. With the use of video and pictures, compare a country destroyed by conflict and another that has enjoyed a long period of peace. 4. Using documentaries and pictures, examine safety measures in the community, including road safety and fire safety. 5. Discuss the importance of peace and security in community development, including the way that it encourages confidence in individuals and investors. 6. Role play how peace can be maintained in your neighbourhood."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "5",
+              "sub_strand_name": "PROMOTING DEMOCRACY AND POLITICAL STABILITY",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.4.5.1",
+                  "content_standard": "Show understanding of how to promote democracy and political stability",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.4.5.1.1",
+                      "indicator": "Examine election as a way of promoting democracy and political stability",
+                      "exemplar": "1. Explain the concepts of democracy and election. 2. Examine the role of free and fair elections in promoting democracy. 3. Discuss the processes involved in conducting an election. 4. Identify and discuss the importance of electoral materials. 5. Watch videos of people casting their votes at a polling station peacefully and discuss your observations. 6. Demonstrate how free and fair elections can be conducted using role-play to elect class leaders. 7. Assess the role of the Electoral Commission."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B9.4.5.2",
+                  "content_standard": "Demonstrate understanding of the District Assembly concept in Ghana",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.4.5.2.1",
+                      "indicator": "Examine the role of the District Assembly in promoting decentralisation",
+                      "exemplar": "1. Explain the concept of decentralisation. 2. Describe the structure of the District Assembly as a decentralised arm of government. 3. Examine the role of District Assemblies in the development of the districts. 4. Examine the contribution of the Assemblies, including Metropolitan, Municipal, District. 5. Invite a resource person to talk about the workings of the MMDAs."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B9.4.5.3",
+                  "content_standard": "Evaluate the importance of political stability in Ghana’s development",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.4.5.3.1",
+                      "indicator": "Assess the significance of political stability in national development",
+                      "exemplar": "1. Explain political stability. 2. Examine the ways of achieving political stability. 3. Through the use of videos and pictures, discuss some of the threats to political stability in the country. For example, vigilantism, political intolerance, abuse of freedom of speech through radio, etc. 4. Discuss the importance of political stability. 5. Suggest ways of promoting political stability in Ghana."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "5",
+          "strand_name": "SOCIO-ECONOMIC DEVELOPMENT",
+          "sub_strands": [
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "SCIENCE AND TECHNOLOGY",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.5.4.1",
+                  "content_standard": "Analyse the contribution of science and technology to national development",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.5.4.1.1",
+                      "indicator": "Examine how science and technology can be used to promote development",
+                      "exemplar": "1. Explain the concepts: i. Science ii. Technology 2. Examine the difference(s) between ‘Science’ and ‘Technology’. 3. Discuss how science and technology can be used for development and production in Ghana. 4. Examine the role of science and technology in specific sectors of the economy, including mining, education, agriculture and energy generation. 5. With the use of the Internet investigate and make presentations on the role of science and technology in the development of Ghana. 6. Examine the problems impeding the development of science and technology in Ghana. 7. Suggest ways of promoting science and technology in Ghana. 8. Project: Identify a problem in the school and use the knowledge acquired in science and technology to solve it."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "FINANCIAL AND INVESTMENT ISSUES",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.5.2.1",
+                  "content_standard": "Show understanding of the provisions under National Pensions Act 766 and PNDC Law 247",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.5.2.1.1",
+                      "indicator": "Exhibit knowledge on pension rights under National Pensions Act 766 and PNDC Law 247",
+                      "exemplar": "1. Discuss the provisions under National Pensions Act 766. 2. In small groups, do a presentation on the provisions under PNDC Law 247. 3. Invite a resource person to talk about social security in Ghana. 4. In small groups, do a presentation on the benefits under the Three Tier Pension Scheme, including Tier 1, Tier 2 and Tier 3. 5. Research the application processes for the various SSNIT benefits."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "6",
+          "strand_name": "NATIONHOOD",
+          "sub_strands": [
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "THE REPUBLICS",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.6.2.1",
+                  "content_standard": "Demonstrate understanding that Ghana had two republics between 1979 and 2000",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.6.2.1.1",
+                      "indicator": "Explain how the Third Republic came into being (1979-1981)",
+                      "exemplar": "1. Use the internet, print media and oral sources to find out how the Third Republic was established. 2. Identify the main political parties that took part in the June 1979 elections and their respective candidates. 3. Discuss the outcome of the June 1979 elections. 4. With the use of Internet sources, dramatise the handing over of power from the AFRC to Dr Hilla Liman’s People’s National Party."
+                    },
+                    {
+                      "indicator_code": "B9.6.2.1.2",
+                      "indicator": "Explain political developments under the Third Republic",
+                      "exemplar": "1. Identify the main features of the Third Republican Constitution, including the prohibition of a one-party state, limitation on the influence of the armed forces and the police. 2. Discuss the impact of the Third Republican Constitution on the political development of the country, including the civilisation of the armed forces, promotion of multiparty system and national integration. 3. Compare the features of the Second and Third Republican Constitution"
+                    },
+                    {
+                      "indicator_code": "B9.6.2.1.3",
+                      "indicator": "Explain how the Fourth Republic came into being",
+                      "exemplar": "1. Use the Internet, print media and oral sources to find out how the Fourth Republic was established. 2. Discuss the outcome of the 28 April 1992 referendum. 3. Identify the political parties that took part in the 1992 elections and their respective leaders. 4. Discuss the nature of the First Parliament of the Fourth Republic, including the boycott of the First Parliament of the Fourth Republic by the largest opposition party (the NPP) at the time. 1. Dramatise the inauguration of the first president of the Fourth Republic. 2. Analyse the 1992 constitution vis-a-vis the American constitution and the Westminster system of government."
+                    },
+                    {
+                      "indicator_code": "B9.6.1.1.4",
+                      "indicator": "Explain political developments under the Fourth Republic",
+                      "exemplar": "1. Discuss the features of the Fourth Republican constitution. 2. Debate the pros and cons of the First Parliament of the Fourth Republic. 3. Under the Forth Republic the President is the Head of State, Head of Government and Commander in Chief of the Ghana Armed Forces. Assess the advantages of this arrangement. 4. Compare Ghana’s presidential system of government and the Westminster system in the United Kingdom."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1691 @@
+{
+  "subject": "Arabic",
+  "total_indicators": 199,
+  "class_levels": [
+    {
+      "class_level": "Basic 7",
+      "phase": "Junior High School (CCP)",
+      "strands": [
+        {
+          "strand_number": "1",
+          "strand_name": "Listening",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Phonics of Arabic Language",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.1.1.1",
+                  "content_standard": "Learner recognises Arabic alphabet and the audio representation of each letter in words, phrases and simple sentences.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.1.1.1.1",
+                      "indicator": "Identify the 28 sounds of Arabic consonants and vowels, and the various sound groupings.",
+                      "exemplar": "1. Identify sounds represented by the following letters: ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ؼ ؽ ؾ ؿ ـ ف هػ و ي 2. Identify the place of articulation of the following sound groupings. Bilabial ةّ م Denti-alveolar ض - ط – د –د Labio-dental ف Alveolar ظ – ز – ش – ص – ض – ى – ل Uvular ؽ - خ – ق Inter-dental ذ – ث Pharyngeal ع – ح Glottal ـُ"
+                    },
+                    {
+                      "indicator_code": "B7.1.1.1.2",
+                      "indicator": "Show ability to listen to and identify phonemes as shown in the examples.",
+                      "exemplar": "Identify phonetic representations of letters in the attached words. ا أَ رن بٌ ج جػػَ زٌ ر ة ح حاسو ب بي تٌٌ د ت فا ح خ ػخػب ز ثٌُ د ػٌُْ ثو بٌ دل وٌ"
+                    },
+                    {
+                      "indicator_code": "B7.1.1.1.3",
+                      "indicator": "Demonstrate understanding of diversity of language syllables by sifting and selecting peculiar Arabic sounds.",
+                      "exemplar": "ق حم جٍخ ص دٌّق ثطبلخ ھمؼد للن خس طٌخ أخضس خجص دخبى خ بٍط خ غسفخ غس كٌ غ نٌ غساة غس تٌ ؽ بُرف طب سُ ذ تُ فبو خِ سًِ ـُ"
+                    },
+                    {
+                      "indicator_code": "B7.1.1.1.4",
+                      "indicator": "Demonstrate understanding of the relationship between Arabic consonants/long vowel patterns and pronunciation.",
+                      "exemplar": "1. Articulate CVC pattern with the following long vowels (ا و ي) Long ابب دار جار حا ر ا Lonكوب نور سور فوؿٌ gّ Long فيل ديك ريح جي لٌ ي 2. Articulate shaddah sounds in similar fashion as in the following words. م رّ ج رّ ف رّ ش قّ م دّ سََّر فَ قَّ بػََ رّ"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.1.1.2",
+                  "content_standard": "Learner identifies audio representation of words and phrases about domestic animals, birds and insects.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.1.1.2.1",
+                      "indicator": "Recognise simple questions related to domestic animals, like cat, dog, mouse, sheep, etc.",
+                      "exemplar": "1. Identify the audio names of the following domestic animals. كلب خروؼ ماعز بقرة بطة محار حصاف قِ ػ طّ جػَ مل 2. Identify the audio names of the following birds. محامة ديك دجاج بطػػّ ػػػة غرغر 3. Identify the audio names of the following insects. بعوضة نػمػػلة عنكبوت حنلة صرصور"
+                    },
+                    {
+                      "indicator_code": "B7.1.1.2.2",
+                      "indicator": "Identify and follow a range of utterances, vocabulary and instructions related to common birds and insects.",
+                      "exemplar": "1. Identify audio representations of words associated with birds from a given text such as: طار ط تَ غػػَ ردعصفور، صاح الديك. 2. Identify the following activities of insects from a given text. لَ سُْ عالبعو ،ِض ل دْ ةَغُ احليّ ة، نسجت العنكبو بتُيتا."
+                    },
+                    {
+                      "indicator_code": "B7.1.1.2.3",
+                      "indicator": "Show awareness of the differences in intonation between a question and a statement.",
+                      "exemplar": "Identify the difference in intonation of a question and an answer. ما ىذا؟ - ىذا قلم . كيف حالك؟ - أان خب تَ أين تدرس؟ - أدرس يف مدرسة ابن سينا."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.1.1.3",
+                  "content_standard": "Learner identifies audio representation of words, phrases and simple sentences about classroom and school tools.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.1.1.3.1",
+                      "indicator": "Identify the sound patterns and pronunciations of names of classroom items within simple phrases and sentences.",
+                      "exemplar": "1. Identify names of learning tools from a reading text. قلم كتاب مسطرة قل مُرصا صِ حقيبة كراسة 2. Identify names of items in a classroom from an audio material. كرسي طاولة مَ تْكَػبَ ة سبورة مػِ مْحاة"
+                    },
+                    {
+                      "indicator_code": "B7.1.1.3.2",
+                      "indicator": "Recognize the sounds and meanings of words in everyday simple questions.",
+                      "exemplar": "Answer the following questions in your own words. أين الكتاب؟................................................................... أين القلم؟ ..................... من أين أنت؟................................................................. من صديقك؟ ..................... ما ىذا؟ ....................."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.1.1.4",
+                  "content_standard": "Learner identifies audio representation of words, phrases and simple sentences about classroom and school activities.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.1.1.4.1",
+                      "indicator": "Identify various sounds that form words and phrases on learning activities",
+                      "exemplar": "Show listening skill by writing out the following words in a dictation: قراءة دراسة كتابة رسم امتحاف جواب مذاكرة"
+                    },
+                    {
+                      "indicator_code": "B7.1.1.4.2",
+                      "indicator": "Identify various sounds of Arabic letters that form words and phrases that represent teaching acts.",
+                      "exemplar": "Write out the following words related to classroom activity in a dictation. تعليم تدريس شرح بياف رسم تصحيح كتابة"
+                    },
+                    {
+                      "indicator_code": "B7.1.1.4.3",
+                      "indicator": "Demonstrate understanding of the difference in the sounds of the Arabic sun and moon letters in words associated with teaching and learning activities, (احلروؼ الشمسية( ) احلروؼ القمرية(",
+                      "exemplar": "Distinguish between the fused )ل ) and the following consonants in the words that follow: أ – ب – ج – ح – خ – ع – غ – ؼ – ؽ – ؾ – ـ – ىػ – و – ي اْ لَِْ ام ـُ، ا لَْْ مَ ،ُل الْ عِ نَ ،ُب الْ كَِتا ،ُب ا ذْلِ لََؿ ت – ث – د – ذ - ر – ز – س – ش – ص – ض – ط – ظ – ؿ - ف التم رُ الثَ ػّْ وُ ر الَ شَّ جَرةُ النجػػم الرمحة Re-arrange the following letters into the moon and sun letters: ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ؼ ؽ ؾ ؿ ـ ف ىػ و ي"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Listening Comprehension and Participation",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.1.2.1",
+                  "content_standard": "Learner identifies sounds representing descriptive words and phrases, and simple sentences associated with colour, number, shapes, etc.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.1.2.1.1",
+                      "indicator": "Show understanding of the difference in intonation of simple phrases relating to sizes and heights in the classroom and school environment.",
+                      "exemplar": "Mimic with the hand the size of items in class or immediate environment at the mention of the following words. صغ تَ كبَ ت طويل قص تَ متوسط"
+                    },
+                    {
+                      "indicator_code": "B7.1.2.1.2",
+                      "indicator": "Show understanding of the difference in intonation of simple phrases relating to weights and temperature of class and school environments.",
+                      "exemplar": "Mimic with the hand and facial expressions the weight and temperature of things in immediate environment at the mention of the following words. Weights ثقيل خفيف Temperature ابرد ساخن حار دافئ"
+                    },
+                    {
+                      "indicator_code": "B7.1.2.1.3",
+                      "indicator": "Identify the difference in intonation of simple phrases relating to numbers, colours and shapes of people and objects in class and school environments.",
+                      "exemplar": "1. Identify the Arabic numerals from 1 to 100 from an audio reading: -1 واحد 2- اثناف 3- ثَ لثة 4- أربعة 5- مخسة 6- ستة 7- سبعة 8- مثانية 9- تسعة 10- عشرة 2. Answer questions on the number of items in the immediate environment. كتاب واحد كُْرِ ػػيسا فِ ثَ لثة أقَ لـ أربعة أبواب مخسةكتب 3. Identify the following colours from an audio reading: Brown بٍ ت Yellow أصفر Green أخضر White أبيض Gray رمادي Blue أزرؽ Red أمحر Black أسود 4. Identify the following shapes from an audio reading: Oval بيضاوي Rectangle مستطيل Square مربع Triangle مثلث Circle دائرة"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.1.2.2",
+                  "content_standard": "Learner demonstrates understanding of semantic representations of sounds of familiar words and phrases about the immediate environment.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.1.2.2.1",
+                      "indicator": "Identify morphemic compositions of words and pثhrلaمث ses about the home, school, anرةdدائcommunity in Arabic stories told by teacher or taken from an audio-visual material.",
+                      "exemplar": "Write down a dictated text and tell the meanings of 10 words related to home, school and immediate environment. اْ للوس غرفة النوـ احل اّمـ صالة مطبخ غرفة الطعاـ شرفة غرفة"
+                    },
+                    {
+                      "indicator_code": "B7.1.2.2.2",
+                      "indicator": "State the general idea(s) behind a story told in class about sanitation and identify associated vocabulary.",
+                      "exemplar": "List 20 words associated with sanitation and the meaning of each word from a passage on sanitation."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.1.2.3",
+                  "content_standard": "Learner demonstrates listening skills and respond to greetings, courtesies and requests.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.1.2.3.1",
+                      "indicator": "Recognise sounds in an audio with their corresponding meanings in greetings and responses.",
+                      "exemplar": "Give the appropriate responses to the following greetings: Good morning صباحالنور / صباح اخلَ ت Good afternoon رؾسعيد�ه / هنارؾسعيد Good evening مساء اخلَ ت / مساء اخلَ ت You are welcome أىَل وسهَل"
+                    },
+                    {
+                      "indicator_code": "B7.1.2.3.2",
+                      "indicator": "Show understanding of simple expressions related to courtesies and requests for favours or excuses.",
+                      "exemplar": "Articulate the context of the following expressions: لو مسحت..... من فضلك ...... ما شاء هللا"
+                    },
+                    {
+                      "indicator_code": "B7.1.2.3.3",
+                      "indicator": "Demonstrate knowledge in the use of appropriate expressions for seasonal greetings and well wishes.",
+                      "exemplar": "Provide the context and the responses for the following expressions: عيد مبارؾ سعيد كل عاـ و أنتم خب تَ أعاده هللا علينا و عليكم مع السَلمة إىل اللقاء"
+                    },
+                    {
+                      "indicator_code": "B7.1.2.3.4",
+                      "indicator": "Demonstrate understanding of culturally specific gestures associated with certain special occasions",
+                      "exemplar": "1. Respond to the following congratulatory messages and good wishes: Naming ceremony ابرؾهللا يف ادلوىوب لك Marriage ابرؾهللا لكما وابرؾعليكما ومجع بينكما يف خ تَ 2. Provide appropriate responses to the following messages expressing remorse and sadness after a misfortune or calamity. ...إان هلل و إان إليو راجعوف غفر هللا لو"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "2",
+          "strand_name": "Speaking",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Everyday Oral Communication",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.2.1.1",
+                  "content_standard": "Learner demonstrates oral skills through appropriate responses to greetings, courtesies and requests.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.2.1.1.1",
+                      "indicator": "Identify appropriate expressions for greetings and their appropriate time. For e.g. good morning, good afternoon, good evening.",
+                      "exemplar": "Initiate the appropriate greetings for a given context: كيف أصبح ؟َت / أصبحت خب تَ كيف أمسيت؟ / احلمد هلل مع السَلـ / إىل اللقاء"
+                    },
+                    {
+                      "indicator_code": "B7.2.1.1.2",
+                      "indicator": "Recognise the use of appropriate expressions and intonations to respond to courtesies like, “You are welcome ...”, “No, thank you.\"",
+                      "exemplar": "Provide the greetings that require the following responses: أان خب تَ / احلمد هلل مع السَلـ إىل اللقاء شكرا"
+                    },
+                    {
+                      "indicator_code": "B7.2.1.1.3",
+                      "indicator": "Demonstrate knowledge of appropriate expressions for greetings, courtesies and requests.",
+                      "exemplar": "State the appropriate expressions in a given context such as the following: Marriage ابرؾهللا ذلما وابرؾعليهما ومج عَبينهما يف خ تَ Congratulation احلمد هلل على ىذه النعمة ألف مبارؾ ىنيئا لك"
+                    },
+                    {
+                      "indicator_code": "B7.2.1.1.4",
+                      "indicator": "Show awareness of basic personal health information and respond to greetings and gestures.",
+                      "exemplar": "Express personal health condition or those of others you know, and the expressions of best wishes in such conditions. أُ صِْب اتُبحل مّى / ال دُّاصع/ أمل يف البطن/ أشكو من أمل... .. اشفؾهللا / أمدؾ هللا ابلصحة والعافية / شكراجزيَ ل على الدعاء، شفاء عاج لَ / شكراجزيَ ل يتناوؿ ادلريض الدواء، يفحص الطبيب ادلريض يف ادلستشفى"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.2.1.2",
+                  "content_standard": "Learner shows preliminary speaking skills with accurate production of sounds of Arabic letters and words.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.2.1.2.1",
+                      "indicator": "Demonstrate the ability to produce the phonemic representation of Arabic consonants and vowels, and their various groupings.",
+                      "exemplar": "1. Pronounce the individual sounds representing the following letters of the Arabic alphabet. ؾ ؿ ـ ف ىػ و ي ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ عغ ؼ ؽ 2. Pronounce the combination of the following letters in a word formation. - ذىػػػػب، ر – رِْ جٌ ل ز – ز ػػىرة، ش- مش ،ٌس- ص- صابوف ، ض- ضوء، ظ- ظ لَـ، ع- علم. ذ"
+                    },
+                    {
+                      "indicator_code": "B7.2.1.2.2",
+                      "indicator": "Demonstrate oral proficiency in the use of words to describe self and the human body parts.",
+                      "exemplar": "1. Speak about yourself using a modelled template. امسي قاسم / عمريمخسة عشر عاما / أان طالب يف الصف األوؿ/ أحب القراءة والكتابة 2. Form three (3) sentences to talk about certain parts of the human body and what those partsare used for. رأس – شعر - وجو – ع تُ – أنف – فم - أذف – عنق – يد – أُ صبُ ع– بطن – رِجل - قدـ"
+                    },
+                    {
+                      "indicator_code": "B7.2.1.2.3",
+                      "indicator": "Pronounce words accurately for immediate family relations such as father, mother or sister from a passage.",
+                      "exemplar": "Orally form sentences from the following words related to family members andrelatives. أب – أـ – ابن - ابنة - أخ - أخت -زوجة - جدة - حفيدة - عم - عمة – خالة"
+                    },
+                    {
+                      "indicator_code": "B7.2.1.2.4",
+                      "indicator": "Demonstrate skills in the pronunciation of names of home items, and room contents.",
+                      "exemplar": "Form sentences with the following words to talk about house items. خزانة – مح اّـ - مرحاض - ابب - انفذة - وسادة - سرير - مصباح - بطانية - بِ ساط - ستار"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.2.1.3",
+                  "content_standard": "Learner demonstrates skills in vocal articulation of words related to personal emotions or senses and their related meanings.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.2.1.3.1",
+                      "indicator": "Show proficiency in pronouncing words that express emotions such as happiness, sadness, joy, anger, fear, and sorrow.",
+                      "exemplar": "Express personal emotions or emotions of others using the following words. .سعيد - حزين – متفاجئ - مسرور - خائف - مرتبك - قَ لِ ق - مت عٌَ ب"
+                    },
+                    {
+                      "indicator_code": "B7.2.1.3.2",
+                      "indicator": "Demonstrate oral communicative skills in the pronunciation of such sensual expressions as touch, smell, taste, see, etc.",
+                      "exemplar": "Express personal feelings using the following sensual words. حواس نتيجة اللمس الشعور البصر الرؤية الذوؽ اللذة / ادلرارة السمع الصوت الشم الرائحة"
+                    },
+                    {
+                      "indicator_code": "B7.2.1.3.3",
+                      "indicator": "Reproduce action words like sit, stand, eat, talk, laugh, sleep, etc.",
+                      "exemplar": "Use the following action words to express personal actions or the actions of others. جلس – وقف - أكل - ربدث - ضحك - انـ - نظر - محل – مشى."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.2.1.4",
+                  "content_standard": "Learner shows the ability to initiate or participate in class conversations using words, phrases and simple sentences about classroom activities.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.2.1.4.1",
+                      "indicator": "Mention names of classroom items like chair, table, black/white board, atlas and related action word to each.",
+                      "exemplar": "Tell how the following classroom items are used. قلم، كتاب، مسطرة، قلم، قل مُ رصا صٍ .............أكتب ابلقلم"
+                    },
+                    {
+                      "indicator_code": "B7.2.1.4.2",
+                      "indicator": "Recognise and name teaching and learning materials like books, pens, pencils, ruler, pictures in simple phrases and sentences.",
+                      "exemplar": "Tell the positions of items in the classroom. .الكتاب ربت الكرسي - القلم على ادلكتب – ادلسطرةيف حقيبة الطالب"
+                    },
+                    {
+                      "indicator_code": "B7.2.1.4.3",
+                      "indicator": "Recognise and name school activities and facilities like examination, assembly, teaching, learning, library, headmaster‟s office, etc.",
+                      "exemplar": "Use the following words to express daily, weekly, monthly, termly or yearly activities in school. امتحاف - اجتماع - تدريس - مذاكرة - مسابقة - م�ظرة - رايضة - قراءة – عطلة"
+                    },
+                    {
+                      "indicator_code": "B7.2.1.4.4",
+                      "indicator": "Recall and say 30 words from a wide range of learned vocabulary in Arabic to pass on a simple message.",
+                      "exemplar": "Use familiar vocabulary to talk about activities in class or at home using sentences as follows: قرأالطالب الكتاب يف الفصل - شرحادلعلم الدرس للطَلب - فتح أخي الباب، دخل أتْمي الغرفة"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.2.1.5",
+                  "content_standard": "Learner recognises and use descriptive words, phrases and simple sentences associated with colour, number, shapes, etc.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.2.1.5.1",
+                      "indicator": "Demonstrate the use of six (6) descriptive words representing the colour of various items in phrases and simple sentences. For eg. blue pen, black board, and red shirt.",
+                      "exemplar": "Use the following Arabic colour names to describe items in your immediate environment. Brown بٍ ت Yellow أصفر Green أخضر White أبيض Gray رمادي Blue أزرؽ Red أمحر Black أسود .س�رةزرقاء، قلم أمحر، قميص أخضر سبورةبيضاء، طاولة بنية كتاب أصفر، حاسوب أسود"
+                    },
+                    {
+                      "indicator_code": "B7.2.1.5.2",
+                      "indicator": "Produce the appropriate intonation of simple sentences relating to sizes and heights of family members, classmates and teachers.",
+                      "exemplar": "Use words denoting height and size to describe family members and classmates .أيب طويل وحنيف، أخي قص تَ ومسُ ت، صديقي قص تَ لكنو خفيف"
+                    },
+                    {
+                      "indicator_code": "B7.2.1.5.3",
+                      "indicator": "Demonstrate communicative skill in numeracy by counting class items such as ten books, twenty pens, thirty chairs, etc.",
+                      "exemplar": "Count and tell the number of items in the classroom. . عشرةأقَلـ مخس طاوالت ثَ لثوفكتااب"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Oracy and Aesthetics",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.2.2.1",
+                  "content_standard": "Learner. demonstrates proficiency in oral expression through poetry recitals on sanitation.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.2.2.1.1",
+                      "indicator": "Show oral communicative skill through recitation of previously read poems about school, etc.",
+                      "exemplar": "Recite the poem titled “مدرسيت” أىَل هبا مدرسيت أى لَ بكل إخويت يف عام� ا لْديد كأننا يف العيدوكل عاـ نكرب و إف جنحنا نفرح1 .عبد اْ لاسم، العباسي وغَ ته(2016). قراءيت، للصف الثاين االبتدائي، ط9.. بغداد 1"
+                    },
+                    {
+                      "indicator_code": "B7.2.2.1.2",
+                      "indicator": "Demonstrate the strength of recall through recitation of simple Arabic proverbs.",
+                      "exemplar": "Recite 01 short Arabic proverbs on any theme. الولد سر أبيو من جد وجد منكثرك لَمو قل اح تًامة ابلتأين تسهل ادلطالب ."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Grammar",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.2.3.1",
+                  "content_standard": "Learner speaks Good Arabic: Grammar Unit: Names of people, Animals, places, things, etc. (Nouns & Pronouns)",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.2.3.1.1",
+                      "indicator": "State words representing nouns such as names of persons, animals and places.",
+                      "exemplar": "Mention ten (10) words that denote names of persons and animals from previous readings. كرسي – معلم - أب - أخت - أخ - رجل - مهندس - ديك - بطة - قرد - بقرة"
+                    },
+                    {
+                      "indicator_code": "B7.2.3.1.2",
+                      "indicator": "State grammatical words that describes the name of a place.",
+                      "exemplar": "Mention 10 words that denote names of places from previous readings. ...أكرا -كوماسي - مكة -متا ي -لندف-القاىرة – دكار - غاان - نيج تَاي - ال�ابف - بريطانيا"
+                    },
+                    {
+                      "indicator_code": "B7.2.3.1.3",
+                      "indicator": "State the grammatical words that can stand in place of a noun",
+                      "exemplar": "Give examples of 10 Arabic pronouns. أان – أنت – ىو – ىي – حنن – أنتم - أنتما- أننت - ىن – ىم - مها"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "3",
+          "strand_name": "Reading",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Characters of Arabic Language/Textual Features and Symbols",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.3.1.1",
+                  "content_standard": "Learner shows ability to read Arabic syllables, words and phrases.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.3.1.1.1",
+                      "indicator": "Show preliminary reading skill in producing the various Arabic syllables.",
+                      "exemplar": "1. Exhibit reading skills in reading Arabic syllables: قا/ ئ مٌ ان /ئػِ مٌ قا / رٌِ ئ كا/ تِ بٌ ان/ جِ ،ٌح 2- Show ability to read Arabic phrases and short sentences. سيارةأيب موسم الشتاء حضر سعي دٌ طبخ أتْمي..."
+                    },
+                    {
+                      "indicator_code": "B7.3.1.1.2",
+                      "indicator": "Demonstrate the ability to reproduce the appropriate sounds of the vowelized consonants.",
+                      "exemplar": "Pronounce the resultant sounds of the following consonants distinguished by the three primary vowels. أَ إِ أُ بَ بِ بُ تَ تِ تُ ثَ ثِ ثُ جَ جِ جُ حَ حِ حُ خَ خِ -خُ دَ دِ دُ رَ رِ رُ زَ زِ زُ سَ قَ ط– قَ طَ فَ– نَ ظَ رَ– أَ كََ ل– بَ ػَصَ ر– كََ سَر– زََ رَ ع– حََ صَدَ .فدِ عَ– رُِ زَ ؽ– ضُِرَ ب– نُصِ عَ– طُ رَِد– عُِ صَر)العص تَ) – فُ رَِ شُ"
+                    },
+                    {
+                      "indicator_code": "B7.3.1.1.3",
+                      "indicator": "Demonstrate ability to distinguish between common language sounds and the peculiar Arabic phonics.",
+                      "exemplar": "1. Produce and compare common shared sounds of Arabic and that of other languages. ب الباب واسع\" .الباب\" \"ت ىذه مكتبة ادلعهد\" .مكتبة \"ج اْ لهل مذموـ\" .اْ لهل مذموـ د ص�حالديك مرتفع \"الديك\" \"د ـ القلم يف احلقيبة\" .القلم\" \"ـ 2. Produce peculiar Arabic sounds with their word components. ب ث \" .=الثوب ت ح = احلقيبة ج ذ = ىذاكتابك د خ = أخوؾ ـ ض = ضخم"
+                    },
+                    {
+                      "indicator_code": "B7.3.1.1.4",
+                      "indicator": "Demonstrate the ability to pronounce the result of combining long vowels with each consonant.",
+                      "exemplar": "1. Pronounce the sound of the consonant with an attached long vowel. Long اب ات جا دا ار ا فارغ مسافر يسار رلاور Long بو تو جو دو رو و ىروب مشروع مسرور زلبوب Long قريب غريب مسيع رحيم أي يب يت جي دي ري ي"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.3.1.2",
+                  "content_standard": "Learner demonstrates ability to read words with complex combination of primary and secondary vowels.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.3.1.2.1",
+                      "indicator": "Demonstrate ability to accurately pronounce Arabic words formed from a combination of various vowels.",
+                      "exemplar": "Pronounce the resultant diphthong by combining a short vowel with a ،sukunin a word. بي تٌ جَْيب وَخٌ ؼ كَْب شٌ يَ ضِْرب يَ ط بُْ خُ يػَ عَْ مُ ل يقرأُ ."
+                    },
+                    {
+                      "indicator_code": "B7.3.1.2.2",
+                      "indicator": "Demonstrate the ability to pronounce consonُants wiُtaَtْ hَnwin edُnُigَnْ, and theْirَ representations in words.",
+                      "exemplar": "Pronounce the sounds of consonants with the tanwin variants - fathataan, kasrataan, dammataan. اًج جٍ حٍ خٍ بٌ تٌ ثٌ جٌ حٌخٌ ف ػَْ وجا زُجا جٍ رَجي حٌ اًب اًت ثًً كِ تَ ااب ب ػَْ تيا"
+                    },
+                    {
+                      "indicator_code": "B7.3.1.2.3",
+                      "indicator": "Demonstrate ability to pronounce Arabic words having complex sound permutations.",
+                      "exemplar": "1. Read the following words with similar sound permutations. مقابلة صوتية /حخ: حاؿ/خاؿ ح/ :ُ حار/ىاتف س/ص : سوط/صوت ث/ص : ثوب/صوب ذ/ز : ذيل/زين ذ/ظ : ذن /ٌبظهر أ/ع : أمل/علَ مٌ ح/ع : حِْ لم/ عِْ لم ؾ/ؽ :كلب/قلب د/ض : د رْب/ضرب 2. Pronounce the prolonged sound of the consonant with a shaddasign. قَ طَّ عَ – بَ ثَّ – صََّدَ ؽ – فَ كََّر – أَ اَّيٍ ـ – تُمَ ػبَ ػّ رِعٌ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Reading Comprehension",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.3.2.1",
+                  "content_standard": "Learner demonstrates the ability to recognise words and their semantic representations in simple Arabic phrases about education.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.3.2.1.1",
+                      "indicator": "Identify the major steps that enhance the comprehension of a given text.",
+                      "exemplar": "Use comprehension skills to identify words and phrases related to school environment in the passage with a title: مدرسة نظيفة - - Break up the reading into smaller sections. - Deduce the meaning of a sentence or paragraph based on the context. - Check out the vocabulary - Look for the main idea."
+                    },
+                    {
+                      "indicator_code": "B7.3.2.1.2",
+                      "indicator": "Demonstrate the skill of using appropriate strategies to resolve comprehension problems.",
+                      "exemplar": "Take the following steps to understand the meanings of difficult words in a passage: School Examination day يوـ امتحاانت املدرسة - - Break up the reading into smaller sections. - Deduce the meaning of a sentence or paragraph based on the context. ا لْلسة األوىل ا لْلسة الثانية االمتحاف يف مادة الرايض�ت، االمتحاف يف العلوـ جنح اتُبمتياز لقد حصل على تسعُ ت درجةً يف العربية"
+                    },
+                    {
+                      "indicator_code": "B7.3.2.1.3",
+                      "indicator": "Demonstrate the skill of using the question-answer relationship strategy to improve the understanding of a text.",
+                      "exemplar": "Give answers to post-reading questions by: - Providing textually explicit responses (words that were directly stated in the text). - Providing textually implicit responses (words that are implied in the text), or wordsentirely from the learner's own background knowledge. : الردعلى أسئلة عن النص املقروء، وذلك .بتقدمي ردزلدد ومباشر ابستعماؿكلمات وعبارات منصوصة يف النص ادلقروء - ابستعماؿكلمات وعبارات من الثروةاللغوية اخلاصة للمتعلم -"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Integrated Grammar",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.3.3.1",
+                  "content_standard": "Learner reads Good Arabic: Grammar Unit: Names of people, Animals, places, things, etc. (Nouns & Pronouns)",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.3.3.1.1",
+                      "indicator": "Demonstrate comprehension skills after reading passages about immediate environment like home, school, playground, etc.",
+                      "exemplar": "Read a given text and extract the following nouns from it: - Words that denote people. Eg. Man, woman, boy, girl, Musah, Kofi. ما يدؿ على اْ لنساف، مثل رجل، مرأة، ولد، بنت، موسى،كويف...إخل - Words that denote animals, birds, insects, etc. eg. cow, parrot, mosquito. ما يدؿ على احليواف ولاطيورواحلشرات مثل البقرةوالببغاء والبعوضة - Words that denote items, eg. table, chair, shirt, skirt, radio, hand, head. .ما يدؿ على األش�ء مثل : طاولة وكرسي وقميص والراديو والتلفزيوف"
+                    },
+                    {
+                      "indicator_code": "B7.3.3.1.2",
+                      "indicator": "Demonstrate ability to recognise abstract nouns in short passages about home, schooland playground.",
+                      "exemplar": "Read a given text and extract the following nouns from it: - Words that denote emotion. Eg. Anxiety, fear, pleasure, stress, sympathy. - Words that denotea feeling such as anger, hate, joy, grief, sorrow. - Words that denotea quality, eg. Courage, patience, determination, generosity, honesty. على ال شُُعور: مثلْ اتِ باؾ، خوؼ، ا ضِْ رطاب، اِ بْ تِ اَهج،...إخل على اْ لحساس مثل: غَ ضب وأس ىوحزفيامدؿاميدؿَ ما يدؿ على اخلاصية مثل: ال شَ اًَج ةَع والَ صّْربوالعزمية"
+                    },
+                    {
+                      "indicator_code": "B7.3.3.1.4",
+                      "indicator": "Show ability to recognise and demonstrate comprehension of pronouns in short passages on sanitation and health,",
+                      "exemplar": "Read a given text and extract from it the following pronouns: أان حنن أنت أن تِ أنتما أنتم أننت ىو ىي مها ىم ىن"
+                    },
+                    {
+                      "indicator_code": "B7.3.3.1.5",
+                      "indicator": "Show ability to recognise and demonstrate comprehension of pronouns in short passages on sanitation and health,",
+                      "exemplar": "Read a given text and extract the following interrogative Pronouns: من؟ ماذا؟ مىت؟ دلن؟ كيف؟ ىل؟ Who? Which? When? Whose? How?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "4",
+          "strand_name": "Writing",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Handwriting and Calligraphy (Al-Khatt)",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.4.1.1",
+                  "content_standard": "Learner demonstrates knowledge of the various shapes of Arabic letters in a script.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.4.1.1.1",
+                      "indicator": "Demonstrate competence and skills in writing the Arabic alphabet in their various forms at the initial, medial and final position in connected form.",
+                      "exemplar": "1. Write the following letters separately; afterwards indicate their positions in the word. احلرؼ أوؿالكلمة وسط الكلمة آخر الكلمة"
+                    },
+                    {
+                      "indicator_code": "B7.4.1.1.2",
+                      "indicator": "Demonstrate knowledge and skills in copying words previously read in class with appropriate combinations of letters, and their appropriate positioning and diacritics.",
+                      "exemplar": "1. Join the following letters to produce a complete sentence. ف ي حَ ق ي بَ ت ي قَ لَ مٌ و كِ ت ا بٌ ؼ ي حَؽ ي بَت ي ؽَ ؿَ ـٌ و ؾِت ا بٌ 2. Trace and copy the following."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.4.1.2",
+                  "content_standard": "Learner shows ability and skill in artistic writing (Khatt ul-Nuskha) of Arabic words.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.4.1.2.1",
+                      "indicator": "Demonstrate understanding of various writing styles, forms and names of the various word formats.",
+                      "exemplar": "1. Break the following sentences into their separate letter constituents. )1( )2("
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Composition",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.4.2.1",
+                  "content_standard": "Learner demonstrates knowledge of applicable rules on writing lexical units and those of syntactic structure.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.4.2.1.1",
+                      "indicator": "Recognise and use punctuation marks, accents, symbols, tanwin, shadda, madda and the short vowel signs.",
+                      "exemplar": "Place the following punctuations in a given raw text to show how an Arabic sentence is constructed and how it should be read. فا لِصَة ، نقطتاف : ع لَمة االقتباس \" \" ع لَمة التعجب! . نقطة اتمة . الفاصلة ادلنقوطة ؛ ع لَمة االستفهاـ ؟"
+                    },
+                    {
+                      "indicator_code": "B7.4.2.1.2",
+                      "indicator": "Demonstrate knowledge and understanding of the spellings of all the letters of the Arabic alphabet in familiar words and phrases already dealt with.",
+                      "exemplar": "Pronounce and identify familiar words and deconstruct the underlined nouns in the following sentences: .ذ ىََ إِببْ ػَ ارِ يى مُإِ ىَلا لَْ مْ دَ رَ سِ ة. رََ جَ عإِ بْ ػَ ارِ يى مُإِ ىَلالْ بَ ػ يِْ ت .أَ كََ إِل بْ ػَ ارِ يى مُالْ غَ اَدءَ ذََ ىَ إِب بْ ػَ ارِ يى مُإِ ىَل لَحَ قَِ ةَ رْبِ يف اظِلْ قُْ رآ فِ"
+                    },
+                    {
+                      "indicator_code": "B7.4.2.1.3",
+                      "indicator": "Demonstrate the ability to fill in appropriate words to complete grammatically correct short phrases or sentences.",
+                      "exemplar": "Fill in the blank spaces with the appropriate words: :ضِعالْ كَْلَ ام اتِلْ نُمَا بِسَ ةَ يِفا أْلَ اَمكِ انِلْ اَف رَِ غِ ةَ جُمْتَ هِجدو فَ ج بُِيُّو فَ يََُْ فظجو فَ جمَ لعِ جمهم لِ بَ ا جسَهْ م يف صِ نّفَ ا تَ لََ يمِ ػذٌػػػػػػػػػػػػػػػػػػػػِ يفمدَرستنا تَ لََ يمِ ػذٌػػػػػػػػػػػػػػػػػ النَّظ اَفَ ةَِ"
+                    },
+                    {
+                      "indicator_code": "B7.4.2.1.4",
+                      "indicator": "Demonstrate ability to form own phrases leading to constructiofَoَ nَ a simpleٌ syَntaَctic structure.",
+                      "exemplar": "Fill in blank spaces about your class using the given words: :اِ مْ أِلف ػََ ار اَغلِ تَ ػ تَ حََدَّ ث عَْ ن صَّ فِ كَ"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B7.4.2.2",
+                  "content_standard": "Learner. produces written text to convey information and feelings related to recent experiences and everyday activities.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.4.2.2.1",
+                      "indicator": "Show ability to write basic expressions individually, using the linguistic input and vocabulary acquired from lessons about everyday activities.",
+                      "exemplar": "1. Write ten sentences about yourself using the following particulars: :اسم عمر :اسم األـ اسم األب مكاف اْلقامة مدرسة الصف أصدقاء ىواية أمنية 2. Write about your daily routine using a given template: ......أستيقظ من النوـ ......أنظف أستناين أستحم......... .....أتناوؿ الفطور ........ألبس زيادلدرسة ......... مث أنطلق ماشيا إىل أغادر بعد ......"
+                    },
+                    {
+                      "indicator_code": "B7.4.2.2.2",
+                      "indicator": "Demonstrate ability to provide correct answers to questions from simple comprehension texts with familiar vocabulary.",
+                      "exemplar": "Give answers to post-reading questions by Providing textually explicit meanings from your own constructed sentences."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Creative Writing",
+              "content_standards": [
+                {
+                  "content_standard_code": "B7.4.3.1",
+                  "content_standard": "Learner demonstrates ability to reorganise/organise information in order to put together a coherent writing.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B7.4.3.1.1",
+                      "indicator": "Demonstrate creative writing skills by Summarizing a simple narrative text in a clear, organized manner.",
+                      "exemplar": "1. Write a summary of a given text in a given number of words using the author‟s words, with correct grammar, punctuation, and spelling."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class_level": "Basic 8",
+      "phase": "Junior High School (CCP)",
+      "strands": [
+        {
+          "strand_number": "3",
+          "strand_name": "Reading",
+          "sub_strands": [
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Integrated Grammar",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.3.3.1",
+                  "content_standard": "Learner reads Good Arabic: Grammar Unit: Names of people, Animals, places, things, etc. (Nouns & Pronouns)",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.3.3.1.3",
+                      "indicator": "Recognise and understand the description of the crَaّhْacteَrsَ anَd objects represented in a written text.",
+                      "exemplar": "Identify the following features of an adjective from any text read in class. Definite/Indefinite الشبكة /اذلاتف، شبكة /احلاسوب، ىاتف /حاسوب Gender: Masculine/Feminine مربمج/مهندسة، مربمج/مهندس Number: Singular/Dual/Plural جامعات /جامعتاف /جامعة"
+                    },
+                    {
+                      "indicator_code": "B8.3.3.1.1",
+                      "indicator": "Demonstrate the ability to match nouns to their adjectives of colours.",
+                      "exemplar": "Re-arrange the words (adjectives) in column ب to match those in column أ to complete Noun/Adjective agreement in number and gender. أ ب االسم الصفة جامعة مثُ ت مدينة عريقة جوىٌر نظيفةٌ مدينة عتيقة كلب و ٌّيف"
+                    },
+                    {
+                      "indicator_code": "B8.3.3.1.2",
+                      "indicator": "Demonstrate understanding of grammatical rules by reading out a selected text with fluency, identifying the relationship between words and their qualifying adjectives.",
+                      "exemplar": "Add suffixes to masculine nouns in column أ in order to turn them into dual and plural forms as in ب and ج respectively. أ ب ج االسم مثىن مجع معلّ م معلماف معلّ موف مهندس مهندساف مهندسوف شائ قٌ سائقاف سائقوف مضيف مضيفاف مضيفوف مربمج مربرلاف مربرلوف مدّرس مدرساف مد رّسوف طيّ ار طياراف طيّ اروف جنا رٌ جناراف جناروف Add suffixes to feminine nouns in column أ in order to turn them into dual and plural foms as in ب and ج respectively. أ ب االسم مثىنمعلمتاف ج مجع معلّ مة مهندستاف معلّ مات مهندسة ممرضتاف مهندسات ممرضة مضيفتاف ممرضات مضيفة طالبتاف مضيفات طالبة مدرساف طالبات مدّرسة طبيبتاف مدّرسات طبيبة مشرفتاف طبيبات مشرفة مشرفات"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Phonological awareness/Oral Reading Fluency",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.3.1.1",
+                  "content_standard": "Learner demonstrates knowledge of Reading rules of a fully- vowelisedtext of nonfiction.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.3.1.1.1",
+                      "indicator": "Identify the difference between two sounds that phonologically appears similar but are phonetically different.",
+                      "exemplar": "2. Read the following words with similar sound permutations. مقابلة صوتية ح/خ : حائط/خائف - ح/ :ُ حذاء/ىواء س/ص : ساؽ/صاؼ ث/ص : ثوـ/صوـ. ذ/ز : ذيل/زين ذ/ظ : ذن /ٌبظهر أ/ع : أمل/علَ مٌ ح/ع : حِْ لم/ عِْ لم ؾ/ؽ :ك ػْنٌ ز/ق لْ بٌ د/ض : دأْ /ٌبضوءٌ"
+                    },
+                    {
+                      "indicator_code": "B8.3.1.1.2",
+                      "indicator": "Demonstrate ability to read words with long vowels and prolonged doubled consonant in shadda words.",
+                      "exemplar": "1. Read the words with long vowels and then those with diphthong. اش تًيت القميص الثم تُ من رجل مس تُ أكل الرجل الثوـ بعد صوـ اليوـ 3. Demonstrate the right articulation of the prolonged doubled consonant in shadda words. الن اّجر اخليّ اط الب اّقؿ السبّ اؾ الصبّ اغ"
+                    },
+                    {
+                      "indicator_code": "B8.3.1.1.3",
+                      "indicator": "Demonstrate understanding of the phonemic changes of the simple verb patterns.",
+                      "exemplar": "Identify the additional letter to the trilateral Arabic root( )ف ؼَل and the sound effect: أَ فْ ػ عَ ل أشرؼ أسلم أخرب أحضر ف ػََ عَّ لَ مجّ ع -كلّ م - خ رّج فا عََ ل جاىد - راسل -كاتب"
+                    },
+                    {
+                      "indicator_code": "B8.3.1.1.4",
+                      "indicator": "Demonstrate understanding of the semi-complex verb forms (األّشاى, al-awzaan) and their sound patterns.",
+                      "exemplar": "Identify the additional letters and the changes to the trilateral Arabic root (فعل) and the sound effect: استفعل انطلق استقاـ اس تًخى استمَ دّ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Reading Comprehension",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.3.2.1",
+                  "content_standard": "Learner demonstrates knowledge of Reading Comprehension strategies and steps that help to make sense of a text.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.3.2.1.1",
+                      "indicator": "Demonstrate skill in reading written words about sanitation and health.",
+                      "exemplar": "Point out words, phrases and sentences associated with sanitation and those that are associated with health in a given passage. مأل األسناف مُحى برد السعاؿ ممرضة طبيب صيدلية فحص الدـ تنفس تثائب يعطس رشح تضميد حقن معجوف أسناف صابوف قرص صابوف محاـ فرشاة اس�ف يقشط"
+                    },
+                    {
+                      "indicator_code": "B8.3.2.1.2",
+                      "indicator": "Demonstrate competence in generating main ideas to questions and summary in order to combine information from different segments of a text.",
+                      "exemplar": "Summarize the content of a given text in your own words, and connect the central ideas with the secondary ones."
+                    },
+                    {
+                      "indicator_code": "B8.3.2.1.3",
+                      "indicator": "Show the appropriate comprehension strategies to use, demonstrating why, when and howto apply them.",
+                      "exemplar": "1. Draw on prior knowledge or recognizable clues such as illustrations that are embedded inthe text in order to make inferences regarding the purpose of the text. 2. Make your contribution in a group discussion about a chosen topic, and explain howit contributes to the general understanding of a text."
+                    },
+                    {
+                      "indicator_code": "B8.3.2.1.4",
+                      "indicator": "Show the ability to use appropriate strategies to gather information from a piece of text about the types of transport and their uses.",
+                      "exemplar": "أنواعادلواصَلت : الس�رة دراجة انرية القطار الطائرة احلصاف ا لمْل احلمار Provide the following elements from a text you are now reading: - Literal meanings of words used in the text - New vocabulary - Retell / summary :استخرجالعناصر التالية من النص ادلعاين احلرفية من النص الكلمات اْ لديدة ادللخص"
+                    },
+                    {
+                      "indicator_code": "B8.3.2.1.5",
+                      "indicator": "Identify the common text structures of an expository text as an organisation principle to facilitate understanding.",
+                      "exemplar": "Use the following principles to reorganize the passage on environmental pollution. تل وّث البِ يئة: أضرار النفاايت سيارات النظافة وقاية من األمراض سوءالتنفس Cause and effect - Problem and solution - Compare and contrast - Time order (sequence of events, actions or steps)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Critical Reading",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.3.4.1",
+                  "content_standard": "Learner demonstrates the skill of evaluating text through critical reading.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.3.4.1.1",
+                      "indicator": "Show ability to make good sense of a text by pulling information from different segments of the text.",
+                      "exemplar": "State for which of the following reasons the text was written, and identify how they were presented in the text: - To inform the reader about some topic they feel is important. - To raise an awareness or educate. - To challenge an idea or debunk an argument."
+                    },
+                    {
+                      "indicator_code": "B8.3.4.1.2",
+                      "indicator": "Demonstrate the ability to elicit information from the text in order to extract lessonsor conclusions.",
+                      "exemplar": "Identify the steps and arrangement of events leading to the conclusion made in the text. Tell if the events that feed into the conclusion are: Chronological ال تًتيب الزمٍ ت Logical الً تتيب ادلنطقي Realistic الواقعية Relevant مناسبتها للواقع"
+                    },
+                    {
+                      "indicator_code": "B8.3.4.1.3",
+                      "indicator": "Demonstrate analytical skill in identifying patterns in a given text.",
+                      "exemplar": "Identify the words used in the text that are meant to achieve the following: - Persuasion (appeals to emotion, reason, authority, etc.). - Exposition (e.g. definition, explanation, description, narration, elaboration,argumentation, evaluation)"
+                    },
+                    {
+                      "indicator_code": "B8.3.4.1.4",
+                      "indicator": "Demonstrate interpretive skills by explaining patterns in a given text.",
+                      "exemplar": "Group the sentences according to the ideas they express: - Which of the sentences explicitly mention the ideas, and why? - Which of the sentences implicitly refer to the idea, and why?"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B8.3.4.2",
+                  "content_standard": "Learner identifies cultural and historical elements in reading text.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.3.4.2.1",
+                      "indicator": "Demonstrate recognition of Arabian cultural practices in reading passages.",
+                      "exemplar": "Identify beliefs, customs, and everyday life activities associated with Arabs. حياة العربالدينية واالجتماعية والس�سية - Manifestation of their religious practices - Social life – family and relationship - Public life and modernity"
+                    },
+                    {
+                      "indicator_code": "B8.3.4.2.2",
+                      "indicator": "Recognize the diversity of cultural practices within Ghanaian society.",
+                      "exemplar": "1. Read and analyse the following topics: مواسم ومهرجاانت يف غاان Damba Festival عيد دامبا Homowo ىوموو Yam Festival عيد ايـ Akwasidae عيد أكوسي داي 2. Provide 100 vocabulary associated with special Ghanaian social occasions such as: Outdooring العقيقة Weddings الزاوج Traditional festivals مهرجاانت تقليدية Religious celebrations أعياد دينية"
+                    },
+                    {
+                      "indicator_code": "B8.3.4.2.3",
+                      "indicator": "Recognise the similarities between Arabian and Ghanaian cultures. أوجو التشابو بُ ت العادات الغانية والعربية وتقاليدىا",
+                      "exemplar": "Compare beliefs, customs, and everyday life activities associated with Arabian and Ghanaian values such as: أمهية األسرة– اح تًاـ الكبار – تقدير القادة احملليُ ت- الضيافة - Importance of family - Respect for the elderly - Honour for traditional rulers - Hospitality: food sharing and accommodation"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "1",
+          "strand_name": "Listening",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Phonics of Arabic Language",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.1.1.1",
+                  "content_standard": "Learner demonstrates understanding of all the five possible verb forms (األّشاى, Al-awzaan) and their sound patterns.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.1.1.1.1",
+                      "indicator": "Demonstrate understanding of the phonemic changes of the simple verb patterns.",
+                      "exemplar": "1. Identify the additional letter to the trilateral Arabic root فَ ؼَ )َل ( and the sound effect of form 2, 3, 4: أَ فْ ػ عَ ل أكرـ أنزؿ أوضح ف ػََ عََّ ل د رّب - - خ رّج - ل وّث فا عََ ل كاتَ بَ- را سَل - حاسب"
+                    },
+                    {
+                      "indicator_code": "B8.1.1.1.2",
+                      "indicator": "Demonstrate understanding of the semi-complex verb forms (األّشاى, Al-awzaan) and their sound patterns.",
+                      "exemplar": "1. Identify the additional letters and the changes to the trilateral Arabic root (فؼل) and its sound effects. تَ ػَ فْ لعَ ل تزلزؿ تدىور تبعثر افْ ػ لَعَ لََّ اطمأ فّ اقشع رّ امشئ زّ"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B8.1.1.2",
+                  "content_standard": "Learner demonstrates knowledge of emersion of „L‟ sound in Arabic.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.1.1.2.1",
+                      "indicator": "Identify the phonemic changes of (ؿ) before any given consonant.)احلروؼ الشمشية والقمرية(",
+                      "exemplar": "In which of the following words is (ؿ) sound audible as an indicator of the preceding sun or moon letters? الباب ا لمْلة احلمد اخلروج العُ ت الغنم القمر التمر الثمن الدار الذئب الرجل الزيت الشمس"
+                    },
+                    {
+                      "indicator_code": "B8.1.1.2.2",
+                      "indicator": "Identify the intonation and style of texts read in class such as prose or poetry.",
+                      "exemplar": "Identify intonations and rhythms of different genres (Teacher provides two texts with different levels of style and complexity(."
+                    },
+                    {
+                      "indicator_code": "B8.1.1.2.3",
+                      "indicator": "Demonstrate listening skills through dictation of simple Arabic sounds patterns.",
+                      "exemplar": "Write out sentences from a read text in a dictation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Listening Comprehension and Participation",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.1.2.1",
+                  "content_standard": "Learner recognises phrases and simple sentences regarding domestic chores, food, drinks and types of clothes.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.1.2.1.1",
+                      "indicator": "Show ability to answer questions regarding domestic duties such as washing dishes and clothes, sweeping the room, cleaning furniture, and scrubbing the floor.",
+                      "exemplar": "1. Answer questions on the following themes: تنظيف ادلَ لبس - احملافظة على األانقة - نظافة البيت والغرؼأنظفها دبُ نَ ظِّ فِوُنمَِ شٌّ ف - القضاء على حشرات ادلنزؿ -"
+                    },
+                    {
+                      "indicator_code": "B8.1.2.1.2",
+                      "indicator": "Demonstrate listening skills by recognising audio representations of different meals.",
+                      "exemplar": "1. Recognise names of meals for the day ال فَطوريف الصباح الغداء يف النهار ال عَشاء يف ادلساء 2. Learn the names of foods in Arabic أرز فوؿ شُْ برةٌ ملُ وخية عصيدة \\ ثريد شاي."
+                    },
+                    {
+                      "indicator_code": "B8.1.2.1.3",
+                      "indicator": "Demonstrate ability to recognise the names of fruits and vegetables such as mango, orange, pineapple, watermelon, onion, tomato etc. from phrases and simple sentences",
+                      "exemplar": "1. Identify names of fruits from an audio material or a reading in class, and reproduce them. فاكهة طاسجة بزتقال لذيذ أناناس رخيص بطيخػا لٍ مو سٌ لحُ وٌ 2. Identify names of vegetable from an audio material or a reading in class. بصل ناضج طماطممستورد خيارأخضز سالطة لذيذة فلفل حا رٌ"
+                    },
+                    {
+                      "indicator_code": "B8.1.2.1.4",
+                      "indicator": "Produce names of different types of clothes from a text read in class. For eg. shirt, shorts, sweater, skirt, blouse and jacket.",
+                      "exemplar": "Identify names of clothes from an audio source. قميص تنورة بنطلوف فستاف ثوب معطف"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B8.1.2.2",
+                  "content_standard": "Learner demonstrates ability to respond to discourses from acquaintances and others.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.1.2.2.1",
+                      "indicator": "Show ability to respond to questions about parents and their professions and those of others.",
+                      "exemplar": "1- Give response to questions about parents‟ professions: (Civil Servant) ادلوظف احلكومي ما مهنة أبيك؟ شرطي عسكري إطفائي زلاسب طبيب قاضي مهندس 2- Give response to questions about other professions (Profession) احلرفة/ادلهنة ما مهنة أمك؟ زلامية مهندسة اتجرة ممثلة ف�نة 1- Give response to questions about casual work. عمل عادي ما مهنتك؟ من ظِّف مح اّؿ صياد خادـ اندؿ مزارع ساعي الربيد"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B8.1.2.3",
+                  "content_standard": "Learner indicates understanding of audio (or video) stories by responding to questions on the meanings of key words, phrases and simple sentences from the stories.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.1.2.3.1",
+                      "indicator": "Recognise and name the persons and objects represented in an audio-visual format.",
+                      "exemplar": "Identify names of persons and objects in the story about honesty رجل قوـ التجارة ادلسك تُ األمانة البيع الشراء الصدؽ"
+                    },
+                    {
+                      "indicator_code": "B8.1.2.3.2",
+                      "indicator": "Identify the key words and phrases used in targeted theme(s) of a story read in class in order to demonstrate understanding of the message.",
+                      "exemplar": "State the major ideas and the general message of the story about honesty. أ هَيمة األمانة يف اجملتمع، ال رِضا ابلقليل الصدؽ يف القوؿ والعمل"
+                    },
+                    {
+                      "indicator_code": "B8.1.2.3.3",
+                      "indicator": "Predict and connect the main ideas of a story told by the teacher or taken from an audio- visual sources",
+                      "exemplar": "Predict possible connections of the main ideas of a story you read in class."
+                    },
+                    {
+                      "indicator_code": "B8.1.2.3.4",
+                      "indicator": "Demonstrate listening ability through a class discussion of a story from an audio-visual medium.",
+                      "exemplar": "Discuss lessons from the story and record your participation and contribution."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B8.1.2.4",
+                  "content_standard": "Learner demonstrates understanding of daily greetings, seasonal greetings and ceremonial wishes.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.1.2.4.1",
+                      "indicator": "Demonstrate communicative skills by engaging in exchanges of greetings and their appropriate responses.",
+                      "exemplar": "Swap roles in providing the appropriate daily greetings or responses Response Greetings أى لَ و سه لَ و مرحبا شكرا تصبح على خ تَ وأنت أيضا فرصة سعيدة شكرا مساء اخلَ ت مساء اخلَ ت مع السَلمة إىل اللقاء أراؾ فيما بعد إف شاء هللا"
+                    },
+                    {
+                      "indicator_code": "B8.1.2.4.2",
+                      "indicator": "Demonstrate skills in initiating appropriate expressions for courtesies and requests for favours or excuses.",
+                      "exemplar": "Show ability to respond to courtesies as well as asking for favours and excuses. Response Courtesies/ favours من فضلك/ معذرة ال أبس أمتٍ ت لك يوما طيبا شكرا، و أنت أيضا متشرؼ دبعرفتك و أانكذلك شكار عفوا/ال شكر على واجب ابلشفاء شكار"
+                    },
+                    {
+                      "indicator_code": "B8.1.2.4.3",
+                      "indicator": "Demonstrate communicative skill by assigning the appropriate expressions for seasonal greetings and well wishes.",
+                      "exemplar": "1- Assign the appropriate wishes and expressions to a given occasions: عيد مبارؾسعيد أعاده هللا علينا ابألمن واألماف أمتٍ ت لك عمرامباراك ىنيئا لعيد االستق لَؿ"
+                    },
+                    {
+                      "indicator_code": "B8.1.2.4.4",
+                      "indicator": "Demonstrate skills in using some cultural gestures that are used on special occasions.",
+                      "exemplar": "Identify when to use the following culturally specific gestures: ما شاء هللا، تبارؾهللا اي حسرات، اي ليتٍ ت إف شاء هللا"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "2",
+          "strand_name": "Speaking",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Everyday Oral Communication",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.2.1.1",
+                  "content_standard": "Learner Demonstrates communicative skill in day to day interactions.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.2.1.1.1",
+                      "indicator": "Show ability to carry out proper self-introduction.",
+                      "exemplar": "Express yourself using the following expressions. ،أسريت .مدرسيت، بييت، صديقي/صديقيت، زمَ لئي، أيب وأمي، ىواييت"
+                    },
+                    {
+                      "indicator_code": "B8.2.1.1.2",
+                      "indicator": "Show communicative ability in introducing others.",
+                      "exemplar": "Initiate an introduction of your family members or classmates using sample text."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B8.2.1.2",
+                  "content_standard": "Learner demonstrates speaking skills through the usage of modelled words, phrases and simple sentence structures regarding immediate relations and the home.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.2.1.2.1",
+                      "indicator": "Demonstrate ability to use basic vocabulary and phrases to talk about daily routine.",
+                      "exemplar": "1. Use simple vocabulary to talk about your daily activities at home or school. أنشطيت اليومية واجبايت ادلدرسية واجبايت ادلدرسية 2. Use simple vocabulary of 50 words to talk about immediate relations. أب – أـ – ابن - ابنة - أخ - أخت -زوجة - جدة - حفيدة - عم - عمة – خالة"
+                    },
+                    {
+                      "indicator_code": "B8.2.1.2.2",
+                      "indicator": "Show proficiency in the use of previously learnt phrases and simple sentences in an interactive conversation about school learning activities.",
+                      "exemplar": "1- Use previously learnt phrases and simple sentences to describe learning activities at school. قراءة الكتاب الكتابة يف ال كُّ ارسة الرسم تفاحعلى الورقة استماعإىل الدرس 2- Use previously learnt phrases to describe teaching activities شرحالدر سَ االمتحاف الشفوي الكتاب علي السبورة"
+                    },
+                    {
+                      "indicator_code": "B8.2.1.2.3",
+                      "indicator": "Incorporate modelled structures to produce ten sentences about oneَ favourite class activity and one home activity.",
+                      "exemplar": "1- Fill in the following gaps to talk about class activities using different vocabulary and simple sentences. .........أجلس يف الفصل مع .......... أمسح كلما دخل ادلعلم الفص لَ وإذا حاف وقت خرج ، � إىل ................. activities at home, and add 10 additional 2- Use the following template with expressions about activities to those already stated. تتناوؿ أسريتالفطورابكرا وأستعد للذىاب إىل ادلدرسة بعد االنتهاء من األعماؿ ادلنزلية أخي مسؤوؿ عن سقي احلديقةكل يوـ أمي تستيقظ ابكرا لْعداد ال فَطور"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B8.2.1.3",
+                  "content_standard": "Learner shows oral proficiency in the use of modelled text to talk about outdoor activities like sports, games and entertainment.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.2.1.3.1",
+                      "indicator": "Show competence in usingَ a vocْabulary of 50 words to talk about a selected school game.",
+                      "exemplar": "مباراةكراةلقدـ، ال لَعب اذلدؼ كأس ادلسابقة ح كَُ مادلباراة قائد الفريق فريق ادلدرسة مساعد احلكم ادلدافع مدرابلفريق العب الكرة مهاجم الفريق أرضية ادللعب"
+                    },
+                    {
+                      "indicator_code": "B8.2.1.3.2",
+                      "indicator": "Demonstrate competence in using a vocabulary of 50 words to speak about a school excursion or group tour.",
+                      "exemplar": "Give a narration about a group trip using the following words. حديقة احليواانت نزىة زايرة طعاـ وشراب ركوب السيارة سائق الس�رة مسافة طويلة"
+                    },
+                    {
+                      "indicator_code": "B8.2.1.3.3",
+                      "indicator": "Show proficiency in using previously learnt phrases and simple sentences in an interactive conversation about a family trip to a town or village.",
+                      "exemplar": "With proficiency, discuss a family trip using simple phrases. احملطة القطار الرصيف تذكرةالقطار احلافلة زلطة احلافَلت تذكرة السفر"
+                    },
+                    {
+                      "indicator_code": "B8.2.1.3.4",
+                      "indicator": "Demonstrate creativity in the use of modelled structures to produce ten sentences about a school entertainment.",
+                      "exemplar": "Talk about a school competition using the following vocabulary and phrases: مسابقة ادلدرسة الصفوؼ ادليداف ا لْري اجملموعات الفريق األوؿ الفائزوف اْلائزة"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B8.2.1.4",
+                  "content_standard": "Learner demonstrates the ability to express ideas, emotions and personal experiences using frequently used formulaic.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.2.1.4.1",
+                      "indicator": "Demonstrate the ability to engage in personal conversation about likes and dislikes in relation to food. 1- Talk about foods you like and dislike as the following:",
+                      "exemplar": ".أحب األرزوالس لَطة مع السمك، لك تٍ ال أحب الفوؿ والبامية والبصل 2- Talk about sport and games you like and dislike أحبكرةالقدـ وكرةالسلة و السباحة لك تٍ ال أحب ادلَ لكمة و ادلصارعة 3- Talk about the hobbies you like and dislike أحب القراءة و ادلناظرةلكن ال أحب مشاىدة األفَلـ وادلوسيقى"
+                    },
+                    {
+                      "indicator_code": "B8.2.1.4.2",
+                      "indicator": "Show proficiency in initiating, maintaining and closing conversations about familiar topics using cultural symbols and practices. Use the following formulaic expressions to engage in a conversation: السَلـ عليكم و رمحة هللا ............................ أان سعيد بلقائك ............................. فرصة سعيدة ............................ أراؾ قريبا ................................ إىل اللقاء، مع السَلمة .............................. B8.2.1.43. Show competence in using memorise vocabulary to describe feelings and emotions about personal achievements or failures.",
+                      "exemplar": "1. Use the following template to express emotions about achievements and failures أان آسف على رسوبك ............................ أان حزين على وفاة أبيك ............................. أان مسروربنجاحي يف االمتحاف ............................ مبارؾلكم على الفوز ابلكأس ................................"
+                    },
+                    {
+                      "indicator_code": "B8.2.1.4.4",
+                      "indicator": "Demonstrate proficiency in communicating ideas and emotions spontaneously using learnt vocabulary.",
+                      "exemplar": "Use words to describe spontaneous emotions معهم يف السفر اي حلظي! إنٍ ت من الفائزين كم متني أتُف أكوف من الذاىبُ ت إىل أكرا"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B8.2.1.5",
+                  "content_standard": "Learner demonstrates ability to express the ideas, emotions and experiences of others.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.2.1.5.1",
+                      "indicator": "Show the ability to share very basic information about others- their personalities, character and talents.",
+                      "exemplar": "Use a given format to talk about the personalities, character and talents of others"
+                    },
+                    {
+                      "indicator_code": "B8.2.1.5.2",
+                      "indicator": "Demonstrate proficiency by conveying other people‟s ideas and show agreement or disagreement with those ideas.",
+                      "exemplar": "Show proficiency in expressing agreement or disagreement with other people‟s ideas. أان موافق معو يف حضورالطالب إىل ادلدرسة ابكرا، - لك تٍ ال أوافقو يف ضربادلتأخرين منهم"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Oracy and Aesthetics",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.2.2.1",
+                  "content_standard": "Learner demonstrates proficiency in oral expression through poetry recitals on Sanitation.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.2.2.1.1",
+                      "indicator": "Show oral communicative skills through poetry recitals.",
+                      "exemplar": "Recite the following poem repeatedly: لعِّ وم اَىإَ اَذأَ رْ دُ تُْ عَُلَ اَى فَ بِ غَْ تَِالتَّػ لْعِ ي مِلَ نْتَ ػْ رفَ ػ عُو اَىَ ىُّ بِذُ وا خُْلَ قََ اه وََ قّرُوا نػُ اَه اَى اْوَ رفَ ػ عُوا أَشْنَ ػ اَه اَولَ تػُ هِْ لمُ و اَىَ ى يبِ نْ لَتٌ كُْ م أُوَ خٌْ تَ أُوـٌّ تَْيَ يِذ اَه يِف كُِ أَلّ مٍْ رب ػَنُ و اَىِ"
+                    },
+                    {
+                      "indicator_code": "B8.2.2.1.2",
+                      "indicator": "Demonstrate the strong recall ability through recitation of Arabic proverbs.",
+                      "exemplar": "Quote by heart the following proverbs: الق�عةكنز ال يف تٌ العقل السليم يف ا لْسم السليم خ تَ األمور أوسطها احلاجة أ ـّاالخ تًاع اْلهلشر األصحاب"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Grammar",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.2.3.1",
+                  "content_standard": "Learner speaks Good Arabic: Grammar Unit: Qualifying words- adjectives (sizes, heights, shapes, colours).",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.2.3.1.1",
+                      "indicator": "Exhibit oral skills in pronouncing nouns and their adjectives as well as different types of colours while applying the relevant grammar rules.",
+                      "exemplar": "Re-arrange by matching the words (adjectives) in column B with those in column A. أ ب االسم الصفة السيارة صغَت البي تُ السوداء القلم سريع حاسوب األبيض قطار األمحر"
+                    },
+                    {
+                      "indicator_code": "B8.2.3.1.2",
+                      "indicator": "Demonstrate understanding of grammatical rules through speech.",
+                      "exemplar": "1. Add suffixes to the masculine nouns in column أ in order to turn them into dual and plural as in ة and ج respectively. أ ب ج االسم مثىن مجع معلّ م معلماف معلّ مِوف مهندس مهندساف مهندسوف مضيف مضيفاف مضيفوف مسلم مسلماف مسلموف مد رّس مدرساف مد رّسوف طيّ ار ط�راف طيّ اروف كاتب كاتباف كاتبوف 2. Add suffixes to the feminine nouns in column أ in order to turn them into dual and plural as in ة and ج respectively. أ ب جـ االسم مثىن مجع معلّ مة معلمتاف معلّ مات مهندسة مهندستاف مهندسات مضيفة | مضيفتاف | مضيفات مسلمة | مسلمتاف | مسلمات مدرسة | مدرستافُ | مدّرسات طيّ ارة | ط�راتفُ | طيّ ارات كاتّبة | كاتبتاف | كاتّبات"
+                    },
+                    {
+                      "indicator_code": "B8.2.3.1.3",
+                      "indicator": "Identify the adjectives in a piece of text in terms of gender, number and grammatical function.",
+                      "exemplar": "State the following features of an adjective from any text read in class. - Position in a Nominal Phrase - Gender - Number - Function :حدد خصائص الصفة يف النص املقروء ربديد موقعها من ا لمْلة االمسية - مذكر أـ مؤنث - - ىل ىي يف شكل الرقم ما وظيفتها يف اْ لملة؟ -"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "4",
+          "strand_name": "Writing",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Writing and Calligraphy (Al-Khatt)",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.4.1.1",
+                  "content_standard": "Learner demonstrates ability to write various Arabic fonts.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.4.1.1.1",
+                      "indicator": "Identify the types of Arabic fonts found in different written texts.",
+                      "exemplar": "1. State the most significant types of Arabic writings such as the An-Naskh, Ar-Ruq‟a and Al- Kufi fonts. 2. Compare and copy given Arabic letters in their different font forms (Nuskha andRuq‟a). 3. Copy the following in the different fonts indicated (Nuskha, Ruq-a, Kufi). ـــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ ـــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ عليه توكلت وإليه أنيب ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ ـــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ"
+                    },
+                    {
+                      "indicator_code": "B8.4.1.1.2",
+                      "indicator": "Demonstrate knowledge and understanding of the difference among handwritten and printed texts, of letters and numbers, and ways of dealing with each.",
+                      "exemplar": "1. Show which of the following texts are handwritten and which are printed: مرض ضرب مضرب مريض 2. Copy the following sentences and compare the printed texts with the one you have writtenwith your hand. ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ ـــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ ـــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ ـــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ"
+                    },
+                    {
+                      "indicator_code": "B8.4.1.1.3",
+                      "indicator": "Show competence in writing the diacritics in their various forms in a handwritten script.",
+                      "exemplar": "1. Emulate the following text accurately: ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ 2. Write your full name in two different Arabic fonts you know."
+                    },
+                    {
+                      "indicator_code": "B8.4.1.1.4",
+                      "indicator": "Demonstrate knowledge and skills in copying words and numerals previously read in class, with appropriate combinations and joints.",
+                      "exemplar": "1. Copy the following words and add your own words to them. مذّ رِسة،مذّ رِس، مُستشفى،طبيبة،ُ مهنذسة،ممزض، ط يّا رٌ،كا تِبة، حصَفي، سياس ي،ص بّا ،غٌب نّا ءٌ، مُذي عٌ 2. Demonstrate proficiency in copying the following numbers: ۱۱ ۱۱ ۱۱ ۱۱ ۱۱ ۱۱۱۱ ۱۱ ۱۱ ۱۲ ۱۱ ۱۱ ۱۱ ۱۱"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Composition",
+              "content_standards": [
+                {
+                  "content_standard_code": "B8.4.2.1",
+                  "content_standard": "Learner demonstrates knowledge of spelling patterns and conventions of syntax with their corresponding meanings.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.4.2.1.1",
+                      "indicator": "Demonstrate ability to respond to questions using familiar vocabulary.",
+                      "exemplar": "1. Write correct answers using your own words as a post-reading exercise."
+                    },
+                    {
+                      "indicator_code": "B8.4.2.1.2",
+                      "indicator": "Show writing skills in reorganising, rearranging jumbled sentences to complete a full text.",
+                      "exemplar": "1. Reorganize chronologically mixed sentences to form meaningful text about your dailyroutine. 2. Use your own words to fill in the blank spaces in a given passage."
+                    },
+                    {
+                      "indicator_code": "B8.4.2.1.3",
+                      "indicator": "Show ability to write short messages independently, using appropriate words.",
+                      "exemplar": "1. Use already acquired vocabulary to write a simple text about who you want to become in the future. 2. Write about your daily activities at home in your own words. أنشطيت ادلنزليةُ"
+                    },
+                    {
+                      "indicator_code": "B8.4.2.1.4",
+                      "indicator": "Demonstrate the knowledge and ability to fill in and select appropُriate words to complete short phrases or sentences.",
+                      "exemplar": "1. Rearrange given sentences to form complete grammatically correct sentences. 2. Complete the following text about one‟s love for their country. 3. Use the following given words and phrases to compose an essay about Eid Day or anyfestive occasion."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B8.4.2.2",
+                  "content_standard": "Learner shows ability in writing theme- related words and modelled writing strategies",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.4.2.2.1",
+                      "indicator": "Show ability to summarise a prose read in class.",
+                      "exemplar": "- Write down key words (not more than 20) which are important for a summary. - Find important facts, statements and ideas."
+                    },
+                    {
+                      "indicator_code": "B8.4.2.2.2",
+                      "indicator": "Show composition skills by filling in the blank spaces with appropriate words to complete sentences.",
+                      "exemplar": "1. Choose the appropriate word or phrase from a list to complete a coherent text. 2. Complete each sentence with an appropriate word from the bracket."
+                    },
+                    {
+                      "indicator_code": "B8.4.2.2.3",
+                      "indicator": "Show ability to write short answers that follow the rules of sentence structure and connect ideas in a logical fashion.",
+                      "exemplar": "1. Write short answers to questions by following the rules of sentence structure. 2. Use own words to complete the following sentences."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B8.4.2.3",
+                  "content_standard": "Learner demonstrates the ability to organise ideas logically and fluently in order to write coherent texts.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B8.4.2.3.1",
+                      "indicator": "Demonstrate creative skills by describing characters in a story based on their actions, and according to the social and historical context. 1. Use the following format to describe a character:",
+                      "exemplar": "أين لوُد ونشأ؟ وصف ادلظهر الداخلي - خلقو وسلوكو وصف ادلظهر اخلارجي للشخصية – الصفات ما نوعالع لَقات اليت تربطو ببقية الشخص�ت؟ ادلذكورةكالشكل 2. Write about the personalities in your community using some already learntdescriptive expressions as a guide. مدير ادلدرسة عصو رللس البلدية اْ لماـ زعيم قبيلة انئب رللس الشورى"
+                    },
+                    {
+                      "indicator_code": "B8.4.2.3.2",
+                      "indicator": "Show creative writing skills in narrative and descriptive essay writing.",
+                      "exemplar": "1. Reorganise a given information to describe a known Ghanaian historical character. 2. Use a given format to write a short essay describing your village."
+                    },
+                    {
+                      "indicator_code": "B8.4.2.3.3",
+                      "indicator": "Show creativity in organising ideas logically and fluently in order to write coherent texts that follow a specific literary structure.",
+                      "exemplar": "Write an essay on a given topic in not less than 60 words. اُ كتُ إبْنشاء عن موضوعزلدد ابستخداـ ما ال يقل عن 60كلمة"
+                    },
+                    {
+                      "indicator_code": "B8.4.2.3.4",
+                      "indicator": "Demonstrate the ability to distinguish between the literal meaning and the figurative meaning, as well as between abstract notions and concrete notions from a given a text.",
+                      "exemplar": "1. Extract fromthe passage expressions that have literal meaning and those that have figurative meaning. 2. Extract fromthe given text expressions that show abstract notions and those that show concrete notions."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class_level": "Basic 9",
+      "phase": "Junior High School (CCP)",
+      "strands": [
+        {
+          "strand_number": "1",
+          "strand_name": "Listening",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Comprehension of Arabic Language",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.1.1.1",
+                  "content_standard": "Learner demonstrates comprehension of various Arabic oral sound texts.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.1.1.1.1",
+                      "indicator": "Demonstrate understanding of questions of who? what? and when? and provide the answers appropriately.",
+                      "exemplar": "Answer who? what? and when? questions as follows: من ماذا مىت من علم القراءة ماذا تكتب يف الكراسة مىت تدرس اللغة العربية من أبوؾ؟ ماذا تعمل يف البيت مىت تصلي الصبح"
+                    },
+                    {
+                      "indicator_code": "B9.1.1.1.2",
+                      "indicator": "Recognise and recall main points in a short dialogue and use the model in personal conversation.",
+                      "exemplar": "Identify four major points from a given audio story."
+                    },
+                    {
+                      "indicator_code": "B9.1.1.1.3",
+                      "indicator": "Demonstrate the ability to extrapolate and respond to essential general ideas and information from topical national issues.",
+                      "exemplar": "Listen to the following topics and give your own interpretations: التدخ تُُو خطورتُ ة النفاايت و أتثَ تىا على الصحة جنوحالشباب ادلعاصر و مشكَلتو قلة النوـ وأضرارىا"
+                    },
+                    {
+                      "indicator_code": "B9.1.1.1.4",
+                      "indicator": "Show ability to follow and understand a variety of spoken discourse between two orseveral participants.",
+                      "exemplar": "Listen to the following topics and point out their purposes and related ideas: فوائد التعليم النظافة وأمهيتها األخ لَؽ الفاضلة وفوائدىا بر الوالدين"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B9.1.1.2",
+                  "content_standard": "Learner identifies words or sentences in context appropriately in class discussions about school competitions and games.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.1.1.2.1",
+                      "indicator": "Demonstrate an understanding of central issues in aural discussions on inter-school football games/gala.",
+                      "exemplar": "State the main point and three secondary ones in a discussion about football, using the following topics: نتيجة مباراةكرةالقدـ مباراة ودية انديكرةالقدـ احمللي حكم مباراة"
+                    },
+                    {
+                      "indicator_code": "B9.1.1.2.2",
+                      "indicator": "Demonstrate the ability to visualise images and scenes in order to facilitate understanding of a sports commentary. Identify the vocabulary in a football commentary, such as the following:",
+                      "exemplar": "ضربة رنكية حارس مرمى ضربة حرة مرورالكرة تسجيل اذلدؼ ضربة جزاء"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B9.1.1.3",
+                  "content_standard": "Learner Demonstrate knowledge of aural expression about education and career paths.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.1.1.3.1",
+                      "indicator": "Demonstrate ability to answer questions about the relationships between education and career, and provide the answers orally.",
+                      "exemplar": "Understand a conversation on the relationship between education and career such as: ماذا ستفعل بعد الدراسة؟ أان أدرس الطب يفكلية الطب، سأكوف طبيبا، إف شاء هللا ماذا ستفعل بعد الدراسة؟ أان أدرس اذلندسة يفكلية اذلندسة، سأكوف مهندسا، إف شاء هللا"
+                    },
+                    {
+                      "indicator_code": "B9.1.1.3.2",
+                      "indicator": "Recognise and recall main points in a text read in class on education and career path, and reproduce them.",
+                      "exemplar": "Recall points in a text on education and repeat them."
+                    },
+                    {
+                      "indicator_code": "B9.1.1.3.3",
+                      "indicator": "Show ability to participate in a spoken discourse and express personal ideas about children and schooling.",
+                      "exemplar": "Present personal views in a class discussion about the topic )أُو خٍ التعليم)."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B9.1.1.4",
+                  "content_standard": "Learner responds appropriately to a narration of market scene with description of various wares, stocks, and people.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.1.1.4.1",
+                      "indicator": "Demonstrate ability to answer questions on a text read in class, and to express an independent view on the content.",
+                      "exemplar": "Read a given story and answer questions on the ideas from the story using your own words."
+                    },
+                    {
+                      "indicator_code": "B9.1.1.4.2",
+                      "indicator": "Show effective listening skills by identifying various linguistic and tonal features for appropriate response.",
+                      "exemplar": "Provide appropriate responses to questions such as the following: دلاذا تتعلم اللغة العربية ؟ ماذا تستفيد من تعليم اللغة العربية؟ أين يُ درس اللغة العربية؟"
+                    },
+                    {
+                      "indicator_code": "B9.1.1.4.3",
+                      "indicator": "Demonstrate the ability to listen accurately and critically and identify various images and scenery of the market.",
+                      "exemplar": "Identify various sceneries of a market and participate in question-and-answer sessions in class."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Listening Comprehension and Participation",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.1.2.1",
+                  "content_standard": "Learner demonstrates knowledge and understanding of a nonfiction text read in class about environmental issues.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.1.2.1.1",
+                      "indicator": "Show listening skills and strategies while listening to discussion after reading a text.",
+                      "exemplar": "Listen to a discussion on a school activity and display the following strategies: - Maintain eye contact. - No interrupting. - Watch the nonverbal cues. - Restate what you heard and clarify by repeating it. - Use some encouragers like head shaking, etc. - Ask probing questions. :استمع إىل حوار عن األنشطة ادلدرسية مع توظيف االس تًاتيجيات اآلتية لتسهيل الفهم النظر يف وجو ادلتحدث معو - عدـ مقاطعة ادلتحدث معو - .مَ لحظة ا لْشارةغ تَ اللفظية أث�ء احلوار - .ذك رُما تسمعو وإعادتو - استخدـ بعض ا لْشارات،كإشارةالرأس - .إلقاء أسئلة على الزميل -"
+                    },
+                    {
+                      "indicator_code": "B9.1.2.1.2",
+                      "indicator": "Show ability to deduce meaning of some unfamiliar words from a context with prior knowledge of a sports subject.",
+                      "exemplar": "كرةالسلة كرةالطاولة ادلَ لكمة ادلصارعة - Deduce the meaning of a new difficult word considering the known words within the sentence. - Identify known words related to unfamiliar words from the passage. استنبط معا فٍلكلمات صعب ةٍيف النص مستعينا ابلكلمات الواضحة يف اْ لمل حدد الكلمات ادلعروفة ادلربتطة بكلمات غ تَ مألوفة يف النص"
+                    },
+                    {
+                      "indicator_code": "B9.1.2.1.3",
+                      "indicator": "Demonstrate the ability to interpret oصtheالنrيفaفةrوgألuمmغeَ تnتtsماiلnكdة بeتطpلربeادnوفةdرeلعnاد tتlyماaكلnلdدد اrحespond appropriately on environmental issues.",
+                      "exemplar": "1. Answer post-reading sampled questions on different human practices and attitudes thatimpact on environment. تلوث ادلياه وأسبابو تلوث اذلواء وأسبابو 2. Articulate an understanding about environmental problems in the locality using statementsas: وضع ال قُمامة يف الزابلة احملافظة على نظافة اجملاري الكوارثالطبيعية 3. Interpret points on the types of natural disasters in your ownwords 4. Respond to questions about factors that cause natural disasters in your own words. حادثة احلريق حادثة الس�رة الفيضاانت"
+                    },
+                    {
+                      "indicator_code": "B9.1.2.1.4",
+                      "indicator": "Show ability to deduce meanings of some unfamiliar words and phrases from the context relating to various efforts and measures to minimise impacts of natural disasters.",
+                      "exemplar": "الكوارثالطبيعية Deduce from a text the meanings of the following phrases: وقوعالكوارث الزالزؿ الرباكُ ت األعاص تَ األنشطة البشرية التدابَ ت الَلزمة للحماية حرةك الصخور جوؼ األرض ثوراف الرباكُ ت"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B9.1.2.2",
+                  "content_standard": "Learner demonstrates understanding of language use in a school debate on education and career plans.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.1.2.2.1",
+                      "indicator": "Show ability to listen accurately and critically, as well as identify implied meanings in a statement in order to respond appropriately.",
+                      "exemplar": "وظيفة ادلرأة ادلتعلمة Clarify the implied meaning of a statement by: - Identifying the topic - Considering the central word, and discarding the supporting words. - Check the synonyms and pick one that is aligned to the supporting words."
+                    },
+                    {
+                      "indicator_code": "B9.1.2.2.2",
+                      "indicator": "Demonstrate the ability to discriminate between the main and subsidiary ideas in discourse, and organise answers.",
+                      "exemplar": "أمهية تعليم البنت Point out the main idea(s), and the subsidiary ones in an audio-visual material, and give personal observations. ادلرأة نصف اجملتمع جيب العناية هبا االىتماـ بتعليمها مشارةك ادلرأة يفكل شيئ"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "2",
+          "strand_name": "Speaking",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Everyday Oral Communication",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.2.1.1",
+                  "content_standard": "Learner demonstrates competency in speaking in an informal context.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.2.1.1.1",
+                      "indicator": "Show ability to distinguish between formal and informal registers of familiar vocabulary.",
+                      "exemplar": "1. Give your understanding of what formal and informal language is, with examples. 2. Give the appropriate informal language in terms of the following: Context, sentences, language, voice, interjections, personal pronoun, tone. 3. Give ten sentences in the following informal context. احملادثة بُ ت ادلتعلم ومدير ادلدرسة - - ىات عشر مُجٍ لتصف هبا أصدقاءَ ؾ و زُمَ لءؾ"
+                    },
+                    {
+                      "indicator_code": "B9.2.1.1.2",
+                      "indicator": "Show communicative competence by using appropriate expressions for names of languages and their countries. Give the names of popular languages in theworld:",
+                      "exemplar": "اللغة العربية لغة ادلاندرين (الصينية) اللغة اذلندية اللغة اْ لجنليزية اللغة اْلسبانية اللغة الروسية اللغة الربتغالية اللغة البنغالية اللغة الفرنسية اللغة األدلانية اللغة اذلوساوية اللغة السواحلية"
+                    },
+                    {
+                      "indicator_code": "B9.2.1.1.3",
+                      "indicator": "Demonstrate skills in using some culturally specific gestures in a limited range of special occasions.",
+                      "exemplar": "1. Use the following vocabulary to talk about a marriage ceremony you have witnessed: ما شاء هللا حفلة زواج أخي اليوـ ىو عريس العروس سعيدة ادلهر رخيص العقد يكوف يف جامعكوماسي 2. Use the following vocabulary to talk about a naming ceremony you have witnessed: عقيقة عندان حفلة التسمسة اليوـ أخت زوجة عمي ىي اليت أجنبت وستُ ذبح العقيقة ألف عدد احلاضرينكبَ تٌ جدا ستكثر ادلأدبة"
+                    },
+                    {
+                      "indicator_code": "B9.2.1.1.4",
+                      "indicator": "Show mastery of appropriate speech act and diction in communicating bَaٌout a food and health.",
+                      "exemplar": "1. Use the following expressions to talk about going out for dinner. مرحبا بك اي اند ؿَادلطعم ماذا عندكم من األطعمة؟ لدي� أطعمة عديدة اٌ قعد على ادلائدة الطعاـ جاىز األرز مع الس لَطة الفوؿ ادلخلوط ابألرزوإداـ مع احلار 'فوفو' مع شربة توابل. ادلشوايت ادلقلي ادلسلوؽ 2. Use the following expressions to talk about food and health. أشعر آبالـ شديدة يف ادلعدة أان مسُت جدا احملافظة على سَلمة األكل غسل اليدين قبل األكل وبعد ه النظاـ الغذائي ادلتوازف السكرايت والنشوايت والدىوف أطؼوخ ظً فٍخ الفْاوَ اّلحضساّد سوءالتغذية"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B9.2.1.2",
+                  "content_standard": "Learner demonstrates good arguments in school debates about education and career paths.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.2.1.2.1",
+                      "indicator": "Demonstrate the ability to employ various conversational strategies (such as interrogatiةvغذيeسوءالت statement, surprise and wonder) to advance an argument.",
+                      "exemplar": "1. Pick a topic of your choice and use the following strategies to make a point and advanceit. - Speak slowly and clearly. - Check your body language. - Listen and take notes. - Tell a story or give an illustration to make your point."
+                    },
+                    {
+                      "indicator_code": "B9.2.1.2.2",
+                      "indicator": "Show the ability to select and manipulate certain structures, like appropriate tense and emotive language, to achieve specific communication goals.",
+                      "exemplar": "Give an example of the following to prove persuasive competence: - Opinion - a personal viewpoint often presented as a fact. - Personal pronouns - „I‟, „you‟ and „we‟. - Imperative command - instructional language. - Rhetorical question - a question which implies its own answer. :ىات مثاالً دلا يلي لْثباتكفائتك اْ لق�عية - .عرض: رأي - وجهة نظر شخصية، لْثبات احلقيقة \". -مراعاة الضمائر الشخصية \" -أان\" و \"أنت\" و \"حنن - األمر - .سؤاؿ يتضمن اْ لجابة ضمنيا"
+                    },
+                    {
+                      "indicator_code": "B9.2.1.2.3",
+                      "indicator": "Demonstrate awareness of verbal and non-verbal communications to communicate effectively and accurately.",
+                      "exemplar": "استعماؿ ا لْشارات والنغمات وتعبَ تات الوجو واْ لمياءات وغَ تىا Give examples of the following known Arabic nonverbal communication: Gestures اْلشارات facial expressions تعبَ تات الوجو tone of voice طبقة الصوت eye contact االتصاؿ البصري body language لغةاْلسد Posture الوضعية"
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B9.2.1.3",
+                  "content_standard": "Learner. shows proficiency in expressing cogent viewpoints in class discussions.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.2.1.3.1",
+                      "indicator": "Demonstrate the ability to express personal contributions in a discussion about inter-school football games/gala. ادلبارايت الرايضية بُ ت ادلدارس",
+                      "exemplar": "Use the following phrases to contribute to class discussion about sports ضربة رنكية حارس مرمى ضربة حرة مرورالكرة تسجيل اذلدؼ ضربة جزاء"
+                    },
+                    {
+                      "indicator_code": "B9.2.1.3.2",
+                      "indicator": "Show proficiency in presenting clear personal ideas after reading discussing of school athletics.",
+                      "exemplar": "األلعاب الرايضية Show what goes into the following to help in class discussions of a text: - Preparation - Listening - Originality - Summarising other views"
+                    },
+                    {
+                      "indicator_code": "B9.2.1.3.3",
+                      "indicator": "Show the ability to predict the closest meanings of some unfamiliar words in a text about ICT and its use as a learning tool.",
+                      "exemplar": "Carry out the following exercises to arrive at the meanings of the unknown words: - Identify known words related to unfamiliar words from the passage. - Provide meanings of new words considering the context of the sentences in thepassage. - Confirm your suggested meanings from the dictionary."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B9.2.1.4",
+                  "content_standard": "Learner demonstrates oral proficiency in the usage of modelled text of specified length to talk about celebrations and festivals.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.2.1.4.1",
+                      "indicator": "Demonstrate acquisition of sufficient vocabulary of 30 words to orally construct sentences about independence celebrations. احتفاؿ بعيد االستق لَؿ - حب الوطن",
+                      "exemplar": "Use the following phrases associated with Ghanaian independence celebration to talk about or take part in a class discussion. االحتَلؿ الربيطاين ادلستعمر الربيطاين انلت غاان استق لَذلا عاـ 1957ـ استعادت حريتها غ تَت غاان امسها من \" ساحل الذىب\"، إىل غاان"
+                    },
+                    {
+                      "indicator_code": "B9.2.1.4.2",
+                      "indicator": "Show adequate acquisition and usage of vocabulary of 30 words for self-expression about Arab/Muslim celebration of eid.",
+                      "exemplar": "عيد الفطر عيد األضحى Use the following phrases associated with Arab celebration of Eid to talk about or take part in a class discussion. عي دُالفطر إمتاـ الص�ـ عيد األضحى احتفاؿ ادلسلم تُ بعد غروب الشمس يوـ فرحوسرور دفعزاكة الفطر ص لَة العيد تبادؿ التهاين زايرة األىل واألقرابء واألصدقاء أكل احللوايت وكعك واألطعمة واْلَتاف"
+                    },
+                    {
+                      "indicator_code": "B9.2.1.4.3",
+                      "indicator": "Show proficiency in the use of previously learnt phrases and simple sentences in an interactive conversation about a selected local festival.",
+                      "exemplar": "Use familiar phrases to talk about Ghanaian traditional festivals such as Odwira, Homowo, and Damba in front of the class."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Oracy and Aesthetics",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.2.2.1",
+                  "content_standard": "Learner participates in a rehearsed play through dialogues.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.2.2.1.1",
+                      "indicator": "Demonstrate oral communicative skills through supporting role play in a drama.",
+                      "exemplar": "Participate in a drama with and play a supporting character."
+                    },
+                    {
+                      "indicator_code": "B9.2.2.1.2",
+                      "indicator": "Demonstrate the ability to play the main character in a simple play.",
+                      "exemplar": "Participate in a drama with and play the main character."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Grammar",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.2.3.1",
+                  "content_standard": "Learner speaks Good Arabic: Grammar Unit: Doing words (Verbs and tenses)",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.2.3.1.1",
+                      "indicator": "Demonstrate knowledge of verb conjugation in simple connected dialogues which include the use of present/past tense for first person singular/plural.",
+                      "exemplar": "1. Say what you do every day and what you are doing now (Tenses: Present) الفعل املضارع أذىب أكتب أفتح أجلس نذىب نكتب نفتح جنلس 2. Say what you did yesterday (Tense: Past) الفعل املاضي ذىب تْ كتب تْ فتح تْ ،جلس تْ ذىبنا كتبنا فتحنا جلسنا"
+                    },
+                    {
+                      "indicator_code": "B9.2.3.1.2",
+                      "indicator": "Demonstrate knowledge of verb conjugation in simple connected dialogues which include the use of present tense for second person singular/plural.",
+                      "exemplar": "1. Tell someone or an audience listening to you what he does or they do every day, orwhat someone/ audience is/are doing now (Tenses: Present) الفعل املضارع تذىب تذىبُ ت تكتباف تفتحوف ذبلسوف Tell someone or an audience listening to you what he or they did yesterday (Tenses: Past) الفعل املاضي ذىبت ذىبتما ذىبتم كتب تُ كتبتما كتبتم فتحت فتحتما فتحتم فتح نّت 2. Ask someone to do something (Imperative). الفعل األمر اذىب اُ تكبا افتحوا اجلسن"
+                    },
+                    {
+                      "indicator_code": "B9.2.3.1.3",
+                      "indicator": "Demonstrate knowledge of verb conjugation inُ simple connected dialogues which include the use of present tense for third person singular or plural, masculine or feminine.",
+                      "exemplar": "1. Say what someone or an audience does every day or are doing now (Tenses: Present). الفعل املضارع يذىب يذىبوف يذىباف يكتباف يفتحوف ذْلبِ سَْ ن 2. Say what someone or an audience did yesterday (Tenses: Past). الفعل املاضي ذىب ذىبا ذىبتا ذىبوا ذىنب كتب كتبا كتبوا كتَ ػْ نَب"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "3",
+          "strand_name": "Reading",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Phonological awareness / Oral Reading Fluency",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.3.1.1",
+                  "content_standard": "Learner speaks Good Arabic: Grammar Unit: Doing words (Verbs and tenses)",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.3.1.1.1",
+                      "indicator": "Show fluency and correct pronunciation of semi vowelised joint Arabic letters, phrases and simple sentences as they appear in a script.",
+                      "exemplar": "Read the following passage carefully and place the missing diacritics (harakat) in their appropriate places: أرسيد يٌ شئٌبً ھي ال ضًّق اي أم أهحد؟ ؼًن. أزيد مً ؽًً زَف حًًَ مًّ قًل حًّ مً نًّا حً .ً م قًَ اًصًّ ھب أوث زًَط لًَثبد نً اي أم أهحد! أهل أًَ شًًَ دًزل نً رٍُ األشبٍء فٌ الؼبم اهالض ؟ً ثلى، لّو بٌِ ھي ال طًً زاش المده .ً قّد جاءد يف السْ ق الى أًَ ط زًشححد ثٌخّ يٍ طًَ ةًعا أًًَ حًض ىً أًَّ جًَّ دً... ىس ذٍ أى أذنزً اًل قًَمح اّل عًَ دًَض اهسغ أإى رُا الجـًَ اًًَق لًَالدي دًَ مًطًَ فً ففًل د شً دًزهٌ شَئٌب .ً لّوي..... و فٍ ػسف دًَ ذله؟ نًذلهنً لً الًَدً ةًز، ف جّدرَ أٌضب اًًمصب .ًإى الً اةًَلري اشسدي هٌدً لَجل أاي مً شًَّرَى هًت يًشاً بٌ، ف جّدرَ ا كً صًاّ ."
+                    },
+                    {
+                      "indicator_code": "B9.3.1.1.2",
+                      "indicator": "Show reading sًَkills in articulating various lًetters and their representative sounds. Read a classical literary prose of semi-complex sounds at a reasonable speed.",
+                      "exemplar": "Read a classical poem of complex combinations of sounds at a reasonable speed."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "Reading Comprehension",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.3.2.1",
+                  "content_standard": "Learner reads skills of a moderately complex text at a reasonable speed about religious festivals and celebrations.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.3.2.1.1",
+                      "indicator": "Identify the subject matter of a text through illustrations, and other clues.",
+                      "exemplar": "1. Read a classical Arabic prose of moderate complexity. 2. Observe text elements and state what idea comes to mind. 3. Which aspect of the text contributes to your understanding of the text and how?"
+                    },
+                    {
+                      "indicator_code": "B9.3.2.1.2",
+                      "indicator": "Recognise and respond to key ideas from a passage about a given topic.",
+                      "exemplar": "1. List what you already know about the topic. 2. Write questions about what you want to learn from reading the text. 3. Look for answers to the questions, and write them down. .اذكر ما تعرفو مسبقا عن ىذا ادلوضوع - .اكتب أسئلة عما تريد دراستو يف ىذا النص - .اقرأالنص واحبث عن األجوبة للردعلى تلك األسئلة -"
+                    },
+                    {
+                      "indicator_code": "B9.3.2.1.3",
+                      "indicator": "Demonstrate active contributions to group readings to develop comprehension skills.",
+                      "exemplar": "Identify any of the following structures of a text as a contribution to a post-reading discussion: Cause and effect - Problem and solution - Compare and contrast - Description - Time and order (sequence of events, actions, or steps) :حدد نوعية النص اآليت إلثراء املناقشة بعد قراءتك للنص السبب والنتيجة - ادلشكلة واحلل - ادلقارنة وادلقابلة - - الوصف الزمنوالتسلسل(تسلسلاألحداثأواخلطوات- )"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Grammar",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.3.3.1",
+                  "content_standard": "Learner speaks Good Arabic: Grammar Unit: Doing words (verbs and tenses)",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.3.3.1.1",
+                      "indicator": "Demonstrate knowledge of verb tenses in reading of a semi vowelized script by identifying the verb in imperfect tense and pointing out person/gender/number.",
+                      "exemplar": "Extract from a given text verb in imperfect tense and point out person/gender/number. فعل مضارعمن النص - أذكر الفاعل – التذكَت والتأنيث - وىل ىو مفردأو مثٌ ت أو مجع"
+                    },
+                    {
+                      "indicator_code": "B9.3.3.1.2",
+                      "indicator": "Demonstrate knowledge of verb tenses in reading of a semi vowelized script by identifying the verb in perfect tense and pointing out person/gender/number.",
+                      "exemplar": "Extract from a given text the verb in perfect tense and indicate the person/gender/number. فعل ماض من النص - أذكر الفاعل – التذكَت والتأنيث - وىل ىو مفردأو مثٌ ت أو مجع"
+                    },
+                    {
+                      "indicator_code": "B9.3.3.1.3",
+                      "indicator": "Demonstrate knowledge of verb tenses in reading a semi vowelized script by identifying the verb in imperative mood and point out person, gender or number.",
+                      "exemplar": "Extract from a given text the verb in imperative mood and indicate person, gender or number. فعل أمر من النص - أذكر الفاعل – التذكَت والتأنيث - وىل ىو مفردأو مثٌ ت أو مجع"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "4",
+              "sub_strand_name": "Critical Reading",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.3.4.1",
+                  "content_standard": "Learner demonstrates understanding by making inferences and predictions based on textual cues",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.3.4.1.1",
+                      "indicator": "Demonstrate the ability to make inferences of text features such as word order, conjugation of verbs and sentence structure.",
+                      "exemplar": "Give an interpretation of the following text features: - Titles, headings, subheadings, preface, contents page, bullet points, glossary, index, guide words"
+                    },
+                    {
+                      "indicator_code": "B9.3.4.1.2",
+                      "indicator": "Show the ability to identify cultural elements and their depictions in a simple text.",
+                      "exemplar": "1. Identify what depictions portray Arab culture in the reading text. 2. To what extent do the following elements tell about the Arab culture in the given text:dressing, mannerism, communication, scenery and art. مظاىر عادات وتقاليد العرب"
+                    },
+                    {
+                      "indicator_code": "B9.3.4.1.3",
+                      "indicator": "Demonstrate competence in vocabulary building to enhance understanding of unfamiliar texts.",
+                      "exemplar": "1. List familiar words from the text. 2. List the unfamiliar words or new ones. 3. Infer the meanings of the new words in their context. 4. Look up the word in a dictionary 5. Compare the dictionary definition with what you inferred."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B9.3.4.2",
+                  "content_standard": "Learner demonstrates knowledge and appreciation about text analysis and reading techniques.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.3.4.2.1",
+                      "indicator": "Show the ability to engage in critical reading of a text by indicating how word changes meanings and understanding.",
+                      "exemplar": "Build your vocabulary by answering the following: - Which words do you notice first? Why? - Look up any unfamiliar words. - Look in the Dictionary for their literary meanings. - What do they actually mean here? - What type of writing is the passage? (For example, narration, description, argument,dialogue, rhymed or alliterative poetry, etc.) .اُ ذك رِالكلمات ادلعروفة من النص - .اُ ذك رْالكلمات اْ لديدة - .استنتج معاين الكلمات ا لْديدة يف س�ؽ النص - احبث عن الكلمات ا لْديدة يف القاموس - .قارفتعريف القاموس مع ما استنتجتو -"
+                    },
+                    {
+                      "indicator_code": "B9.3.4.2.2",
+                      "indicator": "Show awareness and appreciation of points of view of a literary narration and characterisation.",
+                      "exemplar": "Identify the point of view of the narration and characterisation by answering the following: - How does the passage make you react or think about any characters or events within the narrative? - Who speaks in the passage? To whom does he or she speak?"
+                    },
+                    {
+                      "indicator_code": "B9.3.4.2.3",
+                      "indicator": "Show awareness and appreciation of the author‟s manipulation of words to give literal or allegorical meaning.",
+                      "exemplar": "Identify the objects, colours, animals, or plants that serve other purposes other than their original role in the text."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "strand_number": "4",
+          "strand_name": "Writing",
+          "sub_strands": [
+            {
+              "sub_strand_number": "1",
+              "sub_strand_name": "Writing and Calligraphy (Al-Khatt)",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.4.1.1",
+                  "content_standard": "Learner demonstrates knowledge of applicable writing rules in Arabic syntactic structures.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.4.1.1.1",
+                      "indicator": "Demonstrate awareness of the rules for writing word-initial hamza (ء) in the Arabic text.",
+                      "exemplar": "1. Explain the rules for writing hamza (ء) at the beginnings of the following nouns: امرأة اثنُ ت اسم ابن أمحد أمَت إسارء أسامة أُ بْسوع إماـ ابنة أَ ان 2. Explain the rules for writing hamza (ء) in the following verbs: اح تًـ اقً تب انقلب استمع انكسر انقطع استقبل استخدـ"
+                    },
+                    {
+                      "indicator_code": "B9.4.1.1.2",
+                      "indicator": "Demonstrate awareness of theدـrخulستesا for writingلwتقبoسrاd-medial hamطعzقaان (ء) in the Arرaسbكiنcا text.",
+                      "exemplar": "ط اَئِ رَُ ة بِ ئْ سَ ئِمَ ا تٌ تُ يِئضُوُ مَِ يئًر ا نَىِ يئً ا مَ ئْسُوٌ ؿ ئُشُو .ٌف State the rules that determine how hamza is written in word-medial position in the following groups: ىْ ػيئَ ة مشيئَ ة ئسِل تَ فَا ؤُؿ أََشْف أَُسَؿ مروءَةُ تَ فاءَ ؤساؿُ ؿ"
+                    },
+                    {
+                      "indicator_code": "B9.4.1.1.3",
+                      "indicator": "Demonstrate awareness of the rules for writing word-final hamza (ء) in the Arabic text.",
+                      "exemplar": "1. State the rules that determine how hamza is written in word-final position in the following word groups: مِ ءْل تُ ضيء ىُدوء 2. State the rules that determine how word-final hamza with accusative tanwīn is written in word- final position in the following word groups: تباط ؤُ ← تباطُ اؤً لُ لُؤْ ؤ ← لُ لُؤْ اؤً شا طِئ ← شا ئِطًا ماء ← ماءً أَش ← مَْ ن أَشً رجِاء ← رجِاءً مَْ ن أَد ← مْ بَ أدً مْ ل أجٌ← مْ ل أجً مََْ بََََ بُ ءْط ← بُ طْ ئً ا مِ ءْل ← مِْ ئلً ا شَْ ءٌي ← شَْػيً ئا ىواء ← اُْء"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "2",
+              "sub_strand_name": "COMPOSITION",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.4.2.1",
+                  "content_standard": "Learner demonstrates knowledge in the use of appropriate style in composition.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.4.2.1.1",
+                      "indicator": "Show writing skill in simple compositions, including a dialogue, formal and informal essays.",
+                      "exemplar": "Pick a topic and write a 100-word informal essay taking into consideration the following factors: Context, Sentences, Language, Voice, Interjections, Personal pronoun, Tone."
+                    },
+                    {
+                      "indicator_code": "B9.4.2.1.2",
+                      "indicator": "Demonstrate the ability to recognise formal and informal texts in correspondence.",
+                      "exemplar": "الر اسئل الشخصية والر اسئل الرمسية 1. Identify the following types of informal letters: :الرسائل الشخصية ر اسئل الدعوات، والردود، الر اسئل العاطفية ر اسئل الً تحيب رسائل الشكر ر اسئل االعتذار ر اسئل التهنئة 2. Write a short letter to your teacher telling them why you would not be able to attend their class. 3. Write a short text message to your friends inviting themto your house for lunch."
+                    },
+                    {
+                      "indicator_code": "B9.4.2.1.3",
+                      "indicator": "Demonstrate the ability to recognise formal texts and informal correspondence.",
+                      "exemplar": "1. Identify the following types of formal letters: :الرسائل الرمسية ر اسئل العمل الر اسئل ادلصلحية ر اسئل االلتماس ر اسئل االستع لَـ ر اسئل التوظيف 2. Write a short formal letter to your school to thank the management for promotinggood discipline in the school. 3. Write a short petition to your local authority asking them to address a sanitationproblem."
+                    },
+                    {
+                      "indicator_code": "B9.4.2.1.4",
+                      "indicator": "Show preliminary writing skills in a targeted text format, including prose, poetry and drama. Demonstrate writing skills in writing effective essays of various types to a reader.",
+                      "exemplar": "1. Write a narrative essay to narrate an incident or a story you witnessed. 2. Write a descriptive essay to describe a place, an object or an event."
+                    }
+                  ]
+                },
+                {
+                  "content_standard_code": "B9.4.2.2",
+                  "content_standard": "Learner shows knowledge of the process of developing and sequencing ideas and information in a content.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.4.2.2.1",
+                      "indicator": "Show writing skills in a targeted text format, such as prose, poetry and drama",
+                      "exemplar": "Demonstrate writing skills in effective essay writing of various types. 1. Write an expository essay based on facts, statistics, examples, etc. 2. Write a persuasive essay to not only present facts but to convince the reader ofyour point of view."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "sub_strand_number": "3",
+              "sub_strand_name": "Creative Writing",
+              "content_standards": [
+                {
+                  "content_standard_code": "B9.4.3.1",
+                  "content_standard": "Learner demonstrates the ability to organise ideas logically and fluently in order to write coherent texts.",
+                  "indicators": [
+                    {
+                      "indicator_code": "B9.4.3.1.1",
+                      "indicator": "Show good skills in planning an essay, drafting, editing and revision.",
+                      "exemplar": "Give the general outline or structure of your essay by writing ten sentences comprising of the following: The Introduction ادلقدـ The main body ادلضموف The conclusion اخلامتة"
+                    },
+                    {
+                      "indicator_code": "B9.4.3.1.2",
+                      "indicator": "Demonstrate the ability to select quotations that are relevant to an idea and incorporate them in a simple written prose.",
+                      "exemplar": "1. Write an essay on the environment and incorporate the following quotations: ادلرءابن البيئة اليت يعيش فيها لِ نجعلكو بَك نا الصغ تََمكاانً أفض لُ للعيشاحملافظة على البيئة مق�س لرقي األمم"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

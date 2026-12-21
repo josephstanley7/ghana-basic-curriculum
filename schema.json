@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/josephstanley7/ghana-basic-curriculum/blob/main/schema.json",
+  "title": "Ghana Basic School Curriculum Dataset (Basic 1-9)",
+  "description": "Schema for both the flat CSV rows and hierarchical JSON representation of the GES / NaCCA Basic 1-9 curriculum.",
+  "type": "object",
+  "required": ["metadata", "subjects"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["title", "source", "total_subjects", "total_indicators"],
+      "properties": {
+        "title": { "type": "string" },
+        "source": { "type": "string" },
+        "total_subjects": { "type": "integer", "minimum": 1 },
+        "total_indicators": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "subjects": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/Subject" }
+    }
+  },
+  "$defs": {
+    "FlatCsvRecord": {
+      "type": "object",
+      "description": "Schema for each row in data/csv/*.csv and data/curriculum_b1_b9.csv",
+      "required": [
+        "subject",
+        "class_level",
+        "strand_number",
+        "strand_name",
+        "sub_strand_number",
+        "sub_strand_name",
+        "content_standard_code",
+        "content_standard",
+        "indicator_code",
+        "indicator",
+        "exemplar"
+      ],
+      "properties": {
+        "subject": { "type": "string" },
+        "class_level": { "type": "string", "pattern": "^Basic [1-9]$" },
+        "strand_number": { "type": "string" },
+        "strand_name": { "type": "string" },
+        "sub_strand_number": { "type": "string" },
+        "sub_strand_name": { "type": "string" },
+        "content_standard_code": { "type": "string" },
+        "content_standard": { "type": "string" },
+        "indicator_code": { "type": "string" },
+        "indicator": { "type": "string" },
+        "exemplar": { "type": "string" }
+      }
+    },
+    "Subject": {
+      "type": "object",
+      "required": ["subject", "total_indicators", "class_levels"],
+      "properties": {
+        "subject": { "type": "string" },
+        "total_indicators": { "type": "integer" },
+        "class_levels": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/ClassLevel" }
+        }
+      }
+    },
+    "ClassLevel": {
+      "type": "object",
+      "required": ["class_level", "phase", "strands"],
+      "properties": {
+        "class_level": { "type": "string" },
+        "phase": {
+          "type": "string",
+          "enum": ["Lower Primary", "Upper Primary", "Junior High School (CCP)"]
+        },
+        "strands": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/Strand" }
+        }
+      }
+    },
+    "Strand": {
+      "type": "object",
+      "required": ["strand_number", "strand_name", "sub_strands"],
+      "properties": {
+        "strand_number": { "type": "string" },
+        "strand_name": { "type": "string" },
+        "sub_strands": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/SubStrand" }
+        }
+      }
+    },
+    "SubStrand": {
+      "type": "object",
+      "required": ["sub_strand_number", "sub_strand_name", "content_standards"],
+      "properties": {
+        "sub_strand_number": { "type": "string" },
+        "sub_strand_name": { "type": "string" },
+        "content_standards": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/ContentStandard" }
+        }
+      }
+    },
+    "ContentStandard": {
+      "type": "object",
+      "required": ["content_standard_code", "content_standard", "indicators"],
+      "properties": {
+        "content_standard_code": { "type": "string" },
+        "content_standard": { "type": "string" },
+        "indicators": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/Indicator" }
+        }
+      }
+    },
+    "Indicator": {
+      "type": "object",
+      "required": ["indicator_code", "indicator", "exemplar"],
+      "properties": {
+        "indicator_code": { "type": "string" },
+        "indicator": { "type": "string" },
+        "exemplar": { "type": "string" }
+      }
+    }
+  }
+}
