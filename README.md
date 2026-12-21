@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png" />
+    <img alt="Ghana Basic Curriculum (Basic 1 to 9): 15 Subjects, 4,305 Indicators in CSV and JSON" src="assets/banner-light.png" width="100%" />
+  </picture>
+</p>
+
 # Ghana Basic School Curriculum (Basic 1–9)
 
 Machine-readable **GES / NaCCA** curriculum dataset (**15 subjects · 4,305 indicators · Basic 1–9**) in **CSV** and **JSON**.
